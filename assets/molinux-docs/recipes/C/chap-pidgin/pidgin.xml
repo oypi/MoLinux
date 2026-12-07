@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="pidgin">
+<title>Cliente de mensajería instantánea Pidgin</title>
+
+<sect id="introduccionPidgin">
+  <title>Introducción a Pidgin</title>
+  <para><application>Pidgin</application> es un cliente multi-protocolo de mensajería instantánea (IM) o «chat» para GNU/Linux, BSD, MacOS X y Windows. Es compatible con las redes AIM (protocolos Oscar y TOC), ICQ, MSN Messenger, Yahoo!, IRC, Jabber, Gadu-Gadu, SILC, GroupWise y Zephyr.</para>
+  <para>Los usuarios de <application>Pidgin</application> pueden conectarse con diversas cuentas en múltiples redes IM simultáneamente. Esto permite conversar con amigos en AOL Instant Messenger, hablar con un conocido en Yahoo Messenger, y estar en un canal IRC, todo ello a la vez.</para>
+  <para><application>Pidgin</application> soporta muchas características de diversas redes de mensajería, como transferencia de archivos, mensajes de ausencia, notificación de escritura, y notificación de cierre de ventana en MSN. Además posee otras características propias, tales como &apos;Buddy Pounces&apos;, que ofrece la posibilidad de enviar un mensaje, reproducir un sonido o ejecutar un programa cuando un contacto se va, se conecta o vuelve a la actividad tras una ausencia. Además utiliza complementos (plugins), consistentes en reemplazo de texto, notificación de mensajes extendidos, ortografía, conversaciones en solapas, etc. </para>
+  <para>La versión documentada de esta aplicación es la 2.0.1.</para>
+</sect>
+<sect>
+  <title>Cliente de mensajería instantánea <application>Pidgin</application></title>
+  <para>Para iniciar la aplicación seleccionar <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Internet</guisubmenu><guimenuitem>Cliente de mensajería de Internet Pidgin.</guimenuitem></menuchoice></para>
+  <para>Nada más arrancar la aplicación aparece una ventana de conexión como la siguiente:</para>
+  <figure id="pidgin1">
+    <title>Ventana de conexión de <application>Pidgin</application></title>
+    <screenshot>
+      <mediaobject>
+	<imageobject>
+	  <imagedata fileref="../images/pidgin1.png" format="PNG"/>
+	</imageobject>
+	<textobject>
+	  <phrase>Ventana de conexión de <application>Pidgin</application>.</phrase>
+	</textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+  <sect>
+    <title>Configurar una nueva cuenta</title>
+    <para>
+      En este apartado se va a explicar cómo configurar una cuenta en una 
+      red de mensajería instantánea.
+    </para>
+    <para>
+      Para crear una nueva cuenta, abrir la ventana de 
+      <guilabel>Cuentas</guilabel> (Botón <guibutton>Cuentas</guibutton> 
+      de la ventana de conexión) y pulsar en el botón 
+      <guibutton>Añadir</guibutton>, lo que provocará que se muestre una 
+      ventana para indicar las opciones de conexión de la cuenta:
+    </para>
+    <figure id="pidgin2">
+      <title>Añadir cuenta</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pidgin2.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Añadir una cuenta.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+    <itemizedlist>
+      <listitem>
+	<para><emphasis>Protocolo:</emphasis> lista desplegable con los distintos tipos de cliente disponibles. Según el protocolo que se elija, la ventana puede cambiar, ya que cada uno requiere que se le indiquen una serie de parámetros específicos. Los siguientes campos son los que son comunes a todos ellos, pero pueden aparecer otros dependiendo del protocolo elegido.</para>
+      </listitem>
+      <listitem>
+	<para><emphasis>Nombre de pantalla:</emphasis> nombre del usuario.</para>
+      </listitem>
+      <listitem>
+	<para><emphasis>Contraseña:</emphasis> contraseña del usuario.</para>
+      </listitem>
+      <listitem>
+	<para><emphasis>Alias local:</emphasis> nombre que identifique al usuario dentro de la red.</para>
+      </listitem>
+      <listitem>
+	<para><emphasis>Opciones de usuario:</emphasis> <application>Pidgin</application> ofrece la posibilidad de recordar la contraseña del usuario para que no se le pida cada vez que se conecte, y conectarse automáticamente a la cuenta, cada vez que se inicie la aplicación.</para>
+      </listitem>
+    </itemizedlist>
+    <para>Después de rellenar los datos, pulsar en <guilabel>Registrar</guilabel>, la aplicación se conectará al servidor indicado para registrarse. Aparecerá una ventana como la siguiente:</para>
+    <figure id="pidgin3">
+      <title>Registrar una cuenta</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pidgin3.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Registrar una cuenta.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+    <para>Una vez rellenados los datos, pulsar el botón <guilabel>Registrar</guilabel>. Si todo ha ido bien, se mostrará un mensaje de éxito en el registro.</para>
+    <para>Para gestionar las cuentas que tenemos registradas, existe la ventana <guilabel>Cuentas</guilabel>, a la que se accede pulsando el botón <guibutton>Cuentas</guibutton> de la ventana de conexión o mediante la opción de menú <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Cuentas</guimenuitem></menuchoice> desde la ventana <guilabel>Lista de amigos</guilabel>. En esta ventana se muestran las cuentas configuradas en el sistema, pudiendo modificar los parámetros de la misma, borrarlas o añadir nuevas cuentas. Pulsando sobre el cuadro de <guilabel>Conectado</guilabel> se intenta conectar a la cuenta correspondiente.</para>
+    <figure id="pidgin4">
+      <title>Gestión de cuentas</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pidgin4.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Gestionar cuentas.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+  </sect>
+
+  <sect>
+    <title>Añadir amigos</title>
+    <para>La primera vez que se entra en la cuenta, aparece la ventana <guilabel>Lista de amigos</guilabel>, donde se muestran todos los contactos que hay definidos. Inicialmente estará vacía, por lo que hay que añadir amigos con los que charlar. Una vez que se hayan añadido amigos a la lista, se podrá charlar con ellos en línea.</para>
+    <para>
+      Si alguna de las cuentas definidas utiliza el protocolo MSN, 
+      la lista de amigos que se tenga configurada aparecerá directamente.
+    </para>
+    <para>
+      Para añadir amigos, seleccionar la opción de menú 
+      <menuchoice><guimenu>Amigos</guimenu><guimenuitem>Añadir un amigo
+    </guimenuitem></menuchoice>. Aparecerá una ventana nueva donde se introducirá el nombre del usuario (cuenta de correo), un apodo con el que será identificado y en qué grupo añadirlo. El apodo será el nombre con el que aparecerá en la lista y el que se mostrará cuando se esté charlando con la persona.</para>
+    <para>Una vez rellenados los campos, pulsar en el botón <guilabel>Añadir</guilabel> para añadir el amigo a la lista. Se pueden añadir tantos amigos como se desee, incluso de distintos protocolos.</para>
+    <para>Una vez añadido el contacto, aparece en la lista de amigos. Al lado de cada contacto, aparece una bombilla. Si la bombilla está encendida indica que el usuario está conectado en ese momento, por lo que puede iniciarse una conversación con él.</para>
+    <figure id="pidgin5">
+      <title>Ventana Lista de amigos</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pidgin5.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Ventana Lista de amigos.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+  </sect>
+  <sect>
+    <title>Conversar con un amigo</title>
+    <para>Para charlar con un amigo, hacer doble pulsación sobre el nombre del amigo. Aparecerá una nueva ventana con dos zonas principales:</para>
+    <para>Una zona superior donde se visualizará toda la conversación, tanto los mensajes que se envíen como los que se reciban del amigo.</para>
+    <para>En la zona inferior es donde se escribe el mensaje que se quiere enviar. El mensaje se puede borrar, modificar, rectificar, etc, hasta que se envíe. Para ello, se puede pulsar sobre el botón <guilabel>Enviar</guilabel> o bien pulsar la tecla <keycap>Intro</keycap>. Mientras se está escribiendo un mensaje, el amigo con el que se está manteniendo la conversación verá que la solapa donde aparece el nombre del contacto se pone de color verde, indicando que el otro está escribiendo un mensaje.</para>
+    <figure id="pidgin6">
+      <title>Ventana de conversación</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pidgin6.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Ventana de conversación.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+    <para>El mensaje puede contener texto plano, pero también se le puede dar formato. Inmediatamente encima de la caja de introducción del mensaje, hay una serie de botones que permiten poner el texto seleccionado en negrita, cursiva, aumentar el tamaño de la fuente, etc, así como introducir emoticonos, o enlaces URL.</para>
+    <para>En el momento que el mensaje se envía, desaparece de la zona inferior, y aparece en la zona superior. Para diferenciar lo que escribe cada uno, el texto que escribe el usuario se muestra de color azul, mientras que el que escribe el amigo, se escribe en rojo. Además, antes de cada mensaje se muestra el apodo de quien lo escribe y la hora en que lo hace.</para>
+    <para>Desde la opción de menú <guilabel>Conversación</guilabel> se puede guardar en un archivo la conversación que se está manteniendo, así como ver el historial de conversaciones mantenidas, o limpiar la ventana de la conversación.</para>
+  </sect>
+
+<sect>
+  <title>Personalizar las preferencias</title>
+  <para><application>Pidgin</application> permite personalizar muchos aspectos del programa, tales como la apariencia de la interfaz, indicar una conexión específica, modificar el tiempo y el mensaje de ausencia, así como añadir diversos complementos al programa.</para>
+  <figure id="pidgin7">
+    <title>Preferencias de <application>Pidgin</application></title>
+    <screenshot>
+      <mediaobject>
+	<imageobject>
+	  <imagedata fileref="../images/pidgin7.png" format="PNG"/>
+	</imageobject>
+	<textobject>
+	  <phrase>Preferencias de <application>Pidgin</application>.</phrase>
+	</textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <itemizedlist>
+    <listitem>
+      <para>Interfaz: permite modificar opciones de la interfaz</para>
+    </listitem> 
+    <listitem>
+      <para>Conversaciones: permite modificar opciones de la ventana <guilabel>Conversaciones</guilabel>, el formato del texto de los mensajes salientes, atajos de teclado, así como añadir temas de emoticonos para utilizarlos en los mensajes.</para>
+    </listitem>
+    <listitem>
+      <para>Temas de emoticonos: permite modificar el tema de los emoticonos.</para>
+    </listitem>
+    <listitem>
+      <para>Sonidos: permite indicar sonidos para determinados eventos como cuando se conecta un amigo, cuando se recibe un mensaje, etc.</para>
+    </listitem>   
+    <listitem>
+      <para><emphasis>Red:</emphasis> permite definir cómo se conecta <application>Pidgin</application> a la red.</para>
+    </listitem>
+    <listitem>
+      <para><emphasis>Registro:</emphasis> permite indicar que se guarde un registro (log) de determinadas acciones y eventos que se produzcan.</para>
+    </listitem>
+    <listitem>
+      <para><emphasis>Estado/Inactivo:</emphasis> permite definir las acciones y los mensajes que se mostrarán cuando el usuario esté ausente. También definir el tiempo de inactividad que determina si se está ausente o no.</para>
+    </listitem>
+  </itemizedlist>
+</sect>
+<sect>
+  <title>Para obtener más información</title>
+  <para>Para obtener más información, consultar la ayuda en línea (opción de menú <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Ayuda en línea</guimenuitem></menuchoice>) o visitar los enlaces de interés indicados en la siguiente sección.</para>
+    <itemizedlist>
+      <listitem>
+	<para>Página del proyecto: <ulink url="http://www.pidgin.im/">http://www.pidgin.im/</ulink></para>
+      </listitem>
+      <listitem>
+	<para>Información sobre la herramienta: <ulink url="http://es.wikipedia.org/wiki/Gaim">http://es.wikipedia.org/wiki/Gaim</ulink></para>
+      </listitem>
+    </itemizedlist>
+</sect>
+</chapter>

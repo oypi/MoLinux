@@ -1,0 +1,3 @@
+# PKCS#11 module registration for OpenSC (DNIe & FNMT smartcards) on Molinux 2026
+module: /usr/lib/x86_64-linux-gnu/opensc-pkcs11.so
+managed: yes

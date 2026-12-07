@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id='modem'>
+	<title>Usar un módem telefónico para conectarse a Internet</title>
+	<imageobject>
+			<imagedata fileref="../images/gnome-ppp.png" format="png"/>
+	</imageobject>
+          <para>Como todas las distros, Molinux no tiene un excelente soporte cuando se trata de modems telefónicos (esos con los que se marca a un ISP sobre una línea telefónica normal). Algunas veces requiere trabajo, otras no. Generalmente hablando, <emphasis role="bold">los modems que funcionan suelen ser modelos antiguos que se conectaban a través del puerto serial</emphasis> o nuevos más caros, que se conectan a través de un puerto USB (los modelos más caros tienden a manejar la mayor parte de las tareas de codificación directamente desde el hardware, en vez de depender del software y drivers, que es lo que causa problemas para Molinux).
+         </para>
+         <figure>
+              <title>Menú de configuración del modem</title>
+	     <screenshot>
+		<mediaobject>
+	           <imageobject>
+			<imagedata fileref="../images/gnome-ppp-Setup.png" format="png"/>
+		   </imageobject>
+		</mediaobject>
+	     </screenshot>
+	</figure>
+        
+        <para>
+	   Si tu módem funciona, puedes usar la aplicación <emphasis>gnome-ppp</emphasis> para conectarte/desconectarte. Puede ser instalado vía <emphasis role="bold">Synaptic</emphasis>, pero antes, asegurate tener activado los repositorios de <emphasis role="bold">"Universe"</emphasis> y, una vez instalado, lo encontrarás en el menú:
+		<menuchoice><guimenu>Aplicaciones</guimenu>
+			<guimenuitem>Internet</guimenuitem>
+		</menuchoice>
+	</para>
+	<para>
+	   Cuando lo ejecutes por primera vez, haz clic en el botón <emphasis>Configuración</emphasis>, y luego haz clic en el botón <emphasis>Detectar</emphasis> en el cuadro de diálogo que aparece. Una vez hecho, haz clic en <emphasis>Cerrar</emphasis> para volver a la ventana principal, donde puedes poner el nombre de teléfono, usuario y contraseña de tu ISP. Entonces haz clic en <emphasis>Conectar</emphasis> para iniciar la marcación.
+        </para>
+	<para>
+	   Cuando estés conectado, <emphasis>gnome-ppp</emphasis> se minimiza en el system tray. Clic derecho para desconectar la llamada.
+	</para>
+</chapter>

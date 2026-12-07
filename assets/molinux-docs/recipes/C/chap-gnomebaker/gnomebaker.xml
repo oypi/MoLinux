@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.2//EN" "docbookx.dtd"--> 
+<chapter id="gnomebaker">
+  <title>Herramienta de grabación de CD/DVD: GnomeBaker</title>
+
+  <sect id="introduccionGnomebaker">
+    <title>Introducción</title>
+    
+    <para>La versión documentada de esta aplicación es la 0.6.</para>
+    
+    <para>La aplicación <application>GnomeBaker</application> le permite grabar y manipular diversos tipos de CD y DVD.  <application>GnomeBaker</application> es una interfaz gráfica al programa <application>cdrecord</application> para el entorno de escritorio GNOME, haciendo más sencillo su manejo.</para>
+  </sect>
+
+    <sect> 
+      <title>Inicio de <application>GnomeBaker</application></title>
+
+      <para>Puede iniciar <application>GnomeBaker</application> de las siguientes maneras:</para>
+      
+      <variablelist>
+        <title></title>
+        <varlistentry>
+	  <term>Desde los menús del sistema</term>
+	  <listitem><para>Seleccione <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Sonido y vídeo</guisubmenu><guimenuitem>GnomeBaker</guimenuitem></menuchoice></para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Desde la línea de órdenes</term>
+            <listitem><para>Ejecute la orden <command>gnomebaker</command></para></listitem>
+    	</varlistentry>
+      </variablelist>
+    </sect>
+
+    <sect>
+      <title>Arranque de <application>GnomeBaker</application></title>	
+      
+      <para>Al iniciar <application>GnomeBaker</application>, se muestra la siguiente ventana:</para>
+      
+      <figure id="gnomebaker-window"><title>Ventana de GnomeBaker</title>
+        <screenshot> 
+          <mediaobject> 
+	    <imageobject><imagedata fileref="../images/gnomebaker_window.png" format="PNG"/></imageobject>
+	  </mediaobject>
+        </screenshot>
+      </figure>
+
+    <para>La ventana de <application>GnomeBaker</application> contiene los siguientes elementos: </para>
+
+    <variablelist> 
+      <varlistentry><term>Barra de menús</term> 
+	<listitem><para>Los menús de esta barra contienen todas las órdenes que se necesitan para trabajar con <application>GnomeBaker</application>.</para> </listitem>
+      </varlistentry>
+      <varlistentry><term>Barra de herramientas</term> 
+	<listitem><para>Contiene un subconjunto de las órdenes accesibles desde la barra de menús.</para></listitem>
+      </varlistentry>
+      <varlistentry><term>Navegador de ficheros</term> 
+	<listitem><para>El navegador de ficheros contiene los ficheros que hay en el sistema que se pueden grabar en el CD.</para></listitem>
+      </varlistentry>
+      <varlistentry><term>Navegador de la compilación</term> 
+	<listitem><para>Muestra los ficheros y directorios que se escribirán en el CD.</para></listitem>
+      </varlistentry>
+      <varlistentry>
+	<term>Tamaño del disco</term>
+	<listitem><para>El menú desplegable de tamaño del disco le permite ajustar la capacidad del soporte.</para></listitem>
+      </varlistentry>
+    </variablelist>
+  </sect>
+
+
+  <sect>
+    <title>Creación de un CD de datos</title>
+    
+    <para>Para crear un CD de datos seleccione el botón <guibutton>CD de datos</guibutton> desde el navegador de la compilación.  A continuación arrastre los ficheros que quiera grabar en el CD desde el navegador de ficheros al navegador de la compilación.  Pulse el botón <guibutton>Grabar</guibutton> en la esquina inferior derecha.  Tras pulsarlo, verá la siguiente ventana:</para>
+    
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/gnomebaker-create-data-cd.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+      
+    <para>Utilice el menú desplegable <guilabel>Writer</guilabel> para seleccionar el dispositivo de grabación.</para>
+
+     <para>Seleccione la velocidad a la que desee realizar la grabación.</para>
+     
+     <para>Seleccione la opción <guilabel>Expulsar el disco</guilabel> para que <application>GnomeBaker</application> expulse el CD cuando acabe la grabación.</para>
+     
+     <para>Seleccione la opción <guilabel>Simular grabación</guilabel> para simular la grabación del CD.</para>
+     
+     <para>Seleccione la opción <guilabel>BurnFree</guilabel> para activar la protección contra insuficiencia de datos.</para>
+ </sect>
+
+ <sect>
+    <title>Creación de un CD de audio</title>
+    
+    <para>Para crear un CD de audio seleccione <guibutton>CD de audio</guibutton> en el navegador de la compilación.  A continuación seleccione los ficheros se música que desee grabar en el CD desde el navegador del sistema de ficheros y arrástrelos al navegador de la compilación.  Después pulse el botón <guibutton>Grabar</guibutton> en la esquina inferior derecha.  Tras pulsarlo, se mostrará una ventana similar a la anterior.</para>
+
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/gnomebaker-create-audio-cd.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+
+  </sect>
+
+  <sect>
+    <title>Copiar un CD de datos</title>
+ 
+    <para>Para copiar un CD de datos seleccione <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Copiar CD de datos</guimenuitem></menuchoice>.  La aplicación mostrará la siguiente ventana:</para>
+
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/gnomebaker-copy-data-cd.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+
+    <para>Utilice el menú desplegable <guilabel>Reader</guilabel> para seleccionar el dispositivo lector desde el que se copiarán los datos.</para>
+    
+    <para>Utilice el menú desplegable <guilabel>Writer</guilabel> para seleccionar el dispositivo grabador.</para>
+    
+    <para>Seleccione la velocidad a la que desee grabar el CD.</para>
+    
+    <para>Seleccione la opción <guilabel>Expulsar el disco</guilabel> para que <application>GnomeBaker</application> expulse el CD una vez finalizada la grabación.</para>
+    
+    <para>Seleccione la opción <guilabel>Simular grabación</guilabel> para simular la grabación del CD.</para>
+    
+    <para>Seleccione la opción <guilabel>BurnFree</guilabel> para activar la protección contra insuficiencia de datos.</para> 		
+  </sect>
+
+  <sect>
+    <title>Copia de un CD de Audio</title>
+	 
+    <para>Para copiar un CD de audio seleccione <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Copiar CD de audio</guimenuitem></menuchoice>. La aplicación mostrará la siguiente ventana:</para>
+
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/gnomebaker-copy-audio-cd.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+    
+    <para>Utilice el menú desplegable <guilabel>Reader</guilabel> para seleccionar el dispositivo lector desde el que se copiarán los datos.</para>
+    
+    <para>Utilice el menú desplegable <guilabel>Writer</guilabel> para seleccionar el dispositivo grabador.</para>
+    
+    <para>Seleccione la velocidad a la que desee grabar el CD.</para>
+    
+    <para>Seleccione la opción <guilabel>Expulsar el disco</guilabel> para que <application>GnomeBaker</application> expulse el CD una vez finalizada la grabación.</para>
+    
+    <para>Seleccione la opción <guilabel>Simular grabación</guilabel> para simular la grabación del CD.</para>
+    
+    <para>Seleccione la opción <guilabel>BurnFree</guilabel> para activar la protección contra insuficiencia de datos.</para>
+  </sect>
+
+  <sect>
+    <title>Borrado de un CD-RW</title>
+
+    <para>Para borrar un CD-RW, seleccione <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Borrar CD-RW</guimenuitem></menuchoice>.  La aplicación mostrará la siguiente ventana:</para>
+      <screenshot> 
+	<mediaobject> 
+          <imageobject><imagedata fileref="../images/gnomebaker-blank-cdrw.png" format="PNG"/></imageobject>
+	</mediaobject>
+      </screenshot>
+      
+      <para>Utilice el menú desplegable <guilabel>Writer</guilabel> para seleccionar el dispositivo grabador.</para>
+      
+      <para>Seleccione la velocidad a la que desee grabar el CD.</para>
+      
+      <para>Seleccionar la opción <guilabel>Expulsar el disco</guilabel> para que <application>GnomeBaker</application> expulse el disco CD-RW una vez finalizado el borrado.</para>
+      
+      <para>Seleccione la opción <guilabel>Formateo rápido</guilabel> para activar este método de borrado.</para>
+  </sect>	 
+
+  <sect>
+    <title>Grabación de una imagen ISO</title>
+	  
+    <para>Para grabar una imagen ISO, seleccione <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Grabar imagen de CD</guimenuitem></menuchoice>.  La aplicación mostrará la siguiente ventana:</para>
+    
+      <screenshot> 
+	<mediaobject> 
+	  <imageobject><imagedata fileref="../images/gnomebaker-burn-iso.png" format="PNG"/></imageobject>
+	</mediaobject>
+      </screenshot>
+      
+      <para>Explore los directorios, y tras seleccionar el fichero ISO que desee grabar, pulse <guibutton>Aceptar</guibutton>.</para>
+    
+  </sect>
+   
+<sect>
+  <title>Para obtener más información</title>
+  
+  <para>Para obtener más información, consulte la ayuda en línea (opción de menú <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Índice</guimenuitem></menuchoice>) o visite los enlaces de interés indicados en la siguiente sección.</para>
+  
+  <sect3>
+    <title>Enlaces de interés</title>
+      <itemizedlist>
+	<listitem><para>Página web de GnomeBaker: <ulink type="http" url="http://gnomebaker.sourceforge.net/">http://gnomebaker.sourceforge.net/</ulink></para></listitem>
+	<listitem><para>Página de cdrecord: <ulink type="http" url="http://cdrecord.berlios.de">http://cdrecord.berlios.de</ulink></para></listitem>
+        <!--<listitem><para><ulink type="http" url="http://www.biddell.co.uk/">Página de Luke Bidell</ulink></para></listitem>
+	<listitem><para><ulink type="http" url="http://www.1nsp1r3d.co.uk">Página de Milen Dzhumerov</ulink></para></listitem>-->
+      </itemizedlist>
+  </sect3>
+</sect>
+</chapter>
+

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="ch-software-center">
+  <title>Centro de Software de Molinux</title>
+  <sect id="software-center-intro">
+    <title>Introducción</title>
+    <para>El <application>Centro de Software de Molinux</application>, permite de forma gráfica y sencilla la instalación de programas. Es de destacar que para instalar o desinstalar aplicaciones desde esta aplicación es necesario tener permisos de administrador, por ello, cada vez que vaya a realizar alguna de estas acciones le solicitará la contraseña. Puede arrancar la aplicación de varias formas. Desde  el menú Aplicaciones situado en la parte izquierda del panel superior, y posteriormente seleccionando "Centro de Software de Molinux".</para>
+    <para>Si prefiere arrancar la aplicación desde la línea de órdenes, abra una terminal, escriba <command>software-center</command> y pulse <keycap>Intro</keycap></para>
+  </sect>
+  <sect id="Ventana_inicial">
+    <title>Ventana inicial</title>
+    <para>Cuando se arranca el <application>Centro de Software de Molinux</application> aparece la siguiente pantalla:
+<figure>
+        <title>Centro de Software de Molinux: ventana principal</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/software-center1.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>En ella podemos encontrar: </para>
+    <formalpara>
+      <title>Barra de menú.</title>
+      <para>Contiene los menús que proporcionan acceso a todas las funciones del <application>Centro de Software de Molinux</application>. </para>
+    </formalpara>
+    <formalpara>
+      <title>Ventana de gestión de software</title>
+      <para>Situada en la parte izquierda, en ella aparecen opciones para comprobar el software instalado, así como para acceder a los diferentes canales de software disponibles para instalar o desinstalar aplicaciones.</para>
+    </formalpara>
+    <formalpara>
+      <title>Ventana de aplicaciones</title>
+      <para>Situada en la parte central derecha, en ella aparecen todas las aplicaciones de la categoría seleccionada que podemos instalar.</para>
+    </formalpara>
+    <formalpara>
+      <title>Búsqueda</title>
+      <para>Se encuentra en la parte superior derecha y a través de ella podemos buscar programas para instalar.</para>
+    </formalpara>
+  </sect>
+  <sect id="Barra_de_menu">
+    <title>Barra de menú</title>
+    <formalpara>
+      <title>Archivo</title>
+      <para>Permite salir de la aplicación así como instalar o desinstalar la aplicación seleccionada en la ventana de aplicaciones. </para>
+    </formalpara>
+    <formalpara>
+      <title>Editar</title>
+      <para>Desde aquí podemos acceder a diversas opciones, entre ellas, buscar o también hay un acceso a la aplicación <application>Orígenes del Software</application>, donde se pueden configurar los diversos canales de software disponibles, así como añadir otros nuevos.</para>
+    </formalpara>
+    <formalpara>
+      <title>Ver</title>
+      <para>Desde este menú podemos seleccionar el canal de software donde queremos buscar las aplicaciones a instalar/desinstalar, o si se prefiere, se pueden seleccionar todos los que estén disponibles seleccionando la opción "Todo el software".</para>
+    </formalpara>
+    <formalpara>
+      <title>Ayuda</title>
+      <para>Desde donde podremos encontrar más información.</para>
+    </formalpara>
+  </sect>
+  <sect id="Ventana_de_categorias">
+    <title>Ventana de categorías</title>
+    <para>Desde aquí podemos añadir o quitar programas con una pulsación simple de ratón. Para ello basta con navegar por las distintas categorías y pulsar sobre el botón <guibutton>Instalar</guibutton> situado a la derecha del programa para instalarlo, o en el caso de que ya esté instalado, pulsaremos sobre el botón <guibutton>Desinstalar</guibutton> para desisntalar la aplicación.</para>
+      <figure>
+        <title>Centro de Software de Molinux: Ventana de categorías</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/software-center2.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+      <para>Si queremos ver información más detallada de la aplicación, podemos pulsar sobre el botón <guibutton>Más información</guibutton> y nos mostrará toda la información disponible para dicha aplicación.</para>
+      <figure>
+        <title>Centro de Software de Molinux: Más información de una aplicación</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/software-center3.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+
+      <para>Se ha de tener en cuenta que este programa sólo permite instalaciones y desinstalaciones simples por lo que para realizar instalaciones más complicadas habría que dirigirse a la aplicación <application>Synaptic</application> desde la barra de menú <menuchoice><guimenu>Archivo</guimenu><guimenuitem>Avanzada</guimenuitem></menuchoice>. Encontrará más información sobre esta herramienta en <xref linkend="ch-synaptic"/>.</para>
+  </sect>
+</chapter>

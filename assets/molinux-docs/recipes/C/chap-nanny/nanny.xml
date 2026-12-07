@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="Nanny" lang="es">
+  <title>Configurar control parental con Nanny</title>
+<sect id="about_nanny">
+    <title>Introducción</title> 
+<para>Molinux incluye<application> Nanny</application>, una aplicación de control parental que nos permitira establecer ciertas restricciones en el sistema, como son el numero de horas que puede estar encendido el PC, los intervalos horarios de tiempo en los que se permite su uso, e incluso establecer filtros para la navegación por internet, el chat o el correo.</para>
+  
+<itemizedlist>
+  <listitem>
+    <para>
+      Para acceder a ella diríjase al menú <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Control parental</guimenuitem></menuchoice>.
+    </para>   
+    <figure id="nanny1">
+    <title>Acceso a Nanny</title>
+    <screenshot>
+      <mediaobject>        
+        <imageobject>
+          <imagedata fileref="../images/nanny1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Acceso a Nanny.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>    
+  </listitem>
+
+  <listitem>
+    <para>
+      El entorno gráfico de <application>Nanny</application> es el siguiente, y como se puede comprobar, por defecto están desactivados los privilegios de administración:
+    </para>
+    <figure id="nanny2">
+    <title>Pantalla inicial de Nanny</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Pantalla inicial de Nanny.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <para>
+      Para activarlos simplemente tenemos que pulsar sobre el botón que tiene el icono de las llaves, introducir la contraseña y comenzar a configurarlo a nuestro gusto.
+    </para>
+    <para>
+      Entre las posibles opciones de configuración destacan las siguientes restricciones:
+    </para>
+  </listitem>
+
+  <listitem>
+    <para>
+      <emphasis role="bold">Uso del pc</emphasis>
+    </para>
+    <para>
+      En este apartado se pueden configurar los rangos horarios en los que está restringido el uso del pc, así como el número máximo de horas que puede utilizarse.
+    </para>
+    <figure id="nanny3">
+    <title>Uso del PC</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny3.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Uso del PC.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+  <listitem>
+    <para>
+      <emphasis role="bold">Cliente de correo</emphasis>
+    </para>
+    <para>
+      En este apartado se pueden configurar los rangos horarios en los que está restringido el uso del cliente de correo, así como el número máximo de horas que puede utilizarse.
+    </para>
+    <figure id="nanny4">
+    <title>Cliente de correo</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Cliente de correo.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+  <listitem>
+    <para>
+      <emphasis role="bold">Mensajería instantánea</emphasis>
+    </para>
+    <para>
+      En este apartado se pueden configurar los rangos horarios en los que está restringido el uso de las aplicaciones de mensajería instantánea, así como el número máximo de horas que puede utilizarse.
+    </para>
+    <figure id="nanny5">
+    <title>Mensajería instantánea</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny5.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Mensajería instantánea.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+  <listitem>
+    <para>
+      <emphasis role="bold">Navegador Web</emphasis>
+    </para>
+    <para>
+      En este apartado se pueden configurar los rangos horarios en los que está restringido el uso del navegador web, así como el número máximo de horas que puede utilizarse.
+    </para>
+    <figure id="nanny6">
+    <title>Navegador Web</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny6.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Navegador web.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <para>Además, en este apartado podemos configurar los sitios prohibidos, los sitios permitidos y las listas negras. Para ello pulsaremos sobre el botón <guibutton>Configurar</guibutton></para>
+    
+    <figure id="nanny7">
+    <title>Configurar filtro de contenido web</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny7.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Configurar filtro de contenido web.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    
+    <para>Para añadir manualmente URLs de sitios a bloquear debemos seleccionar la pestaña "Sitios prohibidos" y pulsar sobre el botón <guibutton>Añadir</guibutton>.</para>
+    <figure id="nanny8">
+    <title>Añadir sitios prohibidos</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny8.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Añadir sitios prohibidos.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+
+    <para>En esta pantalla debemos introducir un nombre del sitio a bloquear, una breve descripción, y la URL del sitio. A continuación pulsaremos en el botón <guibutton>Aceptar</guibutton> y ya lo tendremos configurado como sitio bloqueado.</para>
+
+    <figure id="nanny9">
+    <title>Vista se sitios prohibidos</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny9.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Vista de sitios prohibidos.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+  <listitem>
+    <para>
+      Para configurar las listas negras, debemos dirigirnos al menú <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Listas negras</guimenuitem></menuchoice>.
+    </para>
+    <para>Las listas negras de Nanny son listas de Dans Guardian formateadas de una forma especial configurada para Nanny y tienen la extensión .nbl.</para>
+    <para>Está previsto que en futuras versiones de Nanny, se incluya una herramienta gráfica para convertir los ficheros de Dansguardian a nbl.</para>
+    <para>Molinux incluye por defecto un fichero de listas negras listo para su uso y configuración.</para>
+    <figure id="nanny10">
+    <title>Listas negras</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny10.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Listas negras.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    
+    <para>Cuando accedamos a la configuración de las Listas Negras, nos aparecerá una pantalla como la siguiente, en la que podremos añadir nuevas listas o editar las existentes:</para>
+    <figure id="nanny11">
+    <title>Configuración de listas negras</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny11.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Configuración de listas negras.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+  <listitem>
+    <para>
+      Una vez configurados tanto los sitios prohibidos como las listas negras, cada vez que se intente acceder a alguno de los contenidos filtrados desde el navegador, aparecerá una pantalla como la siguiente:
+    </para>
+    <figure id="nanny12">
+    <title>Pantalla de bloqueo de contendido</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/nanny12.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Pantalla de bloqueo de contenido.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </listitem>
+
+
+</itemizedlist>
+
+</sect>
+</chapter>

@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/molinux-core",
+    "crates/molinux-math",
+    "crates/molinux-ui",
+    "crates/i2e-rs",
+    "crates/geg-rs",
+    "crates/gtkgraph-rs",
+    "crates/kard-rs",
+    "crates/leibnitz-rs",
+    "crates/gonvert-rs",
+    "crates/uda-welcome-rs",
+    "crates/molinux-about-rs",
+    "crates/mount-systray-rs",
+    "crates/molinux-webapp-launcher",
+    "crates/molinux-rescue",
+    "crates/molinux-freeze-rs",
+    "crates/molinux-fleet-rs",
+]
+
+[workspace.package]
+version = "7.0.2604"
+edition = "2024"
+license = "GPL-2.0-or-later"
+authors = [
+    "Proyecto Molinux (JCCM)",
+    "MoLinux Revival 2026 Contributors",
+]
+
+[workspace.dependencies]
+molinux-core = { path = "crates/molinux-core" }
+molinux-math = { path = "crates/molinux-math" }
+molinux-ui = { path = "crates/molinux-ui" }
+
+gtk4 = { version = "0.11", features = ["v4_16"] }
+adw = { package = "libadwaita", version = "0.9", features = ["v1_6"] }
+webkit6 = { version = "0.6", features = ["v2_44"] }
+cairo = { package = "cairo-rs", version = "0.22", features = ["pdf", "svg", "ps", "png", "v1_18"] }
+gstreamer = { version = "0.25", features = ["v1_24"] }
+gstreamer-video = { version = "0.25", features = ["v1_24"] }
+quick-xml = "0.39"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+regex = "1.11"
+num-complex = "0.4"
+clap = { version = "4.5", features = ["derive"] }
+rand = "0.9"

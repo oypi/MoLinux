@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Portal de Educación (JCCM)
+GenericName=Consejería de Educación de Castilla-La Mancha
+Comment=Información institucional, becas, novedades y trámites educativos de CLM
+Exec=firefox --new-tab https://educacion.castillalamancha.es/
+Icon=/usr/share/pixmaps/Carpetas_EducLNX.png
+Terminal=false
+Type=Application
+Categories=Education;Network;Molinux;
+StartupNotify=true

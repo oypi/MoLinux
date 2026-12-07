@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="empathy">
+<title>Cliente de mensajería instantánea Empathy</title>
+<sect id="introduccionEmpathy">
+  <title>Introducción a Empathy</title>
+  <para><application>Empathy</application> es un cliente de mensajería instantánea basado en el entorno de comunicaciones Telepathy. Empathy también soporta audio y videoconferencia XMPP/SIP disponible en los dispositivos Nokia N800/N810 (el vídeo requiere instalar códecs H.263 para GStreamer). Telepathy proporciona un entorno común para que las aplicaciones accedan a funcionalidades de la mensajería instantánea. Puede usar muchos protocolos comunes incluyendo Jabber/XMPP, Google Talk, MSN Messenger y el chat de red local de Apple Bonjour/Rendezvous. Cualquier aplicación puede usar la sesión de mensajería instantánea.</para>
+</sect>
+<sect>
+  <title>Cliente de mensajería instantánea <application>Empathy</application></title>
+  <para>Para iniciar la aplicación seleccionar <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Internet</guisubmenu><guimenuitem>Cliente de mensajería instantánea Empathy.</guimenuitem></menuchoice></para>
+  <para>Nada más arrancar la aplicación aparece una ventana de conexión como la siguiente, en la que permite configurar una nueva cuenta:</para>
+  <figure id="empathy1">
+    <title>Ventana de conexión de <application>Empathy</application></title>
+    <screenshot>
+      <mediaobject>
+	<imageobject>
+	  <imagedata fileref="../images/empathy1.png" format="PNG"/>
+	</imageobject>
+	<textobject>
+	  <phrase>Ventana de conexión de <application>Empathy</application>.</phrase>
+	</textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+  <sect>
+    <title>Configurar una nueva cuenta</title>
+    <para>
+      En este apartado se va a explicar cómo configurar una cuenta en una 
+      red de mensajería instantánea.
+    </para>
+    <para>
+      Para crear una nueva cuenta a partir del asistente debes seleccionar la opción "Sí, introduciré ahora los detalles de mi cuenta" y pulsar en el botón 
+      <guibutton>Adelante</guibutton>, lo que provocará que se muestre una 
+      ventana para indicar las opciones de conexión de la cuenta:
+    </para>
+    <figure id="empathy2">
+      <title>Añadir cuenta</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/empathy2.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Añadir una cuenta.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+    <figure id="empathy3">
+      <title>Configurar cuenta</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/empathy3.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Configurar una cuenta.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+
+    <para>Después de rellenar los datos de Protocolo, usuario y contraseña, pulsar en el botón <guibutton>Adelante</guibutton>, aparecerá una pantalla como la siguiente, en la que podrá introducir los detalles personales:</para>
+    <figure id="empathy4">
+      <title>Detalles personales</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/empathy4.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Detalles personales.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+    <para>Una vez rellenados los datos, pulsar el botón <guibutton>Aplicar</guibutton> para guardar los cambios.</para>
+    <para>Para gestionar las cuentas que tenemos registradas, existe la ventana <guilabel>Cuentas</guilabel>, a la que se accede mediante la opción de menú <menuchoice><guimenu>Editar</guimenu><guimenuitem>Cuentas</guimenuitem></menuchoice>.</para>
+    <figure id="empathy7">
+      <title>Gestión de cuentas</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/empathy7.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Gestionar cuentas.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+  </sect>
+
+<sect>
+    <title>Añadir amigos</title>
+    <para>La primera vez que se entra en la cuenta, aparece la ventana donde se muestran todos los contactos que hay definidos. Inicialmente estará vacía, por lo que hay que añadir amigos con los que charlar. Una vez que se hayan añadido amigos a la lista, se podrá charlar con ellos en línea.</para>
+    <para>
+      Si alguna de las cuentas definidas utiliza el protocolo MSN, 
+      la lista de amigos que se tenga configurada aparecerá directamente.
+    </para>
+    <para>
+      Para añadir amigos, seleccionar la opción de menú 
+      <menuchoice><guimenu>Chat</guimenu><guimenuitem>Añadir contacto...</guimenuitem></menuchoice>. Aparecerá una ventana nueva donde se introducirá el Identificador (cuenta de correo) y un apodo con el que será identificado. El apodo será el nombre con el que aparecerá en la lista y el que se mostrará cuando se esté charlando con la persona.</para>
+    <para>Una vez rellenados los campos, pulsar en el botón <guibutton>Añadir</guibutton> para añadir el amigo a la lista. Se pueden añadir tantos amigos como se desee, incluso de distintos protocolos.</para>
+    <para>Una vez añadido el contacto, aparece en la lista de contactos, junto con la información de su estado en línea (Disponible, Ocupado, Ausente, Desconectado,...).</para>
+    <figure id="empathy5">
+      <title>Ventana Lista de contactos</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/empathy5.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Ventana Lista de contactos.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+  </sect>
+  <sect>
+    <title>Conversar con un amigo</title>
+    <para>Para charlar con un contacto, hacer doble pulsación sobre el nombre del contacto. Aparecerá una nueva ventana con dos zonas principales:</para>
+    <para>Una zona superior donde se visualizará toda la conversación, tanto los mensajes que se envíen como los que se reciban del amigo.</para>
+    <para>En la zona inferior es donde se escribe el mensaje que se quiere enviar. El mensaje se puede borrar, modificar, rectificar, etc, hasta que se envíe. Para ello, se debe pulsar la tecla <keycap>Intro</keycap>. Mientras se está escribiendo un mensaje, el amigo con el que se está manteniendo la conversación verá que la solapa donde aparece el nombre del contacto se pone de color verde, indicando que el otro está escribiendo un mensaje.</para>
+    <figure id="empathy6">
+      <title>Ventana de conversación</title>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/empathy6.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase>Ventana de conversación.</phrase>
+	  </textobject>
+	</mediaobject>
+      </screenshot>
+    </figure>
+  </sect>
+<sect>
+  <title>Personalizar las preferencias</title>
+  <para><application>Empathy</application> permite personalizar muchos aspectos del programa, tales como la apariencia, sonidos, notificaciones, etc.</para>
+  <figure id="empathy8">
+    <title>Preferencias de <application>Empathy</application></title>
+    <screenshot>
+      <mediaobject>
+	<imageobject>
+	  <imagedata fileref="../images/empathy8.png" format="PNG"/>
+	</imageobject>
+	<textobject>
+	  <phrase>Preferencias de <application>Empathy</application>.</phrase>
+	</textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+<sect>
+  <title>Para obtener más información</title>
+  <para>Para obtener más información, consultar la ayuda en línea (opción de menú <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Obtener ayuda en línea</guimenuitem></menuchoice>) o visitar los enlaces de interés indicados en la siguiente sección.</para>
+    <para>Enlaces de interés</para>
+    <itemizedlist>
+      <listitem>
+	<para>Página del proyecto: <ulink url="http://live.gnome.org/Empathy">http://live.gnome.org/Empathy</ulink></para>
+      </listitem>
+      <listitem>
+	<para>Información sobre la herramienta: <ulink url="http://es.wikipedia.org/wiki/Empathy">http://es.wikipedia.org/wiki/Empathy</ulink></para>
+      </listitem>
+    </itemizedlist>
+</sect>
+</chapter>

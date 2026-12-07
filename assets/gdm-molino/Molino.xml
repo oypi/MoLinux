@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE greeter SYSTEM "greeter.dtd">
+<greeter>
+
+  <!-- background -->
+  <item type="pixmap">
+    <normal file="background.jpg"/>
+    <pos y="0" x="0" width="100%" height="100%"/>
+  </item>
+
+  <!-- bottom bar -->
+  <item type="rect">
+  <normal color="#493127" alpha="0.40"/> 
+    <pos y="100%" x="0" width="100%" height="38" anchor="sw"/>
+    <box xpadding="10" spacing="10" orientation="horizontal">
+      <!-- reboot -->
+      <item type="rect" id="reboot_button" button="true">
+        <show type="reboot" modes="console"/>
+        <pos y="50%" width="box" height="box" anchor="w"/>
+        <box xpadding="0" spacing="2" orientation="horizontal">
+          <item type="pixmap">
+            <normal file="icon-reboot.png"/>
+            <prelight file="icon-reboot-prelight.png"/>
+            <active file="icon-reboot-active.png"/>
+          </item>
+          <item type="label">
+            <normal font="Sans 14" color="#ffffff"/>
+            <prelight font="Sans 14" color="#af0554"/>
+            <active font="Sans 14" color="#af0554"/>
+            <pos y="50%" anchor="w"/>
+            <stock type="reboot"/>
+          </item>
+        </box>
+      </item>
+      <!-- halt -->
+      <item type="rect" id="halt_button" button="true">
+        <show type="halt" modes="console"/>
+        <pos y="50%" width="box" height="box" anchor="w"/>
+        <box xpadding="0" spacing="2" orientation="horizontal">
+          <item type="pixmap">
+            <normal file="icon-shutdown.png"/>
+            <prelight file="icon-shutdown-prelight.png"/>
+            <active file="icon-shutdown-active.png"/>
+          </item>
+          <item type="label">
+            <normal font="Sans 14" color="#ffffff"/>
+            <prelight font="Sans 14" color="#af0554"/>
+            <active font="Sans 14" color="#af0554"/>
+            <pos y="50%" anchor="w"/>
+            <stock type="halt"/>
+          </item>
+        </box>
+      </item>
+      <!-- xdmcp -->
+      <item type="rect" id="chooser_button" button="true">
+        <show type="chooser" modes="console"/>
+        <pos y="50%" width="box" height="box" anchor="w"/>
+        <box xpadding="0" spacing="2" orientation="horizontal">
+          <item type="pixmap">
+            <normal file="icon-session.png"/>
+            <prelight file="icon-session-prelight.png"/>
+            <active file="icon-session-active.png"/>
+          </item>
+          <item type="label">
+            <normal font="Sans 14" color="#ffffff"/>
+            <prelight font="Sans 14" color="#af0554"/>
+            <active font="Sans 14" color="#af0554"/>
+            <pos y="50%" anchor="w"/>
+            <stock type="chooser"/>
+          </item>
+        </box>
+      </item>
+      <!-- quit / disconnect -->
+      <item type="rect" id="disconnect_button" button="true">
+        <normal/>
+        <show modes="flexi,remote"/>
+        <pos y="50%" width="box" height="box" anchor="w"/>
+        <box xpadding="0" spacing="2" orientation="horizontal">
+          <item type="pixmap">
+            <normal file="icon-shutdown.png"/>
+            <prelight file="icon-shutdown-prelight.png"/>
+            <active file="icon-shutdown-active.png"/>
+          </item>
+          <item type="label">
+            <normal font="Sans 14" color="#ffffff"/>
+            <prelight font="Sans 14" color="#af0554"/>
+            <active font="Sans 14" color="#af0554"/>
+            <pos y="50%" anchor="w"/>
+            <stock type="disconnect"/>
+            <show modes="remote"/>
+          </item>
+          <item type="label">
+            <normal font="Sans 14" color="#ffffff"/>
+            <prelight font="Sans 14" color="#af0554"/>
+            <active font="Sans 14" color="#af0554"/>
+            <pos y="50%" anchor="w"/>
+            <stock type="quit"/>
+            <show modes="flexi"/>
+          </item>
+        </box>
+      </item>
+    </box>
+  </item>
+  
+  <!-- hostname and clock -->
+  <item type="rect">
+    <pos x="100%" y="100%" width="box" height="42" anchor="se"/>
+    <box xpadding="10" spacing="10" orientation="horizontal">
+      <item type="label">
+        <pos x="100%" y="50%" anchor="e"/>
+        <normal font="Sans 14" color="#ffffff"/>
+        <text>%h //</text>
+      </item>
+      <item type="label" id="clock">
+        <pos x="100%" y="50%" anchor="e"/>
+        <normal font="Sans 14" color="#ffffff"/>
+        <text>%c</text>
+      </item>
+    </box>
+  </item>
+  
+  
+  <!-- password box -->
+  <item type="rect">
+    <pos x="50%" y="44%" width="box" height="box" anchor="c"/>
+    <box xpadding="0" ypadding="0" spacing="5" orientation="vertical">
+       <item type="svg">
+    	<normal file="box.svg"/>
+    	<pos y="0" x="0" width="box" height="box" expand="true"/>
+        <box xpadding="50%" ypadding="20%" spacing="10" orientation="vertical">
+          <item type="label" id="pam-prompt">
+            <pos x="0"/>
+            <normal font="Sans 12" color="#ffffff"/>
+            <stock type="username-label"/>
+          </item>
+          <item type="rect">
+            <normal color="#523921"/>
+            <pos width="160" height="24"/>
+            <fixed>
+              <item type="entry" id="user-pw-entry">
+                <pos y="1" x="1" width="-2" height="-2" anchor="nw"/>
+              </item>
+            </fixed>
+          </item>
+          <!-- timer warning -->
+          <item type="label" id="timed-label">
+            <show type="timed"/>
+            <normal font="Sans Bold 11" color="#523921"/>
+            <stock type="timed-label"/>
+          </item>
+        </box>
+      </item>
+      <item type="svg">
+	<normal file="box.svg"/>
+        <pos x="0" y="23" width="box" height="box" expand="true"/>
+        <box xpadding="65%" ypadding="10" spacing="50%" orientation="horizontal" homogeneous="false">
+          
+	  <!-- language -->
+          <item type="rect" id="language_button" button="true">
+            <pos x="50%" y="50%" width="box" height="box" anchor="c"/>
+            <box xpadding="0" spacing="2" orientation="horizontal">
+<!--            <item type="pixmap">
+                <pos width="24" height="24"/>
+                <normal file="icon-language.png"/>
+                <prelight file="icon-language-prelight.png"/>
+                <active file="icon-language-active.png"/>
+              </item>
+-->
+              <item type="label">
+                <normal font="Sans 10" color="#ffffff"/>
+                <prelight font="Sans 10" color="#af0554"/>
+                <active font="Sans 10" color="#af0554"/>
+		<pos y="80%" anchor="w"/>
+                <stock type="language"/>
+              </item>
+            </box>
+          </item>
+          <!-- session -->
+          <item type="rect" id="session_button" button="true">
+            <pos x="50%" y="50%" width="box" height="box" anchor="c"/>
+            <box xpadding="0" spacing="2" orientation="horizontal">
+<!--            <item type="pixmap">
+                <pos width="24" height="24"/>
+                <normal file="icon-session.png"/>
+                <prelight file="icon-session-prelight.png"/>
+                <active file="icon-session-active.png"/>
+              </item>
+-->
+              <item type="label">
+                <normal font="Sans 10" color="#ffffff"/>
+                <prelight font="Sans 10" color="#af0554"/>
+                <active font="Sans 10" color="#af0554"/>
+                <pos y="80%" anchor="w"/>
+                <stock type="session"/>
+              </item>
+            </box>
+          </item>
+
+
+        </box>
+      </item>
+    </box>
+  </item>
+
+
+  <!-- caps lock warning -->
+  <item type="label" id="caps-lock-warning">
+    <pos x="50%" y="60%" anchor="c"/>
+    <normal font="Sans Bold 11" color="#af0554"/>
+    <stock type="caps-lock-warning"/>
+  </item>
+
+
+  <!-- pam error -->
+  <item type="label" id="pam-error">
+    <pos x="50%" y="63%" anchor="c" />
+    <normal font="Sans Bold 11" color="#af0554"/>
+    <text></text>
+  </item>
+
+</greeter>

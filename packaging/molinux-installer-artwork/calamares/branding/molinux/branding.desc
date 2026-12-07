@@ -1,0 +1,28 @@
+---
+componentName: molinux
+windowExpanding: fullscreen
+
+strings:
+    productName:         "Molinux 7.0 «Cervantes»"
+    shortProductName:    "Molinux 7.0"
+    version:             "7.0 «Cervantes» (Ubuntu 26.04 LTS · GNOME)"
+    shortVersion:        "7.0"
+    versionedName:       "Molinux 7.0 «Cervantes»"
+    shortVersionedName:  "Molinux 7.0"
+    bootloaderEntryName: "Molinux 7.0 Cervantes"
+    productUrl:          "https://github.com/oypi/MoLinux"
+    supportUrl:          "https://github.com/oypi/MoLinux/issues"
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "icon.png"
+    productWelcome:      "welcome.png"
+
+slideshow:               "show.qml"
+slideshowAPI:            2
+
+style:
+   SidebarBackground:    "#4a0d1d"
+   SidebarText:          "#fce9e1"
+   SidebarTextCurrent:   "#f0a582"
+   SidebarBackgroundCurrent: "#8f1a33"

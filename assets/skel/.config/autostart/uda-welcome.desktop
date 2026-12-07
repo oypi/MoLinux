@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=welcome
+Encoding=UTF-8
+Version=1.0
+Exec=/usr/share/uda-welcome/frontend/uda-welcome.py
+Type=Application
+X-GNOME-Autostart-enabled=true

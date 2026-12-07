@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<page>
+                <text><paragraph>Bienvenidos a Molinux, la distribución Linux oficial de la Junta de Comunidades de Castilla-La Mancha.</paragraph><paragraph>Molinux ofrece un escritorio de trabajo sencillo, cómodo e intuitivo, pero extremadamente potente. Podrá conectarse a internet, editar textos, hojas de cálculo, bases de datos, etc.</paragraph><paragraph>También podrá dar rienda suelta a su creatividad e incluso introducirse en el fascinante mundo de la programación.</paragraph></text>
+		<data>intro-image.jpg</data>	
+	</page>
+	<page>
+		<text><paragraph>Para comenzar utilizando el sistema, haga click arriba en el menú de aplicaciones.</paragraph>
+
+		<paragraph>Encontrará una serie de programas divididos en categorías que cubren toda serie de necesidades: ofimática, internet, sonido y vídeo o programación</paragraph></text>
+		<data>Aplicaciones.png</data>
+	</page>
+	<page>
+		<text><paragraph>Si quiere navegar por internet pulse el icono de Firefox.</paragraph></text>
+ 		<data>Firefox.png</data>
+	</page>
+        <page>
+                <text><paragraph>Tiene a su disposición un Centro de Control donde puede encontrar todas las opciones de configuración de su equipo</paragraph></text>
+                <data>Centro_Control.png</data>
+        </page>
+
+	<page>
+		<text><paragraph>Si lo que desea es ayuda pulse sobre el icono del salvavidas.</paragraph></text>
+		<data>Ayuda.png</data>
+	</page>
+    <page>
+      <text>
+        <paragraph>En esta nueva versión se incluyen nuevos diseños de fondos de pantalla con gran variedad de estilos.</paragraph>
+        <paragraph>Todos ellos son composiciones basadas en imágenes de lugares representativos de Castilla-La Mancha.</paragraph>
+        <!--<paragraph>Además hemos incluido un fondo de pantalla dinámico que incluye todos los fondos que han sido diseñados para esta versión.</paragraph>-->
+    <paragraph>Pulse con el botón derecho de su ratón sobre el escritorio, y seleccione "Cambiar el fondo de escritorio" para cambiarlo y ¡elija el que más le guste!</paragraph>
+      </text>
+      <data>background-selector.png</data>
+    </page>
+    <page>
+      <text>
+      <paragraph>La nueva versión de Molinux incluye el Centro de software de Molinux. Esta nueva herramienta permite gestionar todas las aplicaciones y programas del equipo, instalando y desinstalando de forma rápida y cómoda.</paragraph>
+      </text>
+      <data>Centro-software.png</data>
+    </page>
+    <page>
+      <text>
+        <paragraph>Molinux incluye OpenOffice 3.2. Esta nueva versión tiene nuevas funcionalidades como mejoras en la corrección gramatical, un nuevo tipo de subrayado, mejor gestión de archivos multimedia en las presentaciones Impress o mejoras en los gráficos y dibujos. Mantiene otras cualidades destacables como la importación a PDF y soporte para documentos de Microsoft Office.</paragraph>
+      </text>
+      <data>Openoffice.png</data>
+    </page>
+<!--    <page>
+        <text><paragraph>Molinux incorpora un asistente de migración de datos y configuraciones para ayudarnos a transferir un usuario, junto con sus datos, de Windows a Linux.</paragraph></text>
+        <data>Migradatos.png</data>
+    </page>-->
+<!--    <page>
+		<text><paragraph>Existe la posibilidad de crear una partición de rescate durante la instalación.</paragraph>
+		<paragraph>Para crearla, sólo necesitará marcar la opción correspondiente durante la instalación, en el momento de particionar los discos.</paragraph></text>
+        <data>Rescate.png</data>
+    </page>-->
+<!--    <page>
+            <text>
+                    <paragraph>Se ha añadido Ubiquity, un complemento para el navegador web Firefox que permite conectar con servicios rápidamente, como google maps, youtube o la wikipedia. Se usa un lenguaje natural y permite adaptar la sintaxis a una elegida por el usuario.</paragraph>
+            </text>
+            <data>Ubiquity.png</data>
+    </page>-->
+
+<!--    <page>
+            <text>
+                    <paragraph>Con el nuevo centro multimedia XBMC, podrá escuchar música, ver vídeos, imágenes e incluso visualizar el tiempo.</paragraph>
+	<paragraph>Puede leer archivos de cualquier fuente como discos duros, CD o internet para ver películas desde la red.</paragraph>
+            </text>
+            <data>xbmc.png</data>
+    </page>-->
+
+    <page>
+        <text>
+            <paragraph>Además, se incluyen nuevos programas y funcionalidades como por ejemplo JDownloader (Gestor de descargas), gnome-subtitles (Editor de subtítulos), soporte 7zip para file-roller, y otras muchas más.</paragraph>
+        </text>
+        <data>novedades.png</data>
+    </page>
+
+</configuration>

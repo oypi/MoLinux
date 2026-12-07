@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+<chapter id="usb" lang="es">
+ <title>Configuración adsl con modems usb</title>
+  <sect>
+   <title>Introducción</title>
+   <para>Los principales proveedores de servicios de internet o <ulink url="http://es.wikipedia.org/wiki/Proveedor_de_servicios_de_Internet">ISPs</ulink> actuales ofrecen una conexión mediante un router y en muchos caso en su versión <ulink url="http://es.wikipedia.org/wiki/Wi-Fi">Wifi</ulink>. Para todos los demás casos este documento puede ser de ayuda. 
+   </para>
+   <note>
+    <para>Esta receta es un acercamiento general a la instalación y configuración de un modem genérico usb. Para una solución más específica comprobar la página del fabricante del modem.
+    </para>
+   </note>
+  </sect>
+  <sect>
+   <title>Descargando lo necesario.</title>
+   <screen><prompt>asanchez@derives:~$ sudo aptitude install eagle-usb-modules-source eagle-usb-utils eagle-usb-data</prompt></screen>
+   <screen><prompt>asanchez@derives:~$ sudo apt-get install pppoe pppoeconf</prompt></screen>
+  </sect>
+  <sect>
+   <title>Configurando</title>
+   <para>La primera vez que se descargan los paquetes de eagle pedirá introducir la configuración de nuestro proveedor de servicio.
+    <figure>
+     <title>Configuración de eagle</title>
+     <screenshot>
+      <mediaobject>
+       <imageobject>
+        <imagedata fileref="../images/usb-eagle1.png" format="png"/>
+       </imageobject>
+      </mediaobject>
+     </screenshot>
+    </figure>
+   </para>
+   <para>Ahora elegimos cuándo se conectará a internet. Hay dos opciones más generales onboot (cuando arranque el ordenador) y onplug (cuando se conecte el modem).
+    <figure>
+     <title>Configuración de eagle 2</title>
+     <screenshot>
+      <mediaobject>
+       <imageobject>
+        <imagedata fileref="../images/usb-eagle2.png" format="png"/>
+       </imageobject>
+      </mediaobject>
+     </screenshot>
+    </figure>
+   </para>
+   <note>
+    <para>Sabemos que esta receta posiblemente no pueda aplicarse en todos los casos aun así recomendamos dejar cualquier tipo de duda en el <ulink url="http://foros.molinux.info/">foro</ulink> de &distro-name;.
+   </para>
+   </note>
+  </sect>
+</chapter>
+

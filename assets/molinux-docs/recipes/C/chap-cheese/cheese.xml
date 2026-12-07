@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Cheese" lang="es">
+  <title>Cheese</title>
+  <para>Molinux incluye<application> Cheese</application>, una aplicación para grabar vídeo y tomar fotografías con efectos interesantes para el Escritorio GNOME.</para>
+  <sect>
+    <title>Uso</title>
+    <para>La pantalla principal de<application> Cheese</application> es la siguiente:</para>
+  <figure id="cheese1">
+    <title>Pantalla principal de Cheese.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/cheese1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Pantalla principal de<application> Cheese</application>.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <para>
+ El modo predeterminado de<application> Cheese</application> es el de fotografía y se puede cambiar a vídeo si se desea.
+ </para>
+</sect>
+ <sect>
+   <title>Efectos</title>
+   <para>Para aplicar efectos a la entrada de su cámara web, pulse el <guibutton>Efectos</guibutton>. Cuando vaya a la ventana de efectos, verá una ventana similar a la siguiente:</para>
+   <figure id="cheese2">
+    <title>Efectos.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/cheese2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Efectos.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <para>Puede seleccionar numerosos efectos para aplicar a su foto. Para aplicar un efecto, simplemente pulse en el nombre o imagen encima y el botón se adquirirá una sombra azul. Si selecciona múltiples efectos, entonces todos se aplicarán a su imagen (por ejemplo, si aplica <guilabel>Hulk</guilabel> y <guilabel>Giro horizontal</guilabel>, la entrada de la cámara web se alterará para tener una sombra verde y estará boca arriba).</para>
+ </sect>
+ <sect>
+   <title>Modo foto</title>
+   <para>Cuando se abre<application> Cheese</application>, el modo foto es el predeterminado. Cuando no se esté en modo foto, pulse el botón <guibutton>Foto</guibutton> o pulse <keycombo action="simul"><keycap>Alt</keycap><keycap>F</keycap></keycombo> para cambiar al modo de fotografía. El modo de fotografía tomará una sola foto cada vez que se pulse el botón <guibutton>Tomar una foto</guibutton> o se pulse la barra espaciadora, además las fotos se guardarán al disco.
+   </para>
+ </sect>
+ <sect>
+   <title>Modo vídeo</title>
+   <para>El modo de vídeo le permite grabar vídeos cortos usando la cámara web. Cuando no esté en el modo de vídeo, pulse el botón <guibutton>Vídeo</guibutton> o pulse <keycombo action="simul"><keycap>Alt</keycap><keycap>V</keycap></keycombo> para cambiar al modo de vídeo. El modo de vídeo comenzará a grabar vídeo cada vez que pulse el botón <guibutton>Comenzar a grabar</guibutton> o pulse la barra espaciadora. El vídeo dejará de grabar y se guardará al disco cuando pulse el botón <guibutton>Parar de grabar</guibutton> o la barra espaciadora.
+   </para>
+   <para>La pantalla del modo de vídeo es igual que la del modo fotografía, excepto por el nombre del botón <guibutton>Comenzar a grabar</guibutton> o <guibutton>Parar de grabar</guibutton>, además el botón <guibutton>Vídeo</guibutton> está desactivado y en gris, mientras que el botón <guibutton>Foto</guibutton> no.
+   </para>
+ </sect>
+
+  <sect>
+    <title>Tomar una foto</title>
+    <para>Para sacar una fotografía en<application> Cheese</application>, asegúrese de estar en el modo <guilabel>Foto</guilabel>.</para>
+    <para>Para tomar una foto, aplique los efectos que desee pulsando el botón <guibutton>Efectos</guibutton>, pulse sobre los efectos que quiera como se describió en la sección anterior y pulse el botón <guibutton>Volver</guibutton>. Ahora tendrá aplicados a la entrada de cámara web los efectos que haya pulsado.</para>
+    <para>Para tomar una foto pulse el botón <guibutton>Tomar una foto</guibutton>. Entonces verá en<application> Cheese</application> una cuenta atrás desde 3. Al terminar la cuenta atrás la pantalla entera se quedará unos momentos en blanco, como un flash, y la foto que se tomó aparecerá en la galería de fotos en la parte inferior de la ventana del programa.</para>
+  </sect>
+  <sect>
+    <title>Grabar un vídeo</title>
+    <para>Para grabar un vídeo en<application> Cheese</application>, asegúrese de haber pulsado el botón <guibutton>Vídeo</guibutton></para>
+    <para>Para comenzar a grabar un vídeo pulse el botón <guibutton>Comenzar a grabar</guibutton> o pulse la barra espaciadora. En la esquina inferior derecha aparecerá el tiempo transcurrido desde el comienzo de la grabación.</para>
+    <note>
+      <para>Si parece que su vídeo funciona a saltos o tiene una tasa de fotogramas baja (sólo actualiza la imagen cada unos pocos segundos), no significa que la grabación original también sea de baja calidad. Es muy probable que la tasa de fotogramas sea mayor y más constante de lo que ve.</para>
+    </note>
+    <para>Para dejar de grabar pulse el botón <guibutton>Parar de grabar</guibutton>. El vídeo grabado aparecerá en la galería de fotos en la parte inferior de la ventana del programa.</para>
+  </sect>
+
+  <sect>
+    <title>Ver una foto o un vídeo</title>
+    <para>Para ver un vídeo o una foto, seleccione el vídeo o la foto en la galería y pulse dos veces sobre sobre su miniatura. Alternativamente puede pulsar con el botón derecho y seleccionar <guilabel>Abrir</guilabel>. Esto abrirá el archivo en la aplicación predeterminada para ese tipo de arhcivo.</para>
+  </sect>  
+  <sect>
+    <title>Guardar las fotos y vídeos en una ubicación alternativa</title>
+    <para>Para guardar una foto en un lugar alternativo de su disco duro, donde pueda encontrarla más fácilmente, seleccione la foto o vídeo que quiere guardar desde la galería, pulse con el botón derecho y seleccione <guilabel>Guardar como</guilabel> del menú emergente. Esto mostrará un diálogo estándar <guilabel>Guardar archivo</guilabel> que le permitirá renombrar la foto y elegir una ubicación.</para>
+  </sect>
+  <sect>
+    <title>Borrar una foto</title>
+    <para>Para borrar una foto de la galería, pulse con el botón izquierdo del ratón sobre ella para seleccionarla y después pulse el botón suprimir de su teclado. Alternativamente puede pulsar con el botón derecho del ratón y seleccionar <guilabel>Borrar</guilabel>.</para>
+    <para>Se le preguntará si quiere borrar la foto de la galería. Para confirmarlo, pulse el botón <guibutton>Mover a la papelera</guibutton>.</para>
+    <note>
+      <para>Esto sólo moverá la imagen a la papelera de reciclaje, además de quitar la foto de la galería. Esta acción no borra la foto de su equipo. Para eliminarla de la papelera deberá vaciar la papelera.</para>
+    </note>
+  </sect>
+  <sect>
+    <title>Enviar una foto por correo-e</title>
+    <para>Las fotos se pueden enviar por correo-e directamente desde <application>Cheese</application>. Deberá tener configurado el cliente de correo-e predeterminado con una cuenta, de otra forma tendrá que configurar una. Para enviar una foto por correo-e, seleccione en la galería la foto que quiere enviar, pulse con el botón derecho del ratón sobre ella y seleccione <guilabel>Enviar por correo-e</guilabel>.</para>
+    <para>Esto abrirá el cliente de correo predeterminado (Evolution, por ejemplo) con un nuevo mensaje de correo-e y la foto adjunta.</para>
+  </sect>
+  <sect>
+    <title>Establecer como foto de la cuenta</title>
+    <para>Para establecer una foto como la foto de su cuenta (que se pueden ver desde <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Preferencias</guisubmenu><guimenuitem>Acerca de mí</guimenuitem></menuchoice> , y también aparecerá en la ventana de entrada si se muestra una lista de nombres con fotos), seleccione la foto que quiere usar, pulse con el botón derecho del ratón y seleccione <guilabel>Establecer como foto de la cuenta</guilabel>.</para>
+  </sect>
+  <sect>
+    <title>Exportar una foto a F-Spot</title>
+    <para>Para exportar una foto a F-Spot, seleccione la foto de su álbum que quiere exportar. pulse con el botón derecho sobre ella y seleccione <guilabel>Exportar a F-Spot</guilabel>. Entonces F-Spot le preguntará F-Spot si quiere importar todas las fotos que se le envían.</para>
+    <note>
+      <para>Dependiendo de la versión de <application>Cheese</application> que esté usando actualmente, F-Spot puede preguntarle si quiere importar el conjunto de fotos completo.</para>
+    </note>
+  </sect>
+</chapter>

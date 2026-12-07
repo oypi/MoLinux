@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.2//EN" "docbookx.dtd"--> 
+<chapter id="brasero">
+  <title>Herramienta de grabación de CD/DVD: Brasero</title>
+
+  <sect id="introduccionBrasero">
+    <title>Introducción</title>
+    
+    <para>La versión documentada de esta aplicación es la 2.30.1.</para>
+    
+    <para><application>Brasero</application> es la aplicación para grabar CD/DVD oficial del escritorio GNOME. Está diseñado para ser lo más simple posible y tiene algunas características únicas que permiten a los usuarios grabar sus discos de forma rápida y sencilla.</para>
+  </sect>
+
+    <sect> 
+      <title>Inicio de <application>Brasero</application></title>
+
+      <para>Puede iniciar <application>Brasero</application> de las siguientes maneras:</para>
+      
+      <variablelist>
+        <title></title>
+        <varlistentry>
+	  <term>Desde los menús del sistema</term>
+	  <listitem><para>Seleccione <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Sonido y vídeo</guisubmenu><guimenuitem>Grabador de discos Brasero</guimenuitem></menuchoice></para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Desde la línea de órdenes</term>
+            <listitem><para>Ejecute la orden <command>brasero</command></para></listitem>
+    	</varlistentry>
+      </variablelist>
+    </sect>
+
+    <sect>
+      <title>Arranque de <application>Brasero</application></title>	
+      
+      <para>Al iniciar <application>Brasero</application>, se muestra la siguiente ventana:</para>
+      
+      <figure id="brasero-window"><title>Ventana de Brasero</title>
+        <screenshot> 
+          <mediaobject> 
+	    <imageobject><imagedata fileref="../images/brasero_window.png" format="PNG"/></imageobject>
+	  </mediaobject>
+        </screenshot>
+      </figure>
+
+    <para>La ventana de <application>Brasero</application> le permite hacer las siguientes acciones: </para>
+
+    <variablelist> 
+      <varlistentry><term>Proyecto de sonido</term> 
+	<listitem><para>Para crear un CD de sonido tradicional.</para> </listitem>
+      </varlistentry>
+      <varlistentry><term>Proyecto de datos</term> 
+	<listitem><para>Para crear un CD/DVD de datos.</para></listitem>
+      </varlistentry>
+      <varlistentry><term>Proyecto de vídeo</term> 
+	<listitem><para>Para crear un DVD de vídeo o un SVCD.</para></listitem>
+      </varlistentry>
+      <varlistentry><term>Copia de disco</term> 
+	<listitem><para>Para crear copia 1:1 de un CD/DVD.</para></listitem>
+      </varlistentry>
+      <varlistentry>
+	<term>Grabar una imagen</term>
+	<listitem><para>Para grabar una imagen de CD/DVD existente a un disco.</para></listitem>
+      </varlistentry>
+    </variablelist>
+
+  </sect>
+
+
+  <sect>
+    <title>Crear un CD de audio</title>
+    
+    <para>Para crear un CD de audio seleccione la opción <guilabel>Proyecto de sonido</guilabel> en la ventana de la aplicación.  A continuación seleccione los fichero
+s de audio que quiera grabar en el CD desde el navegador de ficheros y pulse en el botón <guibutton>Añadir</guibutton> para añadirlos al navegador de la compilación.</para>
+    
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/brasero_proyecto_audio2.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+
+    <para>A continuación, utilice el menú desplegable para seleccionar el disco en el que se va a realizar la grabación, escriba el nombre del disco y pulse el botón <
+guibutton>Grabar</guibutton> en la esquina inferior derecha y le aparecerá la siguiente ventana en la que podrá seleccionar opciones de la grabación, como por ejemplo 
+la velocidad:</para>
+    
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="brasero_proyecto_audio.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+
+     <para>Pulse sobre el botón <guibutton>Grabar</guibutton> para comenzar la grabación.</para>
+     
+ 
+ </sect>
+
+ <sect>
+    <title>Crear un CD/DVD de datos</title>
+    
+    <para>Para crear un CD/DVD de datos seleccione la opción <guilabel>Proyecto de datos</guilabel> en la ventana de la aplicación.  A continuación seleccione los fich
+eros que quiera grabar en el disco desde el navegador de ficheros y pulse en el botón <guibutton>Añadir</guibutton> para añadirlos al navegador de la compilación. A co
+ntinuación escriba el nombre del disco, seleccione el grabador y pulse el botón <guibutton>Grabar</guibutton> en la esquina inferior derecha para comenzar con la graba
+ción</para>
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/brasero_proyecto_datos.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot>
+
+  </sect>
+
+  <sect>
+    <title>Crear un DVD de vídeo o un SVCD</title>
+    <para>Para crear un DVD de vídeo o un SVCD seleccione la opción <guilabel>Proyecto de Vídeo</guilabel> en la ventana de la aplicación.  A continuación pulse es bot
+ón <guibutton>Añadir</guibutton> para seleccionar los archivos de vídeo que quiera grabar en el disco desde el panel de selección. A continuación pulse el botón <guibu
+tton>Grabar</guibutton> en la esquina inferior derecha para comenzar a grabar el disco.</para>
+
+
+    <screenshot> 
+      <mediaobject> 
+	<imageobject><imagedata fileref="../images/brasero_proyecto_video.png" format="PNG"/></imageobject>
+      </mediaobject>
+    </screenshot> 		
+  </sect>
+
+  <sect>
+    <title>Copiar un disco</title>
+	 
+    <para>Para copiar un CD/DVD seleccione la opción <guilabel>Copiar disco</guilabel> en la ventana de la aplicación. A continuación le saldrá una ventana en la que podrá seleccionar el disco que se va a copiar y el disco en el que se va a grabar. Por último pulse sobre el botón <guibutton>Copiar</guibutton> para comenzar la copia del disco.</para>
+  </sect>
+
+  <sect>
+    <title>Borrado de un CD-RW</title>
+
+    <para>Para borrar un CD-RW, seleccione <menuchoice><guimenu>Herramientas</guimenu><guimenuitem>Borrar...</guimenuitem></menuchoice>.  La aplicación mostrará una ventana en la que podrá seleccionar el disco a borrar, así como seleccionar o no la opción de borrado rápido.</para>
+  </sect>	 
+
+  <sect>
+    <title>Grabación de una imagen ISO</title>
+	  
+    <para>Para grabar una imagen ISO, seleccione la opción <guilabel>Grabar imagen</guilabel> en la ventana de la aplicación. La aplicación mostrará la siguiente ventana:</para>
+    
+      <screenshot> 
+	<mediaobject> 
+	  <imageobject><imagedata fileref="../images/brasero-burn-iso.png" format="PNG"/></imageobject>
+	</mediaobject>
+      </screenshot>
+      
+      <para>Seleccione la ruta, y tras elegir el fichero ISO que desee grabar, pulse <guibutton>Grabar</guibutton> para comenzar la grabación.</para>
+    
+  </sect>
+   
+<sect>
+  <title>Para obtener más información</title>
+  
+  <para>Para obtener más información, consulte la ayuda en línea (opción de menú <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Obtener ayuda en linea...</guimenuitem></menuchoice>) o visite los enlaces de interés indicados en la siguiente sección.</para>
+  
+  <sect3>
+    <title>Enlaces de interés</title>
+      <itemizedlist>
+	<listitem><para>Página web de Brasero: <ulink type="http" url="http://projects.gnome.org/brasero/">http://projects.gnome.org/brasero/</ulink></para></listitem>
+	<listitem><para>Manual de Brasero: <ulink type="http" url="http://library.gnome.org/users/brasero/index.html.es">http://library.gnome.org/users/brasero/index.html.es</ulink></para></listitem>
+      </itemizedlist>
+  </sect3>
+</sect>
+</chapter>
+

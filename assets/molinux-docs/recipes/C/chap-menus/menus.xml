@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+        <!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+        %xinclude;
+        <!ENTITY % globalent SYSTEM "../../libs/global.ent">
+        %globalent;
+        ]>
+  <chapter id="menus" lang="es">
+  <title>Añadir nuevas entradas al menú aplicaciones.</title>
+    <para>En esta receta se aprenderá a introducir nuevas entradas al menú aplicaciones, mover una aplicación de una sección a otra, cambiar la forma de ejecutar un programa, cambiar su icono...
+Para todo esto, la nueva versión de <application>Gnome</application> nos proporciona una herramienta muy útil para este propósito la cual podremos encontrar en el siguiente menú</para>
+    <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gnome-app-ruta.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+     </screenshot>
+    <para>Tras ejecutar la aplicación, nos aparecerá el programa con el que gestionar todo el menú "Aplicaciones"</para>
+    <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gnome-app-editor.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+     </screenshot>
+    <para>Como se puede observar, la aplicación esta dividida en dos partes.
+A la derecha se puede ver lo que es todo el menú aplicaciones con los submenús por los que esta formado.
+En la parte izquierda, nos mostrará lo que tenga el submenú que tengamos seleccionado en ese momento. Por ejemplo, si en la parte izquierda seleccionamos accesorios, en la parte derecha podremos ver todas las aplicaciones que están en accesorios.</para>
+    <note>
+      <para>Si un submenú de aplicaciones no tiene seleccionada la opción de mostrar, significa que ese menú esta vacío y no tiene ninguna aplicación colgando de el.</para>
+    </note>
+    <sect>
+      <title>Añadiendo un nuevo submenú al menú aplicaciones.</title>
+      <para>Gracias a esta aplicación, tenemos la posibilidad de añadir nuevos submenús al menú aplicaciones y colgar las aplicaciones que queramos dentro de el.</para>
+      <para>Para ello, solamente tenemos que hacer click en el botón <inlinegraphic fileref="../images/gnome-app-nuevo_menu.png" format="png"/></para>
+      <note>
+	<para>Antes de esto, aseguraos que esta seleccionado el menú aplicaciones de la parte izquierda del gestor de menús ya que de no ser así, el submenú se creara dentro del menú que este seleccionado.</para>
+      </note>
+      <para>Nos aparecerá un menú como el siguiente</para>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gnome-app-menu.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+     </screenshot>
+      <para>Aquí podremos configurar una serie de cosas:</para>
+      <itemizedlist>
+	<listitem>
+	  <para>Nombre: Es el nombre que se mostrara en el menú aplicaciones.</para>
+	</listitem>
+	<listitem>
+	  <para>Comentario: Es el comentario que aparecerá cuando dejemos el puntero del ratón sobre este menú.</para>
+	</listitem>
+	<listitem>
+	  <para>Icono: Al hacer click en el botón con la imagen de una carpeta situado a la izquierda aparecerá un explorador de archivos para seleccionar el icono que queremos ponerle a nuestro submenú.</para>
+	</listitem>
+      </itemizedlist>
+      <note>
+	<para>Para que aparezca el comentario del submenú, tiene que estar habilitado en la configuración de <application>Gnome</application>.</para>
+      </note>
+      <para>Al introducir los datos que queramos para crear nuestro menú y hacer click en aceptar, nos aparecerá el menú en la lista de la izquierda.
+En principio, nuestro submenú quedara ordenado alfabéticamente con relación al resto de submenús, pero si seleccionamos nuestro submenú en la parte derecha del programa y hacemos click en <inlinegraphic fileref="../images/gnome-app-flecha_arriba.png" format="png"/> o <inlinegraphic fileref="../images/gnome-app-flecha_abajo.png" format="png"/> nuestro submenú escalara o descenderá posiciones dependiendo  de la flecha en la que hagamos click.</para>
+    </sect>
+    <sect>
+      <title>Añadir una aplicación al submenú.</title>
+      <para>Para añadir una aplicación a nuestro submenú, lo primero que hay que hacer es seleccionarlo de la izquierda del gestor de menús y veremos que la parte derecha esta en blanco porque esta vacío.</para>
+      <note>
+	<para>Se puede añadir una aplicación a cualquier submenú. Para esto, solo basta con seleccionar el submenú del que queremos que cuelgue la aplicación y seguir los pasos que a continuación se describen.</para>
+      </note>
+      <para>Hacemos click en el botón <inlinegraphic fileref="../images/gnome-app-nueva_entrada.png" format="png"/></para>
+      <para>Nos aparecerá una pantalla como la siguiente</para>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gnome-app-nueva_entrada_editor.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+     </screenshot>
+      <para>Como puede observase, tiene una serie de parámetros de configuración para la aplicación de nuestro submenú:</para>
+      <itemizedlist>
+        <listitem>
+	  <para>Tipo: Sirve para seleccionar el tipo de aplicación que queremos.</para>
+	</listitem>
+	<listitem>
+	  <para>Nombre: Es el nombre de la aplicación que aparecerá en el submenú creado con anterioridad.</para>
+	</listitem>
+	<listitem>
+	  <para>Comando: Es el ejecutable del programa que queremos lanzar. Por ejemplo si pusiéramos <application>gedit</application>, al hacer click en ese icono, nos lanzará la aplicación <application>gedit</application>. Pulsando el botón "navegar" podremos buscar el ejecutable de forma gráfica navegando por el árbol de directorios de nuestro sistema.</para>
+	</listitem>
+        <listitem>
+	  <para>Comentario: Comentario que aparece cuando dejamos el puntero del ratón parado sobre la aplicación.</para>
+	</listitem>
+      </itemizedlist>
+      <para>Al hacer click en aceptar, aparecerá el nuevo icono en la parte derecha del gestor y si estábamos introduciendo una aplicación en un menú vacío.</para>
+      <note>
+	<para>Los cambios que se produzcan por medio de esta aplicación, no tendrán efecto hasta que la misma no sea cerrada.</para>
+      </note>
+    </sect>
+    <sect>
+      <title>Ordenando las aplicaciones de un submenú a nuestro gusto.</title>
+      <para>Para cambiar el orden de las aplicaciones que tenemos dentro de un submenú bastará con seleccionar el submenú a ordenar, en la parte izquierda del gestor de menús seleccionamos la aplicación a mover y por medio de los iconos de las flechas <inlinegraphic fileref="../images/gnome-app-flecha_arriba.png" format="png"/> <inlinegraphic fileref="../images/gnome-app-flecha_abajo.png" format="png"/> organizamos los iconos a nuestro gusto.
+También tenemos la opción de introducir separadores entre aplicaciones en un mismo submenú por medio del botón <inlinegraphic fileref="../images/gnome-app-nuevo_separador.png" format="png"/></para>
+    </sect>
+  </chapter>

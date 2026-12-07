@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<note version="0.3" xmlns:link="http://beatniksoftware.com/tomboy/link" xmlns:size="http://beatniksoftware.com/tomboy/size" xmlns="http://beatniksoftware.com/tomboy">
+  <title>Bienvenido a Molinux</title>
+  <text xml:space="preserve"><note-content version="0.1"><bold>Bienvenido a Molinux</bold>
+
+Puede crear nuevas notas para mantener sus ideas seleccionando el elemento «Crear nota nueva» del menú de la aplicación situado en el panel de GNOME. Su nota se guardará automáticamente.
+
+Después organice las notas que cree enlazando las notas relacionadas y sus ideas de una forma conjunta.
+
+Las notas se pueden enlazar subrayando el texto en la nota actual y pulsando el botón <bold>Enlazar</bold> en la barra de herramientas. Al hacerlo se creará una nueva nota así como subrayar el título de la nueva nota en la nota actual.
+
+Cambiar el título de una nota hará que se actualicen los enlaces presentes en otras notas. Esto previene que aparezcan enlaces rotos cuando se renombra una nota.
+
+Además, si escribe el nombre de otra nota en su nota actual, se enlazará automáticamente.
+</note-content></text>
+  <last-change-date>2009-06-18T11:40:16.3366650+00:00</last-change-date>
+  <create-date>2007-11-28T20:59:15.9879280+00:00</create-date>
+  <cursor-position>0</cursor-position>
+  <width>500</width>
+  <height>430</height>
+  <x>0</x>
+  <y>0</y>
+  <open-on-startup>False</open-on-startup>
+</note>

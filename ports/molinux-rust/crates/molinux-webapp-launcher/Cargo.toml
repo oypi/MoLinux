@@ -1,0 +1,16 @@
+[package]
+name = "molinux-webapp-launcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "molinux-webapp"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+webkit6.workspace = true
+clap.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

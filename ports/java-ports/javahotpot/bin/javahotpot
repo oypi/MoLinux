@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Modernized safe XDG launcher for Java Hot Potatoes 6.1 on Molinux 2026 (OpenJDK 21)
+set -euo pipefail
+
+APP_DIR="${HOTPOT_SHARE_DIR:-/usr/share/javahotpot}"
+CFG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/javahotpot"
+PREFS_FILE="$CFG_DIR/Library/Preferences/com.halfbakedsoftware/hotpot6prefs.xml"
+
+mkdir -p "$CFG_DIR"
+
+if [ ! -f "$PREFS_FILE" ]; then
+    cp -a "$APP_DIR/Library" "$CFG_DIR/"
+    [ -d "$APP_DIR/interface" ] && cp -a "$APP_DIR/interface" "$CFG_DIR/"
+fi
+
+# Safely materialize empty template paths using Python stdlib (no destructive rm -rf or /tmp races)
+if [ -f "$PREFS_FILE" ] && grep -q '<prefs-path-file></prefs-path-file>' "$PREFS_FILE"; then
+    PREFS_FILE="$PREFS_FILE" APP_DIR="$APP_DIR" python3 - <<'PY'
+import os
+prefs = os.environ["PREFS_FILE"]
+app = os.environ["APP_DIR"]
+with open(prefs, "r", encoding="utf-8", errors="replace") as f:
+    xml = f.read()
+xml = xml.replace("<prefs-path-file></prefs-path-file>", f"<prefs-path-file>{prefs}</prefs-path-file>")
+xml = xml.replace("<interface-file></interface-file>", f"<interface-file>{app}/interface/JHP6Spanish.xml</interface-file>")
+xml = xml.replace("<config-file></config-file>", f"<config-file>{app}/config/espanol6.cfg</config-file>")
+xml = xml.replace("<source-folder></source-folder>", f"<source-folder>{app}/source</source-folder>")
+with open(prefs, "w", encoding="utf-8") as f:
+    f.write(xml)
+PY
+fi
+
+export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Duser.home=$CFG_DIR -Dawt.useSystemAAFontSettings=on -Dswing.aatext=true -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel"
+cd "$APP_DIR"
+exec java -cp "$APP_DIR:$APP_DIR/hotpot6.jar" -jar "$APP_DIR/hotpot6.jar" "$@"

@@ -1,0 +1,8 @@
+[GdmGreeterTheme]
+Greeter=Molino.xml
+Name=Molino
+Description=Tema predeterminado de Molinux
+Author=Molinux Team
+Copyright=(c) 2005 JCCM.
+Screenshot=screenshot.png
+X-Ubuntu-Gettext-Domain=molinux-artwork

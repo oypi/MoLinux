@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Manual de Dirección y TIC (Molinux)
+GenericName=Flota Escolar, Seguridad Anti-Malware y Modo Protegido
+Comment=Guía técnica local para coordinadores TIC y dirección de centros
+Exec=firefox --new-tab file:///usr/share/molinux-artwork/home/docs/manual-direccion-tic.html
+Icon=security-high
+Terminal=false
+Type=Application
+Categories=Molinux;System;Settings;
+StartupNotify=true

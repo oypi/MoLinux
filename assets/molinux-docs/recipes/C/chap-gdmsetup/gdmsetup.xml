@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+        <!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+        %xinclude;
+        <!ENTITY % globalent SYSTEM "../../libs/global.ent">
+        %globalent;
+        ]>
+  <chapter id="gdmsetup" lang="es">
+  <title>Como cambiar el tema de inicio de sesión.</title>
+    <para>En esta receta se aprenderá a configurar el tema de inicio de sesión para personalizarlo y ponerlo a nuestro gusto.</para>
+    <note>
+      <para>La configuración de <application>gdm</application> tiene muchos parámetros de configuración, pero en esta recetan el cambio de tema de inicio de sesión.</para>
+    </note>
+    <para>Para ello, tenemos que seleccionar el siguiente programa</para>
+    <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gdm-ruta.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+     </screenshot>
+    <para>Al ejecutarlo nos pedirá la clave de usuario y tras introducirla, nos aparecerá <application>gdmsetup</application> que es la utilidad para hacer los cambios en el <application>gdm</application></para>
+    <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/gdm-gdmsetup.png" format="png"/>
+          </imageobject>
+        </mediaobject>
+    </screenshot>
+    <para>Como podemos observar, aparecen varias pestañas en las que podemos elegir las opciones que deseemos para configurar la ventana de entrada a nuestro gusto."</para>
+    <tip>
+      <para>Se pueden obtener nuevos temas para <application>gdm</application> en la pagina <ulink url="http://www.gnome-look.org/">Gnome-look</ulink></para>
+    </tip>
+  </chapter>

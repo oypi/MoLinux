@@ -1,0 +1,16 @@
+[package]
+name = "uda-welcome-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "uda-welcome"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+quick-xml.workspace = true
+gstreamer.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper>
+    <name>Merlin 01</name>
+    <filename>/usr/share/backgrounds/merlin01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Merlin 01 Panorámico</name>
+    <filename>/usr/share/backgrounds/merlin01-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Merlin 02</name>
+    <filename>/usr/share/backgrounds/merlin02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Merlin 02 Panorámico</name>
+    <filename>/usr/share/backgrounds/merlin02-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida Wallpaper</name>
+    <filename>/usr/share/backgrounds/zoraida-wallpaper.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida Wallpaper Panoramico</name>
+    <filename>/usr/share/backgrounds/zoraida-wallpaper-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida Educativa 01</name>
+    <filename>/usr/share/backgrounds/zoraida-edu01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida Educativa 02</name>
+    <filename>/usr/share/backgrounds/zoraida-edu02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 01</name>
+    <filename>/usr/share/backgrounds/zoraida01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 02</name>
+    <filename>/usr/share/backgrounds/zoraida02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 03</name>
+    <filename>/usr/share/backgrounds/zoraida03.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 04</name>
+    <filename>/usr/share/backgrounds/zoraida04.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 05</name>
+    <filename>/usr/share/backgrounds/zoraida05.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 06</name>
+    <filename>/usr/share/backgrounds/zoraida06.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 07</name>
+    <filename>/usr/share/backgrounds/zoraida07.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 08</name>
+    <filename>/usr/share/backgrounds/zoraida08.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Zoraida 09</name>
+    <filename>/usr/share/backgrounds/zoraida09.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 01</name>
+    <filename>/usr/share/backgrounds/adarga01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 02</name>
+    <filename>/usr/share/backgrounds/adarga02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 03</name>
+    <filename>/usr/share/backgrounds/adarga03.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 04</name>
+    <filename>/usr/share/backgrounds/adarga04.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 05</name>
+    <filename>/usr/share/backgrounds/adarga05.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 06</name>
+    <filename>/usr/share/backgrounds/adarga06.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 07</name>
+    <filename>/usr/share/backgrounds/adarga07.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Adarga 08</name>
+    <filename>/usr/share/backgrounds/adarga08.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Toboso 01</name>
+    <filename>/usr/share/backgrounds/toboso01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Toboso 02</name>
+    <filename>/usr/share/backgrounds/toboso02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Toboso 03</name>
+    <filename>/usr/share/backgrounds/toboso03.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Toboso 04</name>
+    <filename>/usr/share/backgrounds/toboso04.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 01</name>
+    <filename>/usr/share/backgrounds/dorotea01.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 01 (Panorámico)</name>
+    <filename>/usr/share/backgrounds/dorotea01-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 02</name>
+    <filename>/usr/share/backgrounds/dorotea02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 02 (Panorámico)</name>
+    <filename>/usr/share/backgrounds/dorotea02-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 03</name>
+    <filename>/usr/share/backgrounds/dorotea03.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Dorotea 03 (Panorámico)</name>
+    <filename>/usr/share/backgrounds/dorotea03-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Montesinos 02</name>
+    <filename>/usr/share/backgrounds/montesinos02.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Montesinos 02 (Panorámico)</name>
+    <filename>/usr/share/backgrounds/montesinos02-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Montesinos 03</name>
+    <filename>/usr/share/backgrounds/montesinos03.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Montesinos 03 (Panorámico)</name>
+    <filename>/usr/share/backgrounds/montesinos03-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor/>
+    <scolor/>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+</wallpapers>

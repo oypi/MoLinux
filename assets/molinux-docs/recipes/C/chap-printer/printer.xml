@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="printer" lang="es">
+  <title>Configurar la impresora</title>
+
+  <sect id="Impresoras">
+    <title>Impresoras</title>
+    <para>Si lo que desea es configurar su impresora para que funcione en Molinux. Acuda al programa situado en
+        <menuchoice>
+                  <guisubmenu>Sistema</guisubmenu>
+                  <guisubmenu>Administración</guisubmenu>
+                  <guimenuitem>Imprimiendo</guimenuitem>
+        </menuchoice>
+    </para>
+
+
+      <para>Este programa permite instalar impresoras, gestionar las instaladas, eliminar alguna de las existentes, así como gestionar la impresión. La pantalla inicial es la siguiente:
+      <figure>
+        <title>Pantalla inicial</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/impresora1.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </para>
+
+   </sect>
+
+   <sect id="Instalar_impresora">
+      <title>Instalar impresora</title>
+      <para>Para instalar una impresora nos dirigiremos al botón <guibutton>Añadir</guibutton>. A continuación se nos abrirá una ventana como la que vemos a continuación.
+       <figure>
+          <title>Añadir una impresora: conexión de impresora</title>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/impresora2.png"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      <para>En esta ventana seleccionaremos la impresora que deseamos instalar (la aplicación cargará automáticamente todas las impresoras que encuentre conectadas al equipo, bien sea directamente, o bien por red), en nuestro caso es una impresora de red. A continuación pulsaremos sobre el botón <guibutton>Adelante</guibutton> y la aplicación comenzará a cargar los controladores correspondientes al dispositivo seleccionado. Una vez hecho esto, aparecerá una ventana como la siguiente, en la que podemos indicar el nombre y una descripción de la impresora.</para>
+        <figure>
+          <title>Añadir una impresora: nombre y descripcion</title>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/impresora3.png"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      <para>Una vez realizados estos pasos, ya tendremos configurada nuestra impresora y podremos configurar sus opciones.</para>
+        <figure>
+          <title>Añadir una impresora: configurar opciones</title>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/impresora6.png"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+      </para>
+    </sect>
+
+</chapter>

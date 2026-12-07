@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Manual del Profesorado (Molinux)
+GenericName=Pizarra Digital OpenBoard, DNIe/FNMT, AutoFirma y TCOS NG
+Comment=Guía local sin conexión para docentes de Castilla-La Mancha
+Exec=firefox --new-tab file:///usr/share/molinux-artwork/home/docs/manual-profesorado.html
+Icon=/usr/share/pixmaps/molinux-help.png
+Terminal=false
+Type=Application
+Categories=Molinux;Education;
+StartupNotify=true

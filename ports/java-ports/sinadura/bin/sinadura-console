@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Modernized Sinadura console CLI launcher for Molinux 2026 (OpenJDK 21 + OpenSC DNIe)
+set -euo pipefail
+
+if [ "$#" -eq 0 ] || [ "${1:-}" = "-h" ] || [ "${1:-}" = "--help" ]; then
+    cat <<'USAGE'
+Uso: sinadura-console -input <pdf_entrada> -output <pdf_salida> -preferences <archivo.properties>
+Firma digital de documentos PDF mediante Sinadura 2.1.0 (OpenJDK 21 + OpenSC DNIe).
+USAGE
+    exit 0
+fi
+
+SYS_SHARE="${SINADURA_SHARE_DIR:-/usr/share/sinadura}"
+USER_STATE="${XDG_DATA_HOME:-$HOME/.local/share}/sinadura"
+
+mkdir -p "$USER_STATE/resources"
+if [ ! -d "$USER_STATE/resources/preferences" ] && [ -d "$SYS_SHARE/resources" ]; then
+    cp -a "$SYS_SHARE/resources/." "$USER_STATE/resources/"
+fi
+
+CP="$USER_STATE:$SYS_SHARE"
+for jar in "$SYS_SHARE/lib/"*.jar; do
+    [ -e "$jar" ] || continue
+    case "$(basename "$jar")" in
+        x86-*|izpack-*) continue ;;
+        *) CP="$CP:$jar" ;;
+    esac
+done
+
+cd "$USER_STATE"
+exec java \
+    --add-opens=java.base/java.lang=ALL-UNNAMED \
+    --add-opens=java.base/java.util=ALL-UNNAMED \
+    -Dapp.name="sinadura-console" \
+    -Dapp.repo="$SYS_SHARE/lib" \
+    -Dbasedir="$USER_STATE" \
+    -classpath "$CP" \
+    net.esle.sinadura.core.Sinadura "$@"

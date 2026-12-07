@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Gru" lang="es">
+  <title>Recuperar el menú de arranque con <application>Gru</application></title>
+
+  <sect>
+    <title>Recuperar el menú de arranque con Gru</title>
+    <para>Molinux incluye<application> Gru</application>, una aplicación muy sencilla para recuperar el menú de arranque.</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>Para acceder a ella diríjase al menú <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Recuperador del menú de arranque (Gru)</guimenuitem></menuchoice>.</para>
+
+        <figure id="menu-gru">
+            <title>Acceder a <application>Gru</application>.</title>
+            <screenshot>
+              <mediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/gru1.png" format="PNG"/>
+                </imageobject>
+                <textobject>
+                  <phrase>Acceder a <application>Gru</application>.</phrase>
+                </textobject>
+              </mediaobject>
+            </screenshot>
+        </figure>
+      </listitem>
+
+      <listitem>
+        <para>Al iniciar la aplicación aparecerá una pantalla como la siguiente, donde deberá elegir la partición donde ha instalado Molinux.</para>
+
+        <figure id="elegir-particion-gru">
+            <title>Elegir la partición donde se ha instalado Molinux.</title>
+            <screenshot>
+              <mediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/gru2.png" format="PNG"/>
+                </imageobject>
+                <textobject>
+                  <phrase>Elegir la partición donde se ha instalado Molinux.</phrase>
+                </textobject>
+              </mediaobject>
+            </screenshot>
+        </figure>
+      </listitem>
+
+      <listitem>
+        <para>Una vez seleccionada la partición le aparecerá otra pantalla donde podrá elegir dónde instalar el menú de arranque, en el sector de arranque o en la partición de Molinux. Por defecto, el menú de arranque está instalado en el sector de arranque.</para>
+
+        <figure id="menu-arranque-gru">
+            <title>Elegir donde instalar el menú de arranque.</title>
+            <screenshot>
+              <mediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/gru3.png" format="PNG"/>
+                </imageobject>
+                <textobject>
+                  <phrase>Elegir donde instalar el menú de arranque.</phrase>
+                </textobject>
+              </mediaobject>
+            </screenshot>
+        </figure>
+
+      <figure id="menu-arranque2-gru">
+            <title>Elegir donde instalar el menú de arranque.</title>
+            <screenshot>
+              <mediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/gru4.png" format="PNG"/>
+                </imageobject>
+                <textobject>
+                  <phrase>Elegir donde instalar el menú de arranque.</phrase>
+                </textobject>
+              </mediaobject>
+            </screenshot>
+        </figure>
+      </listitem>
+
+      <listitem>
+        <para>Tras haber realizado estos pasos le aparecerá una ventana en la que le indica el texto que verá en el menú de arranque.</para>
+
+        <figure id="texto-gru">
+            <title>Texto del menú de arranque.</title>
+            <screenshot>
+              <mediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/gru5.png" format="PNG"/>
+                </imageobject>
+                <textobject>
+                  <phrase>Texto del menú de arranque.</phrase>
+                </textobject>
+              </mediaobject>
+            </screenshot>
+        </figure>
+      </listitem>
+
+    </itemizedlist>
+
+    <para>Una vez hecho esto habrá recuperado su menú de arranque.</para>
+
+  </sect>
+</chapter>

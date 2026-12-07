@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Apparmor" lang="es">
+  <title>Protege tu equipo: Apparmor</title>
+  <sect>
+    <title>Introducción</title>
+    <para><application>Apparmor</application> ("Application Armor") es un programa de seguridad para Linux, lanzado bajo la licencia GPL. <application>Apparmor</application> permite al administrador del sistema asociar a cada programa un perfil de seguridad que restrinja las capacidades de ese programa. Complementa el modelo tradicional de control de acceso discrecional de Unix (DAC) proporcionando el control de acceso obligatorio (MAC).</para>
+    <para>Además de la especificación manual de perfiles, <application>Apparmor</application> incluye un modo de aprendizaje, en el que las violaciones del perfil son registradas pero no prevenidas. Este registro puede utilizarse para crear un perfil basado en el comportamiento típico del programa.</para>
+    <para>Está implementado utilizando la interfaz del núcleo "Linux Security Modules".</para>
+    <para>La versión documentada de <application>Apparmor</application> es la 2.1.</para>
+  </sect>
+  <sect>
+    <title>Ejecución de Apparmor</title>
+    <para>La utilización de <application>Apparmor</application> es exclusivamente desde la línea de comandos. A continuación se veran algunos ejemplos de su operación.</para>
+    <para>En algunos ejemplos se usa la denominación perfil.app, que hace referencia a un perfil creado en la carpeta de <application>AppArmor</application>; por lo general se debe cambiar por el nombre real, como puede ser <emphasis>ping</emphasis>, <emphasis>ifconfig</emphasis> o <emphasis>cupsd</emphasis>.</para>
+
+    <para>Estado actual de la herramienta y los perfiles.</para>
+    <para><emphasis role="bold">sudo apparmor_status</emphasis></para> 
+
+    <para>Activa un perfil en modo complain.</para>
+    <para><emphasis role="bold">sudo aa-complain /bin/ping</emphasis></para>
+
+    <para>Activa todos los perfiles en modo complain.</para>
+    <para><emphasis role="bold">sudo aa-complain /etc/apparmor.d/*</emphasis></para>
+
+    <para>Deshabilita la operación completa. Elimina también la entrada del arranque del equipo.</para>
+    <para><emphasis role="bold">sudo /etc/init.d/apparmor kill</emphasis></para>
+    <para><emphasis role="bold">sudo update-rc.d -f apparmor remove</emphasis></para>
+
+    <para>Habilita la operación de AppArmor.</para>
+    <para><emphasis role="bold">sudo /etc/init.d/apparmor start</emphasis></para>
+    <para><emphasis role="bold">sudo update-rc.d apparmor start 37 S</emphasis></para>
+
+    <para>Detiene la ejecución.</para>
+    <para><emphasis role="bold">sudo /etc/init.d/apparmor stop</emphasis></para>
+
+    <para>Recarga la configuración y los perfiles.</para>
+    <para><emphasis role="bold">sudo /etc/init.d/apparmor reload</emphasis></para>
+    <para><emphasis role="bold">sudo /etc/init.d/apparmor force-reload</emphasis></para>
+
+    <para>Recarga un sólo perfil.</para>
+    <para><emphasis role="bold">cat /etc/apparmor.d/perfil.app | sudo apparmor_parser -r</emphasis></para>
+
+    <para>Activa un perfil.</para>
+    <para><emphasis role="bold">sudo rm /etc/apparmor.d/disable/perfil.app</emphasis></para>
+    <para><emphasis role="bold">sudo cat /etc/apparmor.d/perfil.app | sudo apparmor_parser -a</emphasis></para>
+
+    <para>Desactiva un sólo perfil.</para>
+    <para><emphasis role="bold">sudo ln -s /etc/apparmor.d/perfil.app /etc/apparmor.d/disable/</emphasis></para>
+    <para><emphasis role="bold">sudo apparmor_parser -R /etc/apparmor.d/perfil.app</emphasis></para>
+ 
+  </sect>
+  
+  <sect>
+    <title>Enlaces de interés</title>
+    <itemizedlist>
+      <listitem>
+	<para>Información general: <ulink url="http://es.wikipedia.org/wiki/AppArmor">http://es.wikipedia.org/wiki/AppArmor</ulink></para>
+      </listitem>
+      <listitem>
+	<para>Información sobre la herramienta: <ulink url="https://help.ubuntu.com/community/AppArmor/">https://help.ubuntu.com/community/AppArmor/</ulink></para>
+      </listitem>
+    </itemizedlist>
+  </sect>
+</chapter>

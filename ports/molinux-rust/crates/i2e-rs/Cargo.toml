@@ -1,0 +1,20 @@
+[package]
+name = "i2e-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "i2e"
+path = "src/main.rs"
+
+[[bin]]
+name = "i2e-cli"
+path = "src/bin/i2e_cli.rs"
+
+[dependencies]
+gtk4.workspace = true
+regex.workspace = true
+clap.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Sbackup" lang="es">
+  <title>Copias de seguridad: <application>Simple Backup</application></title>
+  <para>Molinux incluye<application> Simple Backup</application>, una aplicación para la gestión de copias de seguridad.</para>
+
+  <sect>
+    <title>Introducción</title>
+    <para>Los datos se pueden perder de diferentes formas, algunas de ellas debido a fallos de hardware, o por haber borrado o sobreescrito un fichero accidentalmente. Otros datos se pierden por desastres naturales u otras causas que están fuera de tu control.</para>
+    <para>Podemos utilizar una herramienta para hacer copias de seguridad y restaurarlas de forma sencilla llamada <application>Simple Backup Suite</application>, o <application>sbackup</application> de manera abreviada.</para>
+    <para><application>SBackup</application> es una aplicación sencilla de escritorio para hacer copias de seguridad. Esta herramienta puede realizar copias de seguridad de cualquier subconjunto de archivos y directorios. Se pueden definir exclusiones mediante expresiones regulares. Se puede definir un máximo de tamaño individual para cada archivo. Las copias de seguridad se pueden salvar en cualquier directorio local o remoto soportado por gnome-vfs. Hay una interfaz Gnome GUI para configuración y restauración.</para>
+  </sect>
+  <sect>
+    <title>Hacer una copia de seguridad</title>
+    <para>Para acceder a <application>sbackup</application> debe ir al menú de <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Simple Backup Config.</guimenuitem></menuchoice></para>
+    <para>Le aparecerá una pantalla solicitándole el password. Introduzca su password y haga click en <guibutton>ok</guibutton>.</para>
+    <figure id="sbackup1">
+      <title>Entrada a sbackup.</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/sbackup1.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Entrada a sbackup.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+    <para>A continuación podrá ver una pantalla como la siguiente, donde podrá configurar las opciones de la copia de seguridad. La primera pestaña contiene las opciones generales.</para>
+    <figure id="sbackup2">
+      <title>Pantalla principal de sbackup.</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/sbackup2.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Pantalla principal de sbackup.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+    <para><application>Sbackup</application> tiene tres modos de uso.</para>
+  </sect>
+    <sect>
+      <title>Parámetros de copia de respaldo recomendados</title>
+      <para>Si es un nuevo usuario de Molinux o no está seguro de qué debería hacer una copia de respaldo. Esta opción realizará una copia de respaldo diaria de su directorio /home y de los datos del sistema situados en /etc, en /usr/local y en /var. Se excluirán los archivos que superen los 100MB. Por defecto esta copia de respaldo se almacenará en /var/backup.</para>
+    </sect>
+    <sect>
+      <title>Ajustes de copia de respaldo personalizados</title>
+      <para>Es igual que la opción anterior, solo que en esta ocasión podrá cambiar las opciones, excluir archivos, modificar la periodicidad de la copia de respaldo, así como especificar el directorio donde almacenarla.</para>
+    </sect>
+    <sect>
+      <title>Copias de respaldo manuales</title>
+      <para>Si desea hacer una copia de respaldo de algunos archivos de vez en cuando esta es la opción adecuada. Puede pulsar el boton <guibutton>Generar copia de respaldo!</guibutton> para realizar una copia de respaldo manual seleccionando las opciones deseadas en las diferentes solapas de la aplicación. Con esta opción podrá especificar el directorio donde se almacenará la copia de respaldo.</para>
+      <para>A continuación podrá ver un ejemplo de configuración de una copia de respaldo manual.</para>
+      <para>Si selecciona la solapa <emphasis>Incluir</emphasis>, podrá incluir todos los ficheros y directorios que desee para la creación de la copia de respaldo.</para>
+      <figure id="sbackup3">
+        <title>Propiedades de la copia de respaldo.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup3.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Propiedades de la copia de respaldo.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Si pulsa sobre el botón <guibutton>Añadir archivo</guibutton> podrá ver una pantalla como la siguiente donde podrá seleccionar los archivos que desee.</para>
+      <figure id="sbackup4">
+        <title>Incluir archivo.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup4.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Incluir archivo.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Si pulsa sobre el botón <guibutton>Añadir directorio</guibutton> podrá ver una pantalla como la siguiente donde podrá seleccionar el directorio que desee hacer copia de respaldo.</para>
+      <figure id="sbackup5">
+        <title>Incluir directorio.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup5.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Incluir directorio.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>La siguiente opción es <emphasis>Excluir</emphasis>. Aquí podrá excluir los archivos y directorios que no desee hacer copia de respaldo. Puede excluir rutas, tipos de archivo, expresiones regulares y el tamaño máximo de archivos y directorios.</para>
+      <figure id="sbackup6">
+        <title>Excluir rutas y archivos.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup6.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Excluir rutas y archivos.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>La siguiente opción es <emphasis>Destino</emphasis>. La ruta por defecto es /var/backup. Si desea cambiar el directorio donde almacenar la copia de respaldo puede seleccionar la opción <emphasis>Use directorio local de copia de respaldo personalizado</emphasis> e introduzca la ruta.</para>
+    <figure id="sbackup7">
+        <title>Destino de la copia de respaldo.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup7.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Destino de la copia de respaldo.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Ahora puede seleccionar la opción <emphasis>Hora</emphasis>. Aquí puede programar cuando desea ejecutar la copia de respaldo.</para>
+      <figure id="sbackup8">
+        <title>Programación de la copia de respaldo.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup8.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Programación de la copia de respaldo.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Las opciones disponibles para la copia de restauración que puede ver en la siguiente pantalla son: horario, diario, semanal, mensual y personalizado.</para>
+    <figure id="sbackup9">
+        <title>Opciones para la programación de la copia de restauración.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup9.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Opciones para la programación de la copia de restauración.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>La siguiente opción es <emphasis>Purgando</emphasis>. Aquí podrá seleccionar copias de respaldo antiguas o incompletas y establecer el número de días para purgar después de completado. Todos los ajustes modificados requieren que pulse el botón <guibutton>Guardar</guibutton> para salvar los ajustes.</para>
+      <figure id="sbackup10">
+        <title>Purgando las copias de respaldo antiguas o incompletas.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup10.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Purgando las copias de respaldo antiguas o incompletas.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Ahora si quiere hacer la copia de respaldo pulse en <guibutton>Generar copia de respaldo!</guibutton>. Al pulsar dicho botón se inicia un proceso en segundo plano con el id del proceso que se le muestra.</para>
+    </sect>
+
+  <sect id="restore-sbackup">
+  <title>Restaure sus datos</title>
+  <para>Si desea restaurar sus copias de respaldo debe ir al menú de <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Simple Backup Restore.</guimenuitem></menuchoice></para>
+  <para>Una vez se haya abierto podrá ver una pantalla como la siguiente. Aquí podrá seleccionar el directorio fuente y las copias de respaldo disponibles. Elija los archivos y directorios que desee restaurar y pulse en el botón <guibutton>Restaurar</guibutton>.</para>
+      <figure id="sbackup11">
+        <title>Restaurando sus datos.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup11.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Restaurando sus datos.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <note>
+        <para>Por defecto, los archivos y directorios restaurados tienen permisos de super usuario. Esto es porque <application>sbackup</application> trabaja con permisos de super usuario. Necesita cambiar dichos permisos de archivos o directorios utilizando chmod, o pulsando con el botón derecho del ratón y seleccionando las propiedades del archivo o directorio.</para>
+      </note>
+  </sect>
+  <sect id="remote-sbackup">
+    <title>Destino de copia de respaldo en un directorio remoto</title>
+    <para>Una buena opción que tiene <application>sbackup</application> es poder almacenar una copia de respaldo en un directorio remoto. Para ello nos da la opción la opción de utilizar SSH o FTP. Para utilizar esta opción debe ir al menú de <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Simple Backup Config.</guimenuitem></menuchoice> Una vez abierta la aplicación, debe seleccionar la solapa <emphasis>Destino</emphasis>. Aquí encontrará la opción <emphasis>Use un directorio remoto (SSH o FTP)</emphasis>, seleccione dicha opción e introduzca ssh:// o ftp:// seguido de nombre_usuario:contraseña, después @, después el host remoto al que conectar y por último el directorio remoto.</para>
+    <figure id="sbackup12">
+        <title>Copia de respaldo en directorio remoto.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/sbackup12.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Copia de respaldo en directorio remoto.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+    </figure>
+    <note>
+      <para><application>Sbackup</application> no crea un nuevo archivo de copia de respaldo cada vez que se ejecuta, sino que crea una copia de respaldo incremental. Esto significa que actualiza la última copia de respaldo con los archivos que han sido modificados o creados. Los ficheros que no han sido modificados desde la última copia de respaldo no son cambiados.</para>
+    </note>
+  </sect>
+  <sect id="command-line-sbackup">
+    <title>Configuración de <application>sbackup</application> desde la línea de comandos</title>
+    <para>Si desea configurar <application>sbackup</application> debe editar el archivo /etc/sbackup.conf.</para>
+    <para>Restaurar copia de respaldo desde la línea de comandos</para>
+    <para>Ejecute</para>
+    <para><emphasis role="bold">sudo srestore.py /var/backup/2008-06-12_03 /home/usuario /home/usuario/directorio</emphasis></para>
+    <para>Puede omitir el último parámetro para restaurar en el mismo directorio.</para>
+  </sect>
+</chapter>

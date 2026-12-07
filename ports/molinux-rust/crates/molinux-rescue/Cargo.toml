@@ -1,0 +1,14 @@
+[package]
+name = "molinux-rescue"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "molinux-rescue"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

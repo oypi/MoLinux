@@ -1,0 +1,71 @@
+# Molinux 7.0 «Cervantes» Plymouth Script
+# Preserva la paleta guinda institucional (#8F1A33 -> #3B0914) y puntos de progreso.
+
+Window.SetBackgroundTopColor(0.28, 0.04, 0.09);
+Window.SetBackgroundBottomColor(0.56, 0.10, 0.20);
+
+bg_img = Image("splash_bg.png");
+if (bg_img) {
+    win_w = Window.GetWidth();
+    win_h = Window.GetHeight();
+    if (win_w > 0 && win_h > 0) {
+        scaled_bg = bg_img.Scale(win_w, win_h);
+        if (scaled_bg) {
+            bg_sprite = Sprite(scaled_bg);
+            bg_sprite.SetPosition(Window.GetX(), Window.GetY(), -100);
+        }
+    }
+}
+
+logo.image = Image("molinux_logo.png");
+logo_bottom_y = Window.GetY() + Window.GetHeight() * 0.48;
+if (logo.image) {
+    logo.sprite = Sprite(logo.image);
+    logo.x = Window.GetX() + Window.GetWidth() / 2 - logo.image.GetWidth() / 2;
+    logo.y = Window.GetY() + Window.GetHeight() * 0.42 - logo.image.GetHeight() / 2;
+    logo.sprite.SetPosition(logo.x, logo.y, 10);
+    logo_bottom_y = logo.y + logo.image.GetHeight();
+}
+
+dot_off = Image("progress_dot_off.png");
+dot_on = Image("progress_dot_on.png");
+num_dots = 5;
+dot_y = logo_bottom_y + 28;
+if (dot_off && dot_on) {
+    dots_width = num_dots * (dot_off.GetWidth() + 14);
+    start_x = Window.GetX() + Window.GetWidth() / 2 - dots_width / 2;
+    for (i = 0; i < num_dots; i++) {
+        dot_sprite[i] = Sprite(dot_off);
+        dot_sprite[i].SetPosition(start_x + i * (dot_off.GetWidth() + 14), dot_y, 20);
+    }
+}
+
+tick = 0;
+fun refresh_callback() {
+    tick++;
+    if (dot_off && dot_on) {
+        active = Math.Int(tick / 10) % num_dots;
+        for (i = 0; i < num_dots; i++) {
+            if (i == active) {
+                dot_sprite[i].SetImage(dot_on);
+            } else {
+                dot_sprite[i].SetImage(dot_off);
+            }
+        }
+    }
+}
+Plymouth.SetRefreshFunction(refresh_callback);
+
+msg_sprite = Sprite();
+fun message_callback(text) {
+    if (text && text != "") {
+        img = Image.Text(text, 0.96, 0.85, 0.80);
+        if (img && img.GetWidth() > 0) {
+            msg_sprite.SetImage(img);
+            msg_sprite.SetPosition(Window.GetX() + Window.GetWidth() / 2 - img.GetWidth() / 2, dot_y + 42, 30);
+        }
+    } else {
+        msg_sprite.SetOpacity(0);
+    }
+}
+Plymouth.SetMessageFunction(message_callback);

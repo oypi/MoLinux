@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper>
+    <name>Fondo de pantalla Molinux</name>
+    <filename>/usr/share/backgrounds/molinux-wallpaper.jpg</filename>
+    <options>stretched</options>
+    <pcolor>#1b2c5a</pcolor>
+    <scolor>#1b2c5a</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+  <wallpaper>
+    <name>Fondo de pantalla Molinux Panorámico</name>
+    <filename>/usr/share/backgrounds/molinux-wallpaper-panoramico.jpg</filename>
+    <options>stretched</options>
+    <pcolor>#1b2c5a</pcolor>
+    <scolor>#1b2c5a</scolor>
+    <shade_type>solid</shade_type>
+  </wallpaper>
+</wallpapers>

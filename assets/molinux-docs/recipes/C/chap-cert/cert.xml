@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+ <chapter id="cert">
+    <title>Administración electrónica</title>
+    <para>Molinux intregra soporte para poder utilizar tarjetas criptográficas en la gestión electrónica con la administración pública.  
+    </para>
+
+    <para>Su utilización requiere disponer de una tarjeta criptográfica con al menos un certificado personal y un lector compatible usb o serie.
+    </para>
+
+    <para>Un listado con los diferentes Organismos y Empresas en los que se pueden ejercer estos servicios puede encontrarse en el siguiente 
+	<ulink url="http://www.cert.fnmt.es/index.php">enlace</ulink>.
+    </para>    
+
+    <para>
+      <figure>
+        <screenshot>
+             <mediaobject>
+                <imageobject>
+                        <imagedata fileref="../images/cert-general.png" format="png"/>
+                </imageobject>
+             </mediaobject>
+        </screenshot>
+      </figure>
+    </para>
+  </chapter>

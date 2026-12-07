@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="sabiofreston" lang="es">
+  <title><application>El Sabio Frestón</application></title>
+<sect id="introduccion-sabiofreston">
+    <title>Introducción</title>
+    <para><application>El Sabio Frestón</application> es un juego de entrenamiento mental que propone una serie de actividades divididas en varias Áreas del conocimiento.</para>
+    <para>Para acceder a esta aplicación debemos dirigirnos a 
+	<menuchoice><guimenu>Aplicaciones</guimenu>
+			<guimenuitem>Juegos</guimenuitem>
+			<guimenuitem>Sabio Frestón</guimenuitem>
+	</menuchoice>
+   </para>
+  <figure id="Menu-freston">
+    <title>Menú.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston01.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Menú.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <figure id="Inicio-freston">
+    <title>Inicio.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Inicio.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+<sect id="configuracion-sabiofreston">
+  <title>Configuración</title>
+  <para>
+ Podemos configurar el nivel de dificultad, así como otras opciones haciendo click en Configurar -><emphasis> Preferencias</emphasis>.
+ </para>
+  <figure id="Configura-freston">
+    <title>Configuración.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Configuración.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+<sect id="comojugar-sabiofreston">
+ <title>Como jugar.</title>
+ <para>
+ Para iniciar un nuevo juego, podemos utilizar el menú de la izquierda, o el menú juego de la barra superior.
+ Podemos escoger entre una de las categorias disponibles, o jugar a todos los juegos a la vez, lo cual escogerá aleatoriamente uno cada ronda.
+ </para>
+ <para>
+ Una vez se nos muestre la pregunta, debemos escribir nuestra respuesta en la casilla inferior habilitada para ello.
+ </para>
+ <figure id="Pregunta-freston">
+    <title>Como jugar.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Como jugar.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+ <para>
+ Si acertamos el juego nos felicitará, y podremos pasar a la siguiente pregunta.
+ </para>
+ <figure id="Pregunta-freston2">
+    <title>Como jugar.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston5.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Como jugar.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+ <para>
+ Si fallamos, el juego nos indicará la respuesta correcta.
+ </para>
+ <figure id="Pregunta-freston3">
+    <title>Como jugar.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston6.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Como jugar.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+<sect id="resultados-sabiofreston">
+ <title>Resultados del juego.</title>
+ <para>
+ Podemos ver un histórico de nuestras partidas, así como controlar nuestra progresión en:
+ </para>
+ <para>
+ Ver -> <emphasis>Histórico de partidas del jugador</emphasis>.
+ </para>
+ <figure id="Historico-freston">
+    <title>Historico Pártidas.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston8.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Como jugar.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+ <para>
+ Al pulsar sobre <guibutton>Finalizar</guibutton> nos mostrará el resultado de nuestras partidas y el tiempo utilizado en el juego
+ </para>
+ <figure id="Finalizar-freston">
+    <title>Finalizar.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/freston7.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Finalizar.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+</chapter>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//OASIS//DTD DocBook XML V4.1.2//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.1.2/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "/usr/share/molinux-docs/C/libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "/usr/share/molinux-docs/C/libs/global.ent">
+%globalent;
+]>
+<article id="art-about-&distro-name;" status="complete">
+    <title>
+        <inlinemediaobject>
+            <imageobject>
+                <imagedata fileref="../images/Icon&distro-name;.png" format="PNG"/>
+            </imageobject>
+        </inlinemediaobject>
+    </title>
+    <subtitle>Bienvenido a &distro-name; : La publicación &distro-version;.</subtitle>
+    <para id="about1">&distro-name; es un sistema operativo completo construido usando las herramientas GNU y el núcleo Linux. La comunidad &distro-name; se compone de desarrolladores de software, traductores, documentadores y lo más importante, la gente que usa &distro-name; cada día. Queremos invitar a todos a unirse en este esfuerzo para hacer de &distro-zone; una sociedad puntera en tecnologías de la información.</para>
+      <para>
+        &distro-name; en esta versión busca seguir acercando las nuevas tecnologías a los castellano-manchegos, y en este esfuerzo queremos alentar la participación de todos en esta aventura que es &distro-name; para hacer de éste el sistema operativo para las familias, los amigos y la oficina. </para>
+    <para id="comunidad">La comunidad de &distro-name; es la parte fundamental de este proyecto. La comunidad debe ser el germen que dinamice cada nueva publicación de &distro-name;, sugiriendo cambios y mejoras, testeando el hardware que no funciona y enviando informes de errores, implicandose con los equipos de localización traduciendo aplicaciones y manuales o haciendo documentación.
+    </para>
+   
+    <para id="sobre-ubuntu">Ubuntu es una de las distribuciones que más rápidamente se ha hecho con la aceptación de la gente (puede ver su web en <ulink url="&ubuntu-web;">&ubuntu-web;</ulink>) y para esta versión de &distro-name; nos hemos decidido por Ubuntu por las ventajas que tiene sobre Debian:</para>
+    <itemizedlist>
+            <listitem>
+                <para>Ubuntu tiene un ciclo de publicación estable, con tiempos bien definidos que permiten hacer estimaciones sobre la fecha de entrega con mayor seguridad que Debian.</para>
+            </listitem>
+            <listitem>
+                <para>Ubuntu y &distro-name; siguen colaborando con el proyecto Debian, de manera que sus mejoras revierten en toda la comunidad</para>
+            </listitem>
+            <listitem>
+                <para>Ubuntu tiene un ciclo de desarrollo mucho más corto, lo que permite estar a la última. Esto es una característica apropiada para los usuarios de escritorio.</para>
+            </listitem>
+            
+        </itemizedlist>
+        <sect2 id="escritorio" status="complete">
+            <title>El escritorio</title>
+            <para>El escritorio predeterminado para &distro-name; es <ulink url="&gnome;">Gnome</ulink>.</para>
+            <para>Los usuarios de &distro-name; que deseen usar <ulink url="&kde;">KDE</ulink>.
+                ahora pueden instalarlo usando los repositorios de &distro-name;. 
+            </para>
+        </sect2>
+        <sect2 id="sect-ubuntu-ooo" status="complete">
+            <title>OpenOffice.org</title>
+            <para>&distro-name; incluye la suite de productividad <application>OpenOffice.org</application> . Incluye un procesador de texto, una hoja de cálculo y un programa de presentaciones que son compatibles en gran parte con el software Office . Puede leer más acerca de OpenOffice.org <ulink url="&ooo;">OpenOffice.org</ulink>.</para>
+        </sect2>
+        <sect2 id="components" status="complete">
+	<title>Sistema de componentes</title>
+         <para>&distro-name; continúa ofreciendo la posibilidad de tener distintos perfiles adecuándose 
+   		a los diferentes ámbitos donde se despliega. &distro-name;-Base, &distro-name;-Educación, 
+		ofrecen distintas preselecciones de software intercambiables, 
+		preconfiguraciones apropiadas para distintos despliegues en aulas de informática,
+	 	centros de cálculo de universidades, oficinas de la administración y pymes.
+         </para>
+	 </sect2>
+         <sect2 id="community" status="complete">
+         <title>Comunidad de usuarios</title>
+         <para> &distro-name; proporciona una base sobre la que poder edificar una comunidad de
+ 		desarrolladores sobre sistemas GNU/Linux. La comunidad de usuarios es un 
+		factor importante en el impulso de las Nuevas Tecnologías de la Información.
+		&distro-name; dispone de un servicio de asistencia telefónica gratuita a través del
+		cual se pueden reportar errores o solicitar ayuda si surge algún problema. Además
+		contamos con foros en la página de información de &distro-name; 
+		(<ulink url="&distro-web;">&distro-web;</ulink>) y próximamente más novedades 
+		que iremos anunciando.
+          </para>
+         </sect2>
+	 <sect2 id="devel-team" status="complete">
+	<title>Equipo de Molinux</title>
+	<para>
+		El equipo que ha desarrollado &distro-name; es el siguiente:
+		<itemizedlist>
+		<listitem>
+                        <para>David Gil (dgil@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>Miguel Ángel Durán (maduran@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>José Emiliano Gómez (jegomez@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>Rodrigo García de Blas Díaz (rgarcia@molinux.info)</para>
+                </listitem>
+		</itemizedlist>
+	</para>
+	<para>
+		Muchas gracias a los anteriores desarrolladores de &distro-name;:
+		<itemizedlist>
+		<listitem>
+                        <para>Julio Gómez Belmonte (julio@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>Emilio Jimenez (ejimenez@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>Ángel Alonso (aalonso@molinux.info)</para>
+                </listitem>
+        <listitem>
+                        <para>Fernando Sancho (fsancho@molinux.info)</para>
+                </listitem>
+		<listitem>
+                        <para>Álvaro Sánchez (asanchez@molinux.info)</para>
+                </listitem>
+		</itemizedlist>
+	</para>
+        <para>
+                Betatesters:
+                <itemizedlist>
+		<listitem>
+			<para>Equipo técnico Hispafuentes</para>			
+		</listitem>
+		<listitem>
+                        <para>Comunidad Molinux</para>
+                </listitem>
+		</itemizedlist>
+        </para>
+        </sect2>
+</article>

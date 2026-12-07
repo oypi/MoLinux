@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+<chapter id="Tucan" lang="es">
+  <title>Gestor de descargas <application>Tucan</application></title>
+<sect id="introduccion-tucan">
+    <title>Introducción</title>
+    <para><application>Tucan</application> es una aplicación que nos permite descargar de una manera sencilla ficheros de servidores tan conocidos como rapidshare, megaupload, etc...</para>
+    <para>Para acceder a esta aplicación debemos dirigirnos a Aplicaciones -> Internet -> Gestor de descargas Tucan.</para>
+  <figure id="Menu-tucan">
+    <title>Menú.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/tucan1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Menú.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <para>
+ La primera vez que se inicia <application>Tucán</application>, nos pedirá actualizar las preferencias.
+ </para>
+ <para>
+ Debemos aceptar los términos de servicio de cada servidor si queremos realizar descargas en él.
+ </para>
+ <figure id="Terminos-servicio">
+    <title>Términos de servicio.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/tucan2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Términos de servicio.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+</sect>
+
+<sect id="configuracion">
+    <title>Configuración</title>
+    <para>Podemos configurar preferencias individuales para cada uno, como cuentas premium, etc...</para>
+    <para>También podemos configurar otras opciones, como el idioma, la carpeta donde se guardan las descargas, y otras opciones avanzadas.</para>
+  <figure id="preferencias-general">
+    <title>Preferencias Generales.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/tucan3.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Preferencias Generales.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <figure id="preferencias-avanzado">
+    <title>Preferencias Avanzadas.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/tucan4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Preferencias Avanzadas.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <para>
+  Una vez terminada la configuración, reiniciamos el programa para que se apliquen los cambios.
+ </para>
+</sect>
+<sect id="descargas">
+    <title>Descargas</title>
+    <para>Para añadir los enlaces a los fichero que deseamos descargar, pulsamos sobre el botón <guibutton>Añadir descargas</guibutton>.</para>
+    <figure id="add-downloads">
+      <title>Añadir Descargas.</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/tucan5.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Añadir Descargas.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+    <para>En esta sección pegamos los enlaces, que pueden ir entremezclados con texto, y que el programa se encargará de buscar.</para>
+    <figure id="enlaces">
+      <title>Pegar enlaces.</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/tucan6.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Pegar enlaces.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+    <para>Pulsamos sobre el botón <guibutton>Comprobar Enlaces</guibutton>, y si todo es correcto podemos pulsar sobre el botón <guibutton>Añadir</guibutton> para que comiencen las descargas.</para>
+    <figure id="comenzar-descarga">
+      <title>Comenzar descarga.</title>
+      <screenshot>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/tucan7.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase>Comenzar descarga.</phrase>
+          </textobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+    <para>Una vez añadidos los enlaces, la descarga comenzará automáticamente, pudiendo realizar 5 descargas simultáneamente (por defecto), una por tipo de servicio.</para>
+    <para>Cuando termine la descarga, podemos pulsar en el botón <guibutton>Limpiar Completos</guibutton>.</para>
+</sect>
+</chapter>

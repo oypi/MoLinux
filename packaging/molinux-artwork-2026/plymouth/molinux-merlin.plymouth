@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Molinux Cervantes
+Description=Tema de arranque oficial de Molinux 7.0 «Cervantes» (Castilla-La Mancha)
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/molinux-merlin
+ScriptFile=/usr/share/plymouth/themes/molinux-merlin/molinux-merlin.script

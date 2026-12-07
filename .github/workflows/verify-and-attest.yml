@@ -1,0 +1,56 @@
+name: Verify & Attest Molinux 7.0
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+
+jobs:
+  verify-and-attest-debs:
+    runs-on: ubuntu-latest
+    container:
+      image: ubuntu:26.04
+    steps:
+      - name: Install build dependencies (Ubuntu 26.04 / GTK 4 / Libadwaita 1.9)
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            ca-certificates curl git build-essential pkg-config rustc cargo \
+            libgtk-4-dev libadwaita-1-dev libwebkitgtk-6.0-dev \
+            libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
+            python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-pil \
+            guile-3.0-dev libgtk2.0-dev libfftw3-dev intltool gettext \
+            openjdk-21-jdk ant dpkg-dev nodejs \
+            autoconf automake libtool libxml2-dev
+
+      - uses: actions/checkout@v4
+
+      - name: Run Rust workspace tests & zero-warning build
+        working-directory: ports/molinux-rust
+        run: |
+          cargo test --workspace
+          cargo build --release --workspace
+
+      - name: Run Python GTK4 / Libadwaita unit tests
+        run: |
+          for d in molinuxsync-ng nanny-ng tcos-ng; do
+            PYTHONPATH="$PWD/ports/$d" python3 -m unittest discover -s "$PWD/ports/$d/tests" -v
+          done
+
+      - name: Build & verify open-source Molinux .deb packages
+        run: |
+          bash ports/c-ports/drgeo/build_drgeo.sh
+          bash ports/c-ports/xmorph/build_xmorph.sh
+          SKIP_LEGACY_JAVA=1 CARGO_TARGET_DIR="$PWD/ports/molinux-rust/target" bash packaging/build_debs.sh "$PWD/dist_debs"
+          (cd "$PWD/dist_debs" && sha256sum *.deb > molinux_debs.sha256)
+
+      - name: Attest build provenance for Molinux .deb artifacts
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'dist_debs/*.deb'

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+<chapter id="partition" lang="es">
+ <title>Montar particiones</title>
+  <sect>
+   <title>Introducción</title>
+    <para>Montar particiones en &distro-name; es una tarea fácil aunque crítica debido a que se tienen que retocar ficheros de configuración importantes para el buen funcionamiento del sistema.
+    </para>
+  </sect>
+  <sect>
+   <title>Conocimientos previos</title>
+    <para>Lo primero de todo es conocer las particiones de nuestro disco duro. Ésto se consigue mediante la orden: <programlisting>sudo fdisk -l</programlisting>Para poder visualizar mejor cuáles son los pasos a seguir vamos a seguir un ejemplo. La salida resultante de ejecutar la orden anterior en nuestro ejemplo ha sido:
+    </para>
+    <figure>
+     <title>Salida fdisk -l</title>
+     <screenshot>
+      <mediaobject>
+       <imageobject>
+        <imagedata fileref="../images/partition-fdisk.png" format="png"/>
+       </imageobject>
+      </mediaobject>
+     </screenshot>
+    </figure>
+    <para>Aquí tenemos que fijarnos en la nomenclatura que siguen las particiones para oder diferenciarlas unas de otras. Así, para saber cómo se divide nuestro <ulink url="http://es.wikipedia.org/wiki/Disco_duro">disco duro</ulink>, nos fijamos en la primera palabra de cada línea. 
+    </para>
+     
+    <para>En nuestro ejemplo todas las líneas empiezan por /dev/hdaX donde la X indica el número de la partición. En el caso de que tengamos otro disco duro adicional aparecería como hdbX y así sucesivamente. 
+    </para>
+    <note>
+     <para>En el caso de que nuestro disco duro no sea <ulink url="http://es.wikipedia.org/wiki/Integrated_Drive_Electronics">IDE</ulink> y sea <ulink url="http://es.wikipedia.org/wiki/SATA">SATA</ulink> la nomenclatura cambia a sdaX, sdbX, etc, dependiendo del número de discos duros que tengamos. </para>
+    </note>
+    <para>Para aclarar un poco más la diferencia entre los dos tipos de discos duros anteriormente citados a continuación tenemos los diferentes cables que usan cada uno de ellos.
+    </para>
+    <table>
+     <title>Cables de conexión</title>
+      <tgroup cols="2">
+       <thead>
+        <row>
+         <entry>Cable IDE</entry>
+         <entry>Cable SATA</entry>
+        </row>
+       </thead>
+       <tbody>
+        <row>
+         <entry>
+          <informalfigure>
+	   <screenshot>
+            <mediaobject>
+             <imageobject>
+              <imagedata fileref="../images/partition-ide.png" format="png"/>
+             </imageobject>
+            </mediaobject>
+           </screenshot>
+          </informalfigure>
+         </entry>
+         <entry>
+          <informalfigure>
+	   <screenshot>
+            <mediaobject>
+             <imageobject>
+              <imagedata fileref="../images/partition-sata.png" format="png"/>
+             </imageobject>
+            </mediaobject>
+           </screenshot>
+          </informalfigure>
+         </entry>
+        </row>
+       </tbody>
+      </tgroup>
+     </table>
+     <para>Una vez localizada la partición que queramos montar, que en nuestro caso de ejemplo será hda7, hay que tener en cuenta varias cosas:
+      <itemizedlist>
+       <listitem>
+        <para>El sistema de archivos en el que esta formateada la partición indicado en la ultima parte de cada línea. En nuestro caso de ejemplo con hda7 es Linux, en cualquier otro caso pondrá fat, ntfs, etc.
+        </para>
+       </listitem>
+       <listitem>
+        <para>Cuando se va a montar una partición, hay que indicarle dónde se montará, para ello vamos a crear un directorio nuevo donde se podrá buscar los archivos de esa partición una vez montada.<programlisting>sudo mkdir /media/hda7</programlisting>
+        </para>
+        <note>
+         <para>Los directorios asociados a las particiones los crearemos en /media, en nombre del directorio es opcional aunque es recomendable, al referirse a una partición concreta, poner ese mismo nombre al directorio que creamos.
+         </para>
+        </note>
+       </listitem>
+      </itemizedlist>
+     </para>
+    </sect>
+    <sect>
+     <title>El archivo de configuración</title>
+      <note>
+       <para>Una opción alternativa y más directa cuando sólo queramos montar una partición puntualmente es ejecutar la siguiente orden:<programlisting>sudo mount -t ext3 /dev/hda7 /media/hda7</programlisting>En este caso las opciones que tenemos que indicar son las serían tres:
+        <itemizedlist>
+         <listitem>
+          <para>Con la opción -t indicamos a continuación el tipo de sistema de ficheros</para>
+         </listitem>
+         <listitem>
+          <para>Seguidamente indicamos el dispositivo que vamos a montar, en el ejemplo /dev/hda7</para>
+         </listitem>
+         <listitem>
+          <para>Por último añadimos el directorio donde se monta el sistema de ficheros, en el ejemplo el directorio /media/hda7</para>
+         </listitem>
+        </itemizedlist>
+       </para>
+      </note>
+      <para>Seguidamente editamos el archivo de configuración de las particiones que se montan en el sistema para actualizarlo con nuestra nueva partición a montar.<programlisting>sudo gedit /etc/fstab</programlisting>
+      </para>
+     <caution>Una cosa importante aquí es no modificar cualquiera de las líneas existentes en el archivo.
+     </caution>
+      <para>Al final del archivo añadimos una nueva línea para especificar a nuestra nueva partición en el sistema de ficheros.
+      </para>
+      <para>Lo más importantes son los cuatro primeros campos:
+       <itemizedlist>
+        <listitem>
+         <para>El primer campo describe el sistema de ficheros a ser montado. En nuestro ejemplo era hda7 por lo que en este caso será <emphasis>/dev/hda7</emphasis>.
+         </para>
+        </listitem>
+        <listitem>
+         <para>El segundo campo indica el punto de montaje. En nuestro ejemplo es el directorio que hemos creado anteriormente <emphasis>/media/hda7</emphasis>.
+         </para>
+        </listitem>
+        <listitem>
+         <para>El tercer campo señala el tipo de sistema de ficheros. Este campo depende del último campo en la salida de fdisk. En nuestro ejemplo para Linux es <emphasis>ext3</emphasis>.
+         </para>
+        </listitem>
+        <listitem>
+         <para>El cuarto campo indica las opciones de montaje para la partición. En nuestro ejemplo pondremos opciones por defecto (<emphasis>default</emphasis>). Otras opciones importantes son <emphasis>rw</emphasis> si queremos que sea de lectura (r) y/o escritura (w), <emphasis>noauto</emphasis> para indicar que no se monte cuando ejecutamos el comando mount -a y <emphasis>user</emphasis> o <emphasis>owner</emphasis> donde se señalará quien puede montar el sistema de ficheros, un usuario o el dueño del dispositivo respectivamente.
+         </para>
+        </listitem>
+        <listitem>
+         <para>El quinto campo indica si el sistema de ficheros va a ser salvado en una <ulink url="http://es.wikipedia.org/wiki/Copia_de_seguridad">copia de seguridad</ulink> mediante el comando dump. En nuestro ejemplo será un <emphasis>0</emphasis> para señalar que no necesita ser guardada, en el caso contario pondríamos un 1.
+         </para>
+        </listitem>
+        <listitem>
+         <para>El sexto y último campo confirma si el sistema de ficheros necesita ser chequeado y el orden en el que lo va a hacer cuando se reinicie el sistema. En nuestro ejemplo pondremos un <emphasis>0</emphasis> para que no lo chequee. En el caso de que si quisieramos habría dos opciones, pondríamos un 1 en el caso de que fuese el sistema de ficheros raiz (<link linkend="fstab">figura 1-2</link>) o un 2 en cualquier otro caso.
+         </para>
+        </listitem>
+       </itemizedlist>
+     </para>
+     <note>
+      <para>Cada campo tiene que estar separado por una tabulación para una mejor legibilidad. En otro caso con espacios.
+      </para>
+     </note>
+     <para>Así el archivo /etc/fstab quedaría parecido a esto:</para>
+     <figure id="fstab">
+      <title>Archivo fstab</title>
+       <screenshot>
+        <mediaobject>
+         <imageobject>
+          <imagedata fileref="../images/partition-fstab.png" format="png"/>
+         </imageobject>
+        </mediaobject>
+       </screenshot>
+      </figure>
+     </sect>
+     <sect>
+      <title>Montando la partición</title>
+      <para>La última cosa que queda por hacer es montar la partición, para ello ejecutamos la siguiente orden:<programlisting>sudo mount /media/hda7</programlisting></para>
+      <para>Con esto le estamos indicando al sistema operativo que monte /media/hda7 y analizando el archivo fstab sabrá que partición coger y con que opciones tendrá que montarla.
+      </para>
+      <para>La próxima vez que tenga arranque el sistema se montará automáticamente la partición. 
+      </para>
+      <para>En el caso de que quisieramos desmontar una partición la orden en nuestro ejemplo, a seguir sería la siguiente:<programlisting>sudo umount /media/hda7</programlisting>
+      </para>
+     </sect>
+  </chapter> 
+  

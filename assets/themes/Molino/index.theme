@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Molino
+Comment=Tema predeterminado de Molinux
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=New Wave
+IconTheme=gnome-wine
+MetacityTheme=New Wave
+CursorTheme=Obsidian

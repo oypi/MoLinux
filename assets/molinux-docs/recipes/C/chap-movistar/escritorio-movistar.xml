@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Escritorio-movistar" lang="es">
+  <title><application>Escritorio Movistar</application></title>
+
+  <sect>
+    <title>Introducción</title>
+    <para>Molinux incluye<application> Escritorio Movistar</application>, un programa que le permite gestionar sus conexiones y acceder en condiciones de movilidad a servicios de datos, tales como Internet, Intranets corporativas o correo electrónico con la velocidad de un puesto de trabajo fijo.</para>
+    <para>El<application> Escritorio Movistar</application> incluye los siguientes servicios:</para>
+      <itemizedlist>
+        <listitem>
+          <para><emphasis>movistar Internet.</emphasis></para>
+	  <para>Se trata del acceso general a Internet. Tiene la opción de abrir el navegador configurado como 
+predeterminado tras establecer la conexión, abriendo el sitio web que haya elegido (el 
+configurado inicialmente es: <ulink url="http://www.movistar.es">http://www.movistar.es</ulink>).
+          </para>
+	</listitem>
+	<listitem>
+          <para><emphasis>Mensajes.</emphasis></para>
+          <para>Podrá enviar mensajes SMS y MMS desde su ordenador mediante el servicio Mensajería Web 
+de movistar. Este servicio precisa sus datos de identificación de usuario (Teléfono y Clave). 
+          </para>
+	</listitem>
+        <listitem>
+          <para><emphasis>Correo Móvil.</emphasis></para>
+          <para>El servicio de Correo Móvil establece una conexión a la red movistar e inicia el servicio de Correo  Web de movistar u, opcionalmente, su cliente de correo predeterminado. El servicio Correo Web precisa de sus datos de identificación (Teléfono y Clave) para el acceso a su página de usuario.  
+          </para>
+	</listitem>
+        <listitem>
+          <para><emphasis>movistar Intranet.</emphasis></para>
+          <para>Este servicio está concebido para la realización de conexiones a la Intranet corporativa de su empresa. De forma predeterminada, este servicio no está configurado, por  lo  que  deberá ponerse en contacto con el administrador de la red de su empresa para que le facilite los datos de conexión.  
+          </para>
+	</listitem>
+      </itemizedlist>
+  </sect>
+
+    <sect>
+      <title>Cómo iniciar el<application> Escritorio Movistar</application></title>
+      <para>Puede iniciar la aplicación<application> Escritorio Movistar</application> de dos formas: </para>
+      <itemizedlist>
+        <listitem>
+          <para>Desde el entorno gráfico, encontrará un acceso a la aplicación desde el menú <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Internet</guisubmenu><guimenuitem>Escritorio movistar</guimenuitem></menuchoice></para>
+        </listitem>
+        <listitem>
+          <para>También puede acceder desde la línea de comandos, para lo cual necesita abrir un Terminal introducir en la línea de comandos<emphasis> escritorio-movistar</emphasis> y pulsar la tecla Intro. 
+          </para>
+        </listitem>
+      </itemizedlist>
+      <para>Escritorio  movistar  6.1  incorpora  como  novedad  un  servicio  de  notificaciones  automáticas;  una  vez iniciada una conexión buscará de forma predeterminada si existe alguna actualización de la aplicación y 
+le permitirá seleccionar si desea actualizar inmediatamente o posponerlo para otro momento. 
+      </para>
+    </sect>
+    <sect>
+      <title>Interfaz Gráfica del<application> Escritorio Movistar</application></title>
+      <para>Una vez iniciada la aplicación podrá ver que la ventana principal del<application> Escritorio Movistar</application> se compone de cuatro áreas claramente diferenciadas. 
+      </para>
+      <figure id="Interfaz-escritorio-movistar">
+        <title>Interfaz gráfica del<application> Escritorio Movistar</application>.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/interfaz-escritorio-movistar.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Interfaz gráfica del<application> Escritorio Movistar</application>.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>Estas áreas son:</para>
+      <itemizedlist>
+        <listitem>
+          <para><emphasis>Cabecera</emphasis>. En esta sección aparecen las opciones de Agenda, Accesos directos, Configuración y la Ayuda de la aplicación. 
+          </para>
+        </listitem>
+        <listitem>
+          <para><emphasis>Servicios</emphasis>. Aquí encontrará todos los servicios disponibles.  
+          </para>
+        </listitem>
+        <listitem>
+          <para><emphasis>Visor de información</emphasis>. Se muestra la información relativa a la conexión activa. Cuando el dispositivo GPRS/3G es una Tarjeta o Módem USB Internet Móvil aparece información adicional acerca de la conexión.   
+          </para>
+        </listitem>
+        <listitem>
+          <para><emphasis>Barra de estado</emphasis>. Situada en la parte inferior, muestra el estado de la aplicación y de la Tarjeta o Módem USB Internet Móvil. 
+          </para>
+        </listitem>
+      </itemizedlist>
+    </sect>
+
+
+  <sect>
+    <title>Personalizar el Escritorio Movistar</title>
+    <para>En este capítulo detallamos cómo personalizar los servicios de <emphasis>Agenda</emphasis> y <emphasis>Accesos directos</emphasis> que ofrece el <application>Escritorio movistar</application>, que le permiten modificar ciertos aspectos de la aplicación para que se comporte de la manera que más se ajuste a sus preferencias.</para>
+    <sect3 id="agenda-escritorio-movistar">
+      <title>Agenda</title>
+      <para>La Agenda es un nuevo servicio del <application>Escritorio movistar</application> que brinda la posibilidad de guardar y consultar en su ordenador información relativa a sus contactos.</para>
+      <para>De forma predeterminada, los campos definidos que tiene para cada uno de los contactos son: nombre, teléfono y dirección de correo electrónico. Los campos de nombre y teléfono son obligatorios, el resto de los campos son opcionales.</para>
+      <para>Desde la barra de botones puede crear un Nuevo contacto, lo puede modificar con el botón <guibutton>Modificar</guibutton>, y pulsando en <guibutton>Eliminar</guibutton> puede eliminar los que desee. También puede Enviar un Correo al contacto que tenga seleccionado. Asimismo, desde el listado de contactos y pulsando con el botón secundario del ratón, puede acceder a un menú contextual desde dónde puede realizar las mismas acciones que se han descrito anteriormente.</para>
+      <figure id="agenda_escritorio-movistar">
+        <title>Agenda de contactos.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/agenda-escritorio-movistar.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Agenda de contactos.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+      <para>En la parte superior derecha de la ventana dispone de la herramienta <emphasis>Buscador</emphasis> para localizar de una forma rápida y sencilla cualquier contacto, ya que los resultados de la búsqueda se van filtrando en el listado de contactos, mostrándo sobre la marcha las coincidencias en todos los campos (observe que la coincidencia se establece a partir del primer carácter que escriba)</para>
+      <figure id="buscador-contactos-escritorio-movistar">
+        <title>Detalle del buscador de contactos.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/buscador-contactos-escritorio-movistar.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Detalle del buscador de contactos.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+    </sect3>
+    <sect3 id="accesos-directos-escritorio-movistar">
+      <title>Accesos directos</title>
+      <para>Los Accesos directos son una forma rápida de acceder a sus aplicaciones locales así como a direcciones de  Internet preferidas. Pulsando en el botón <guibutton>Accesos directos</guibutton> puede ver en la ventana que se despliegan todos los accesos que tiene configurados; además, puede añadir accesos nuevos y configurarlos.</para>
+      <figure id="accesos_directos-escritorio-movistar">
+        <title>Accesos directos.</title>
+        <screenshot>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/accesos-directos-escritorio-movistar.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase>Accesos directos.</phrase>
+            </textobject>
+          </mediaobject>
+        </screenshot>
+      </figure>
+    </sect3>
+  </sect>
+
+  <sect id="informacion-escritorio-movistar">
+    <title>Información adicional.</title>
+    <para>Para obtener más información, tiene dos modos de hacerlo:</para>
+    <itemizedlist>
+        <listitem>
+          <para>Consultar la ayuda en línea (botón situado a la derecha en la cabecera)</para>
+        </listitem>
+        <listitem>
+          <para>Visitar la página oficial de movistar <ulink url="http://www.movistar.es"> http://www.movistar.es</ulink>, por la que podrá navegar y buscar toda la información relacionada con el <application>Escritorio Movistar</application></para>
+        </listitem>
+    </itemizedlist>
+  </sect>
+</chapter>

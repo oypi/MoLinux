@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Modernized Sinadura GUI launcher for Molinux 2026 (OpenJDK 21 + SWT4 amd64 + OpenSC DNIe)
+set -euo pipefail
+
+SYS_SHARE="${SINADURA_SHARE_DIR:-/usr/share/sinadura}"
+USER_STATE="${XDG_DATA_HOME:-$HOME/.local/share}/sinadura"
+
+# Seed per-user writable resources so Preferences & Cert Caches work out of /usr/share
+mkdir -p "$USER_STATE/resources"
+if [ ! -d "$USER_STATE/resources/preferences" ]; then
+    cp -a "$SYS_SHARE/resources/." "$USER_STATE/resources/"
+fi
+
+# Refresh system-wide hardware PKCS#11 mapping if missing or pointing to old Windows DLLs
+if grep -q 'c:\\windows' "$USER_STATE/resources/preferences/hardware-preferences.csv" 2>/dev/null; then
+    cp -f "$SYS_SHARE/resources/preferences/hardware-preferences.csv" \
+          "$USER_STATE/resources/preferences/hardware-preferences.csv"
+fi
+
+# Build classpath replacing legacy 32-bit SWT x86 jar & IzPack compiler with Linux amd64 SWT4
+CP="$USER_STATE:$SYS_SHARE"
+for jar in "$SYS_SHARE/lib/"*.jar; do
+    [ -e "$jar" ] || continue
+    case "$(basename "$jar")" in
+        x86-*|izpack-*) continue ;;
+        *) CP="$CP:$jar" ;;
+    esac
+done
+CP="$CP:/usr/share/java/swt4.jar"
+
+cd "$USER_STATE"
+exec java \
+    --add-opens=java.base/java.lang=ALL-UNNAMED \
+    --add-opens=java.base/java.util=ALL-UNNAMED \
+    -Dapp.name="sinadura-gui" \
+    -Dapp.repo="$SYS_SHARE/lib" \
+    -Dbasedir="$USER_STATE" \
+    -classpath "$CP" \
+    net.esle.sinadura.gui.Sinadura "$@"

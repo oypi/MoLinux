@@ -1,0 +1,29 @@
+Fondos de Pantalla de Castilla-La Mancha — Molinux 7.0 «Cervantes» (Edición Comunitaria 2026)
+=============================================================================================
+Todos los fondos históricos de Molinux (2005–2011) permanecen intactos y disponibles en /usr/share/backgrounds/molinux/.
+
+Fondos nuevos añadidos en 2026 (derivados de Wikimedia Commons, libres para redistribución):
+1. cervantes-01-consuegra.jpg
+   Lugar: Molinos de Consuegra (Toledo)
+   Autor: Jebulon
+   Licencia: Public domain (Wikimedia Commons: File:Moulins La Mancha.jpg)
+
+2. cervantes-02-criptana.jpg
+   Lugar: Sierra de los Molinos · Campo de Criptana
+   Autor: Zarateman
+   Licencia: CC0 1.0 Universal (Wikimedia Commons: File:Campo de Criptana - Sierra de los Molinos 11.jpg)
+
+3. cervantes-03-toledo.jpg
+   Lugar: Panorámica de Toledo y el Tajo
+   Autor: Diliff
+   Licencia: CC BY 2.5 (Wikimedia Commons: File:Toledo Skyline Panorama, Spain - Dec 2006.jpg)
+
+4. cervantes-04-cuenca.jpg
+   Lugar: Casas Colgadas · Cuenca
+   Autor: Diego Delso
+   Licencia: CC BY-SA 4.0 (Wikimedia Commons: File:Casas colgadas, Cuenca, España, 2017-01-03, DD 121-123 HDR.jpg)
+
+5. cervantes-05-ruidera.jpg
+   Lugar: Parque Natural Lagunas de Ruidera
+   Autor: M.Peinado
+   Licencia: CC BY 2.0 (Wikimedia Commons: File:Lagunas de Ruidera - 054.jpg)

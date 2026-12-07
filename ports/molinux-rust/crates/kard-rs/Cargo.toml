@@ -1,0 +1,15 @@
+[package]
+name = "kard-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kard"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+rand.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

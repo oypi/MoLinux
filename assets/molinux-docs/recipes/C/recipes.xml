@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE book PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../libs/global.ent">
+%globalent;
+]>
+<!--<!ENTITY % local.common.attrib  "xml:base  CDATA  #IMPLIED">-->
+
+<?yelp:chunk-depth 3?>
+
+<book lang="es" id="recipes">
+    <title>&inline-distro-icon; <phrase>Recetas de uso común</phrase>
+    </title>
+    <bookinfo>
+        <title>Soluciones rápidas para &distro-name;</title>
+        <!-- Create a new <copyright> secton here if you are a contributor -->
+        <revhistory>
+            <revision>
+                <revnumber>&recipes-rev;</revnumber>
+                <date>18/05/2005</date>
+                <authorinitials>FJS</authorinitials>
+                <revdescription>
+                    <para>Versión inicial</para>
+                </revdescription>
+            </revision>
+            <revision>
+                <revnumber>&recipes-rev;</revnumber>
+                <date>18/06/2008</date>
+                <authorinitials>ASR</authorinitials>
+                <revdescription>
+                   <para>Actualizacion para Molinux Adarga</para>
+                </revdescription>
+            </revision>
+            <revision>
+                <revnumber>&recipes-rev;</revnumber>
+                <date>28/12/2008</date>
+                <authorinitials>ASR</authorinitials>
+                <revdescription>
+                   <para>Actualizacion para Molinux Toboso</para>
+                </revdescription>
+            </revision>
+	    <revision>
+                <revnumber>&recipes-rev;</revnumber>
+                <date>08/06/2009</date>
+                <authorinitials>ASR</authorinitials>
+                <revdescription>
+                   <para>Actualizacion para Molinux Dorotea</para>
+                </revdescription>
+            </revision>
+
+        </revhistory> &copyright; &disclaimer; &legalnotice; &publisher; 
+        <authorgroup>
+             &author-francisco-serrador; &author-emilio-jimenez;
+        </authorgroup>
+        
+        <abstract>
+		<para>A continuación damos un conjunto de instrucciones para realizar
+			 tareas usuales con &distro-name;.</para>
+        </abstract>
+    </bookinfo>
+    
+       <xi:include xml:base="chap-migration" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-migration/migration.xml">
+       <xi:fallback> <para><emphasis>Fallo en chap-migration</emphasis></para></xi:fallback>
+       </xi:include>
+
+    <xi:include xml:base="chap-music"  xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-music/music.xml">
+       <xi:fallback> <para><emphasis>Fallo en chap-music</emphasis></para></xi:fallback>
+       </xi:include>
+    
+    <xi:include xml:base="chap-security" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-security/security.xml">
+       <xi:fallback> <para><emphasis>Error en chap-security</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-brasero" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-brasero/brasero.xml">
+       <xi:fallback> <para><emphasis>Error en chap-brasero</emphasis></para></xi:fallback>
+       </xi:include>
+
+      <xi:include xml:base="chap-evolution" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-evolution/evolution.xml">
+       <xi:fallback> <para><emphasis>Error en chap-evolution</emphasis></para></xi:fallback>
+       </xi:include>
+
+      <xi:include xml:base="chap-empathy" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-empathy/empathy.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-empathy</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-hamster" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-hamster/hamster.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-hamster</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-softwarecenter" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-softwarecenter/software-center.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-softwarecenter</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-sinadura" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-sinadura/sinadura.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-sinadura</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-keepassx" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-keepassx/keepassx.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-keepassx</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-nanny" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-nanny/nanny.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-nanny</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-gst" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-gst/gst.xml">
+       <xi:fallback> <para><emphasis>Error en chap-gst-useradmin</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-bonito" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-bonito/bonito.xml">
+       <xi:fallback> <para><emphasis>Error en chap-bonito</emphasis></para></xi:fallback>
+       </xi:include>
+
+
+	<xi:include xml:base="chap-movies" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-movies/movies.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-movies</emphasis></para></xi:fallback>
+       </xi:include>
+       
+       <xi:include xml:base="chap-modem" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-modem/modem.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-movies</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-nautilus" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-nautilus/nautilus-spatial.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-nautilus</emphasis></para></xi:fallback>
+       </xi:include>
+ 
+       <xi:include xml:base="chap-printer" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-printer/printer.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-printer</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-ftp" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-ftp/gftp.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-ftp</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-liferea" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-liferea/liferea.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-liferea</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-menus" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-menus/menus.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-menus</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-bit" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-bit/bit.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-bit</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-usb" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-usb/usb.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-usb</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-partition" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-partition/partition.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-partition</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-compiz" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-compiz/compiz.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-compiz</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-cert" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-cert/cert.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-cert</emphasis></para></xi:fallback>
+       </xi:include>
+
+
+	<xi:include xml:base="chap-modulos" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-modulos/modulos.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-modulos</emphasis></para></xi:fallback>
+       </xi:include>
+
+	<xi:include xml:base="chap-tomboy" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-tomboy/tomboy.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-tomboy</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-cheese" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-cheese/cheese.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-cheese</emphasis></para></xi:fallback>
+       </xi:include>
+
+      <!-- <xi:include xml:base="chap-movistar" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-movistar/escritorio-movistar.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-movistar</emphasis></para></xi:fallback>
+       </xi:include>-->
+
+       <xi:include xml:base="chap-sbackup" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-sbackup/sbackup.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-sbackup</emphasis></para></xi:fallback>
+       </xi:include>
+
+       <xi:include xml:base="chap-apparmor" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-apparmor/apparmor.xml">
+       <xi:fallback> <para><emphasis>Falló en chap-apparmor</emphasis></para></xi:fallback>
+       </xi:include>
+
+        <xi:include xml:base="chap-tucan" xmlns:xi="http://www.w3.org/2001/XInclude" href="chap-tucan/tucan.xml">
+        <xi:fallback> <para><emphasis>Falló en chap-tucan</emphasis></para></xi:fallback>
+        </xi:include>
+
+
+<chapter id="commontasks-createdatacd">
+    <title>Crear un CD de datos con Nautilus</title>
+    <para>El gestor de ficheros Nautilus tiene un grabador de CD/DVD integrado
+    que se puede usar para crear CDs de datos directamente desde el escritorio. </para>
+   <para>Para crear un CD de datos tan sólo tiene que pulsar sobre 
+   <guimenuchoice><guimenu>Lugares</guimenu></guimenuchoice>
+    en el menú de la ventana de Nautilus, seleccionar 
+   <guimenuchoice><guimenu>Crear un CD/DVD de datos</guimenu></guimenuchoice> 
+    y arrastrar los datos que quiera grabar en la ventana que aparecerá a continuación.</para>
+</chapter>
+
+   
+
+    <chapter id="commontasks-webbrowsing">
+    <title>Navegar por Internet</title>
+    <para>&distro-name; usa el navegador para realizar todo este tipo de acciones. Firefox nace desde el proyecto Mozilla como una aplicación segura, extensible y cumpliendo muchos de los estándares actuales para la 	
+	  visualización de las páginas web. Al magnífico soporte web que tiene Firefox, se le une la posibilidad
+	  de personalizarlo mediante temas y extensiones desde la propia aplicación. </para>
+	<figure>
+                <screenshot><title>  El navegador web Firefox</title>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/firefox.png" format="png"/>
+		</imageobject>
+		</mediaobject>
+		</screenshot>
+	</figure>
+ </chapter>
+
+ <chapter id="archivos" lang="es">
+ 	<title>Trabajar con archivos, ficheros y paquetes</title>
+     	<sect><note><para>En este capítulo, por archivo nos referiremos a los ficheros que contengan otros ficheros,
+	también conocidos por tarballs, tar.gz, zip, etc...</para></note>
+	<para>Gnome cuenta con la aplicación File-Roller para comprimir y empaquetar ficheros en archivos. 
+	Puede acceder a esta aplicación desde el menú 
+	<menuchoice>
+	  <guisubmenu>Aplicaciones</guisubmenu>
+	  <guisubmenu>Accesorios</guisubmenu>
+	  <guimenuitem>Gestor de archivos comprimidos</guimenuitem>
+	</menuchoice>
+        </para>
+              <figure><title>Pantalla principal de FileRoller</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/file-roller.png" format="png"/>
+		</imageobject>
+		</mediaobject>
+		</screenshot>
+		</figure>
+         <para>FileRoller depende de varios programas para entenderse con los distintos formatos de archivos, por lo
+	 que está limitado por ellos. </para>
+       	</sect>
+     </chapter>
+    
+     
+
+     <chapter id="java-install">
+      <title>Instalar Java</title>
+      <para>
+              Para instalar Java en su equipo debe ejecutar el gestor de paquetes Synaptic, para ello
+              diríjase a 
+        <menuchoice>
+                <guisubmenu>Aplicaciones</guisubmenu>
+                <guisubmenu>Administración</guisubmenu>
+                <guimenuitem>Gestor de paquetes Synaptic</guimenuitem>
+        </menuchoice>
+      </para>
+      <figure><title>Arrancando Synaptic</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java1.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+      </figure>
+      
+      <para>
+              Una vez con Synaptic arrancado añadiremos los repositorios necesarios.
+      </para>
+
+        <figure><title>Arrancando la configuración de repositorios</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java2.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+      <para>
+              Marcamos, si no lo estuvieran, los repositorios universe y multiverse.
+      </para>
+        <figure><title>Añadiendo repositorios</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java3.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+        <para>
+                Ahora pulsamos el botón recargar para actualizar la información de los repositorios.
+        </para>
+        <figure><title>Actualizando repositorios</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java4.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+        <para>
+                Seguidamente buscamos el paquete java. Para ello pulsamos el botón buscar e introducimos java.
+        </para>
+        <figure><title>Buscando el paquete java</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java5.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+
+        <para>
+                Una vez marcado el paquete correspondiente pulsamos el botón secundario del ratón para seleccionar su instalación.
+        </para>
+        <figure><title>Marcando para instalar</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java6.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+        <para>
+                Para terminar con la instalación solamente restará aplicar los cambios pulsando en el botón correspondiente y
+                aceptando la licencia.
+        </para>
+        <figure><title>Confirmar los cambios</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-java7.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+        </figure>
+     </chapter>
+</book>

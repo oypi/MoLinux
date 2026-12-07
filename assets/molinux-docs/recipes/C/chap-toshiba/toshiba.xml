@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.2//EN" "docbookx.dtd"--> 
+<chapter id="toshiba">
+  <title>Soporte adicional Toshiba L300</title>
+
+  <sect id="paqueteToshiba">
+
+    <sect> 
+      <title>Cómo añadir soporte adicional en los portátiles Toshiba L300</title>
+
+      <para>El Equipo Molinux ha desarrollado un paquete llamado <emphasis role="bold">molinux-toshiba-support</emphasis>. Este paquete está en contínuo desarrollo para dar soporte adicional en los portátiles Toshiba L300 de los docentes. Actualmente soluciona los problemas de la tarjeta wifi.</para>
+      <para>A continuación se explica los pasos a seguir para instalar dicho paquete:</para>
+      
+      <variablelist>
+        <title></title>
+        <varlistentry>
+	  <term>Ir a <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Gestor de paquetes Synaptic</guimenuitem></menuchoice></term>
+        </varlistentry>
+        <varlistentry>
+          <term>Pulsar sobre el botón "Actualizar" para actualizar los repositorios</term>
+    	</varlistentry>
+        <varlistentry>
+          <term>Buscar el paquete: <emphasis role="bold">molinux-toshiba-support</emphasis> y marcarlo para instalar. </term>
+    	</varlistentry>
+        <varlistentry>
+          <term>Pulsar sobre el botón "Aplicar" para comenzar con la instalación.</term>
+    	</varlistentry>
+      </variablelist>
+    </sect>
+      
+      <figure id="molinux-toshiba-support"><title>Instalr molinux-toshiba-support</title>
+        <screenshot> 
+          <mediaobject> 
+	    <imageobject><imagedata fileref="../images/molinux-toshiba-support.png" format="PNG"/></imageobject>
+	  </mediaobject>
+        </screenshot>
+      </figure>
+
+    <para>Una vez hecho esto estará solucionado el problema de la wifi de estos portátiles. </para>
+
+    
+  </sect>
+
+</chapter>
+

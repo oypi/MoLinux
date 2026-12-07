@@ -1,0 +1,198 @@
+<?xml version="1.0"?>
+<interface>
+	<requires lib="gtk+" version="2.16" />
+	<!-- interface-naming-policy project-wide -->
+	<object class="GtkListStore" id="accounts_liststore">
+		<columns>
+			<!-- column-name ServerConfig -->
+			<column type="PyObject" />
+			<!-- column-name Enabled -->
+			<column type="gboolean" />
+			<!-- column-name Account -->
+			<column type="gchararray" />
+			<!-- column-name Server -->
+			<column type="gchararray" />
+			<!-- column-name Server1 -->
+			<column type="GdkPixbuf" />
+		</columns>
+	</object>
+	<object class="GtkWindow" id="accounts_window">
+		<property name="border_width">12</property>
+		<property name="title" translatable="yes">Accounts</property>
+		<property name="window_position">center</property>
+		<property name="icon">pixmaps/molinuxsync.svg</property>
+		<child>
+			<object class="GtkVBox" id="vbox1">
+				<property name="visible">True</property>
+				<property name="orientation">vertical</property>
+				<property name="spacing">6</property>
+				<child>
+					<object class="GtkScrolledWindow" id="scrolledwindow1">
+						<property name="width_request">350</property>
+						<property name="height_request">150</property>
+						<property name="visible">True</property>
+						<property name="can_focus">True</property>
+						<property name="hscrollbar_policy">automatic</property>
+						<property name="vscrollbar_policy">automatic</property>
+						<property name="shadow_type">in</property>
+						<child>
+							<object class="GtkTreeView" id="accounts_tree">
+								<property name="visible">True</property>
+								<property name="can_focus">True</property>
+								<property name="model">accounts_liststore</property>
+								<signal name="cursor_changed" handler="on_cursor_changed" />
+								<child>
+									<object class="GtkTreeViewColumn" id="enabled_col">
+										<property name="title" translatable="yes">Enabled</property>
+										<child>
+											<object class="GtkCellRendererToggle" id="toggle_cell">
+												<signal name="toggled" handler="on_account_enabled" />
+											</object>
+											<attributes>
+												<attribute name="active">1</attribute>
+											</attributes>
+										</child>
+									</object>
+								</child>
+								<child>
+									<object class="GtkTreeViewColumn" id="name_col">
+										<property name="title" translatable="yes">Account name</property>
+										<child>
+											<object class="GtkCellRendererText" id="name_cell" />
+											<attributes>
+												<attribute name="text">2</attribute>
+											</attributes>
+										</child>
+									</object>
+								</child>
+								<child>
+									<object class="GtkTreeViewColumn" id="server_col">
+										<property name="title" translatable="yes">Server</property>
+										<child>
+											<object class="GtkCellRendererPixbuf" id="img_cell" />
+											<attributes>
+												<attribute name="pixbuf">4</attribute>
+											</attributes>
+										</child>
+										<child>
+											<object class="GtkCellRendererText" id="servername_cell" />
+											<attributes>
+												<attribute name="text">3</attribute>
+											</attributes>
+										</child>
+									</object>
+								</child>
+							</object>
+						</child>
+					</object>
+					<packing>
+						<property name="position">0</property>
+					</packing>
+				</child>
+				<child>
+					<object class="GtkHBox" id="hbox1">
+						<property name="visible">True</property>
+						<property name="spacing">6</property>
+						<property name="homogeneous">True</property>
+						<child>
+							<object class="GtkButton" id="add">
+								<property name="label">gtk-add</property>
+								<property name="visible">True</property>
+								<property name="can_focus">True</property>
+								<property name="receives_default">True</property>
+								<property name="use_stock">True</property>
+								<signal name="clicked" handler="on_add" />
+							</object>
+							<packing>
+								<property name="position">0</property>
+							</packing>
+						</child>
+						<child>
+							<object class="GtkButton" id="remove">
+								<property name="label">gtk-remove</property>
+								<property name="visible">True</property>
+								<property name="sensitive">False</property>
+								<property name="can_focus">True</property>
+								<property name="receives_default">True</property>
+								<property name="use_stock">True</property>
+								<signal name="clicked" handler="on_remove" />
+							</object>
+							<packing>
+								<property name="position">1</property>
+							</packing>
+						</child>
+						<child>
+							<object class="GtkButton" id="properties">
+								<property name="label">gtk-properties</property>
+								<property name="visible">True</property>
+								<property name="sensitive">False</property>
+								<property name="can_focus">True</property>
+								<property name="receives_default">True</property>
+								<property name="use_stock">True</property>
+								<signal name="clicked" handler="on_properties" />
+							</object>
+							<packing>
+								<property name="position">2</property>
+							</packing>
+						</child>
+					</object>
+					<packing>
+						<property name="expand">False</property>
+						<property name="position">1</property>
+					</packing>
+				</child>
+				<child>
+					<object class="GtkHSeparator" id="hseparator1">
+						<property name="visible">True</property>
+					</object>
+					<packing>
+						<property name="expand">False</property>
+						<property name="position">2</property>
+					</packing>
+				</child>
+				<child>
+					<object class="GtkHButtonBox" id="hbuttonbox1">
+						<property name="visible">True</property>
+						<property name="layout_style">end</property>
+						<child>
+							<object class="GtkButton" id="help">
+								<property name="label">gtk-help</property>
+								<property name="visible">True</property>
+								<property name="can_focus">True</property>
+								<property name="receives_default">True</property>
+								<property name="use_stock">True</property>
+								<signal name="clicked" handler="on_help" />
+							</object>
+							<packing>
+								<property name="expand">False</property>
+								<property name="fill">False</property>
+								<property name="position">0</property>
+								<property name="secondary">True</property>
+							</packing>
+						</child>
+						<child>
+							<object class="GtkButton" id="close">
+								<property name="label">gtk-close</property>
+								<property name="visible">True</property>
+								<property name="can_focus">True</property>
+								<property name="receives_default">True</property>
+								<property name="use_stock">True</property>
+								<signal name="clicked" handler="on_close" />
+							</object>
+							<packing>
+								<property name="expand">False</property>
+								<property name="fill">False</property>
+								<property name="position">1</property>
+							</packing>
+						</child>
+					</object>
+					<packing>
+						<property name="expand">False</property>
+						<property name="pack_type">end</property>
+						<property name="position">3</property>
+					</packing>
+				</child>
+			</object>
+		</child>
+	</object>
+</interface>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+
+<chapter id="keepassx" lang="es">
+    <title>KeePassX</title>
+
+    <sect id="about_keepassx">
+        <title>Introducción</title>
+	<para><application>KeePassX</application> es un gestor de contraseñas que nos proporciona la capacidad de guardar todas nuestras contraseñas en una base de datos de forma segura, protegiéndola con una contraseña o archivo llave, o incluso los dos a la vez."</para>
+
+	<para>Para iniciar la aplicación, nos dirigiremos a <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Accesorios</guisubmenu><guimenuitem>KeePassX</guimenuitem></menuchoice> y nos aparecerá una ventana como la siguiente:</para>
+         
+	<figure lang="es"><title>Accediendo a KeePassX</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx1.png" format="PNG"/>
+		</imageobject>
+		</mediaobject>
+		</screenshot>
+	</figure>
+
+        <para>Para crear una nueva base de datos, seleccionaremos <emphasis>Fichero->Nueva Base de Datos</emphasis>. Nos aparecerá una ventana en la que introduciremos la contraseña y/o archivo llave que queramos para proteger la base de datos. Una vez creada, ya podremos empezar a añadir contraseñas:</para>
+        <figure lang="es"><title>Nueva Base de Datos</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx2.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>Podemos añadir, aparte de la contraseña y un título de referencia, el nombre de usuario, descripción… etc. Una vez añadida la contraseña, tenemos la opción de copiarla para pegarla fácilmente en donde necesitemos.</para>
+	<para>Tambien podemos clasificar nuestras contraseñas en grupos, de manera que podamos encontrarlas fácilmente.</para>
+	<figure lang="es"><title>Nuevo Grupo</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx3.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<figure lang="es"><title>Propiedades del grupo</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx4.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+
+	<para>Para almacenar una nueva contraseña, nos dirigiremos al menú <emphasis>Entrada</emphasis> y seleccionaremos la opción <emphasis>Añadir Nueva Entrada</emphasis>.</para>
+	<figure lang="es"><title>Nueva Entrada</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx5.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>A continuación nos aparecerá una nueva ventana en la que seleccionaremos el grupo donde incluir la nueva contraseña, el título, nombre de usuario,..., y por supuesto, la contraseña.</para>
+ 	<figure lang="es"><title>Propiedades Nueva Entrada</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx6.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+
+	<para>Una vez hecho esto, ya tendremos almacenada nuestra nueva contraseña de forma segura.</para>
+ 	<figure lang="es"><title>Contraseña almacenada</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx7.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+
+	<para>Por defecto las contraseñas se visualizan de forma oculta (con asteriscos), si queremos visualizarlas, tendremos que dirigirnos al menú <emphasis>Ver</emphasis>, y quitar la selección de la opción de <emphasis>Ocultar Contraseñas</emphasis>.</para>
+	<figure lang="es"><title>Visualizar contraseñas</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/keepassx8.png" format="PNG"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+
+     
+    </sect>     
+</chapter>

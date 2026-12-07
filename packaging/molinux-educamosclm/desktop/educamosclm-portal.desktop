@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=EducamosCLM (Portal)
+GenericName=Plataforma Educativa Castilla-La Mancha
+Comment=Portal unificado oficial EducamosCLM (Alumnado, Familias y Docentes)
+Exec=firefox --new-tab https://educacion.castillalamancha.es/educamosclm
+Icon=/usr/share/pixmaps/distributor-logo.png
+Terminal=false
+Type=Application
+Categories=Edu-primaria;Edu-secundaria;Education;Network;Molinux;
+StartupNotify=true

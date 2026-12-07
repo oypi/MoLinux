@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+ <chapter id="compiz">
+    <title>Configurar los efectos de escritorio</title>
+    <para>&distro-name; incluye <application>Compiz Fusion</application>, un gestor de ventanas que aprovecha la aceleración de la tarjeta gráfica para ofrecer un escritorio más atractivo.  
+    </para>
+    <para>Dependiendo del tipo de tarjeta gráfica instalada en el ordenador, el rendimiento puede verse afectado en menor o mayor medida. Para ello, <application>Compiz Fusion</application> puede adaptar sus funcionalidades para ofrecer un mejor rendimiento al sistema.
+    </para>
+    <sect>
+	<title>Configuración</title>
+        <para>Para configurar estas opciones debemos seleccionar:
+		<menuchoice>
+			<guisubmenu>Sistema</guisubmenu>
+			<guisubmenu>Preferencias</guisubmenu>
+			<guimenuitem>Apariencia</guimenuitem>
+		</menuchoice>
+	</para>
+	
+        <para>
+	<figure>
+		<screenshot>
+		   <mediaobject>
+		       <imageobject>
+		   	<imagedata fileref="../images/compiz-menu.png" format="png"/>
+		</imageobject>
+	     </mediaobject>
+	</screenshot>
+        </figure>
+        </para> 
+
+        <para>Seguidamente seleccionamos la pestaña «Efectos visuales» para elegir el conjunto de efectos 
+	deseados:
+        </para>
+	<para>
+	  <figure>
+		<screenshot>
+		   <mediaobject>
+		       <imageobject>
+		   	<imagedata fileref="../images/compiz-efectos.png" format="png"/>
+		       </imageobject>
+	           </mediaobject>
+	        </screenshot>
+          </figure> 
+      </para>
+      </sect>
+  </chapter>
+
+   

@@ -1,0 +1,15 @@
+[package]
+name = "molinux-about-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "about-molinux"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+adw.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true

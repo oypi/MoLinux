@@ -1,0 +1,4 @@
+name;path;
+dni;/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so;
+fnmt;/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so;
+izenpe;/usr/lib/x86_64-linux-gnu/libaetpkss.so;

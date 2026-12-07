@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="Sinadura" lang="es">
+  <title>Sinadura</title>
+
+<sect id="introduccion_sinadura">
+   <title>Introducción</title>
+   <para><application>Sinadura</application> es una nueva utilidad para la firma digital de archivos PDF.</para>
+   <para>La primera vez que ejecutamos <application>Sinadura</application> aparece la ventana principal de la aplicación. Dicha ventana está compuesta por un menú desde donde podemos acceder a las distintas secciones de la aplicación.</para>
+   <figure id="intro-sinadura">
+    <title>Pantalla principal.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase><application>Pantalla principal</application>.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>   
+
+  <para>En el propio contenido de la ventana hay un espacio donde se listan los documentos a firmar y varios botones con los que realizar distintas funciones.</para>
+  <itemizedlist>
+      <listitem>
+        <para><emphasis>Añadir Documentos</emphasis></para>
+        <para>Seleccionar un documento a firmar.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Abrir Directorio</emphasis></para>
+        <para>Seleccionar todos los documentos de un directorio para firmarlos, subdirectorios inclusive.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Eliminar</emphasis></para>
+        <para>Eliminar de la lista los archivos seleccionados.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Visualizar</emphasis></para>
+        <para>Visualizar el archivo seleccionado de la lista.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Enviar</emphasis></para>
+        <para>Enviar el documento firmado vía correo electrónico.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Firmar</emphasis></para>
+        <para>Comenzar el proceso de firma sobre todos los archivos seleccionados.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Validar</emphasis></para>
+        <para>Permite verificar la validez de las firmas de un documento mostrando además el firmante y la fecha de cada una de ellas.</para>
+      </listitem>
+
+  </itemizedlist>
+
+</sect>
+
+
+<sect id="preferencias_sinadura">
+  <title>Preferencias</title>
+  <para>Desde el menú <emphasis>Sinadura->Preferencias</emphasis> se accede a la ventana desde donde configurar todas las preferencias de la aplicación. Éstas se dividen en diferentes apartados.</para>
+</sect>
+  <sect id="generales_sinadura">
+    <title>Generales</title>
+    <para>Agrupa las opciones de configuración general de la aplicación.</para>
+    <figure id="preferencias_generales_sinadura">
+    <title>Preferencias generales.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Generales</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Idioma:</emphasis> Permite elegir el idioma del aplicativo</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Guardar documentos:</emphasis> Si es seleccionado permite guardar los documentos firmados en el mismo directorio que el original sin importar el directorio destino.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Destino:</emphasis> Directorio donde se almacenarán los documentos firmados.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Sufijo del nombre: </emphasis> Sufijo para los ficheros firmados. Los ficheros firmados se llamarán igual que el correspondiente original, pero terminando su nombre con el sufijo elegido.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para><emphasis>Por ejemplo: Documentos originales: documento.pdf factura.pdf</emphasis></para>
+    <para>Sufijo del nombre con el valor <emphasis>-signed</emphasis>, los nombres con los que se guardarán serán:</para>
+    <para><emphasis>documento-signed.pdf</emphasis></para>
+    <para><emphasis>factura-signed.pdf</emphasis></para>
+   
+  </sect>
+
+  <sect id="proxy_sinadura">
+    <title>Proxy</title>
+    <para>En este menú se muestran las características del servidor Proxy donde se debe rellenar lso siguientes datos:.</para>
+    
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Host:</emphasis> Especifica el host para el envío de datos saliente.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Puerto:</emphasis> Puerto del host especificado.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Usuario:</emphasis> Usuario para autentificarse en el host especificado.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Contraseña:</emphasis> Contraseña del usuario especificado</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Excepciones:</emphasis> Si hubiera alguna excepción.</para>
+      </listitem>
+    </itemizedlist>
+    <para>Una vez rellenado los datos se podrá habilitar el uso del servidor Proxy.</para> 
+  </sect>
+
+  <sect id="firma_sinadura">
+    <title>Firma</title>
+    <para>Engloba las diferentes opciones para el proceso de firma de documentos.</para>
+    <figure id="preferencias_firma_sinadura">
+    <title>Características de firma.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura3.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Características de firma</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Firma visible:</emphasis> Indica la posibilidad de que la firma se pueda visualizar en el documento.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Incluir imagen de fondo:</emphasis> Indica si queremos incluir una imagen como fondo. El campo "Firma visible" deberá estar hablilitado para que la imagen pueda ser añadida al documento.</para>
+      </listitem>
+    </itemizedlist>
+    <para>Una vez tengamos la imagen seleccionada, con la opción de la lupa, se nos abrirá un documento de muestra y tendremos que indicarle en que posición y con que tamaño queremos insertar nuestra imagen o logo.</para>
+    <para>En el subapartado <emphasis>Opciones avanzadas</emphasis> de Firmas se encuentran varias opciones:</para>
+    <figure id="opciones_avanzadas_sinadura">
+    <title>Opciones avanzadas.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Opciones avanzadas</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Habilitar sellado de tiempo:</emphasis> Indica si queremos incluir la fecha proporcionada por una autoridad de sellado de tiempos a la hora de firmar, de modo que la autoridad pueda respaldar la validez de dicha fecha. Es recomendable tener dicha opción habilitada.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Sellado de tiempo (TSA):</emphasis> Donde es posible seleccionar la autoridad de sellado de tiempos a utilizar.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Incluir validación OCSP (validación online del estado de los certificados):</emphasis> Indica si queremos realizar e incluir una validación online del estado del certificado de la firma, evitando así que se firme con un certificado revocado. Se recomienda tener dicha opción habilidada.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Certificación del documento:</emphasis> Se permite seleccionar la certificación del documento.</para>
+      </listitem>
+    </itemizedlist>
+ 
+  </sect>
+
+  <sect id="certificados_sinadura">
+    <title>Certificados</title>
+    <para>En esta sección se encuentran dos campos en los que seleccionar que tipo de certificador usar en las firmas.</para>
+    <figure id="image_certificados_sinadura">
+    <title>Certificados de software.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura5.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Certificados de software</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Certificado de software:</emphasis> indica si queremos firmar el documento con un certificado en Software.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Tarjeta criptográfica:</emphasis> indica si queremos firmar el documento usando una tarjeta criptográfica.</para>
+      </listitem>
+    </itemizedlist>
+    <para>En el subapartado <emphasis>Certificados Software</emphasis> de Certificados se encuentra el gestor de certificados. En este apartado se encuentran todas las opciones relativas a la gestión de los certificados necesarios para el proceso de firma. Antes de poder firmar un documento debemos configurar un certificado válido con el que firmarlos.</para>
+    <figure id="certificados_software_sinadura">
+    <title>Certificados de software.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura6.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Certificados de software</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Añadir:</emphasis> añadir un nuevo certificado de firmas.</para>
+        <para>Para ello pide un nombre para el certificado y la ruta donde se encuentra.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Modificar:</emphasis> modificar los datos del almacén de firmas seleccionado.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Eliminar:</emphasis> eliminar el certificado de firmas seleccionado.</para>
+      </listitem>
+    </itemizedlist>
+   
+    <para>En el subapartado de <emphasis>Tarjeta criptográfica</emphasis> de Certificados se encuentra el menú de selección de tarjeta. En dicho menú se puede seleccionar que tipo de tarjeta usar para firmar los documentos.</para>
+    <figure id="tarjeta_criptografica_sinadura">
+    <title>Tarjeta criptográfica.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura7.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Tarjeta criptográfica</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+
+  </sect>
+
+  <sect id="validacion_sinadura">
+    <title>Validación</title>
+    <para>Este menú gestiona todos los certificados utilizados para verificar la validez de las firmas de los documentos. Estos certificados son habitualmente llamados tambien certificados de confianza.</para>
+    <figure id="men_validacion_sinadura">
+    <title>Menu de validación</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura8.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Menu de validación</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    
+    <itemizedlist>
+      <listitem>
+        <para><emphasis>Añadir:</emphasis> añadir un nuevo certificado de confianza.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>Mostrar:</emphasis> mostrar datos del certificado de confianza.</para>
+      </listitem>
+      <listitem>
+        <para><emphasis>eliminar:</emphasis> eliminar el certificado de confianza.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para>En la subcategoría "Cache" de validación se encuentra el menú que gestiona la cache de los certificados de la aplicación. Dicha cache se utiliza para la generación de las cadenas de certificados.</para>
+
+  </sect>
+
+<sect id="firmar_documentos_sinadura">
+  <title>Firmar Documentos</title>
+  <para>Para poder firmar un documento lo primero es añadir un documento al listado. Una vez en el listado se selecciona y se pulsa la opción firmar. Acto seguido <application>Sinadura</application> hará una petición de contraseña, se introcuce la contraseña y el documento comienza a firmarse.</para>
+  <figure id="image_firma_sinadura">
+    <title>Firmar Documento</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura9.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Firmar Documento</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <figure id="doc_firmado_sinadura">
+    <title>Documento firmado</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/sinadura10.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Documento firmado</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+  <para>Como se puede ver en el ejemplo, cuando se firma un documento, el icono de PDF se convierte en otro que significa ya firmado. Otro cambio importante es el del nombre, una vez hecha la firma, el documento pasa de tener el nombre <emphasis>ejemplo.pdf</emphasis> a <emphasis>ejemplo-signed.pdf</emphasis>. Por otra parte, el documento firmado se puede enviar por correo electrónico ("Enviar"), se puede previsualizar ("Visualizar") o validar ("Validar").</para>
+</sect>  
+
+<sect id="validar_documentos_sinadura">
+    <title>Validar documentos</title>
+    <para>Otra función de <application>Sinadura</application> es la opción de validar documentos. Esto sirve para comprobar que el documento esté correctamente firmado, a la hora correcta. Otra información qu también se obtiene es la identidad del firmante, con qué versión de <application>Sinadura</application> lo ha firmado y el nombre del documento.</para>
+
+</sect>
+
+
+<sect>
+  <title>Para obtener más información</title>
+    <para> Para obtener más información, consultar la ayuda en línea (opción de menú <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Documentación</guimenuitem></menuchoice>
+) o visitar los enlaces de interés indicados en la siguiente sección.</para>
+</sect>  
+<sect><title>Enlaces de interés</title>
+     <itemizedlist>
+	<listitem><para>Manual de usuario- Sinadura 2.0.0: <ulink url="http://www.sinadura.net/wik/-/wiki/sinadura/UserManual200">http://www.sinadura.net/wik/-/wiki/sinadura/UserManual200</ulink></para>
+        </listitem>
+     </itemizedlist>
+</sect> 
+
+</chapter>

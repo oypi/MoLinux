@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+        <!ENTITY % xinclude SYSTEM "../libs/xinclude.mod">
+        %xinclude;
+        <!ENTITY % globalent SYSTEM "../libs/global.ent">
+        %globalent;
+        ]>
+  <chapter id="modulos" lang="es">
+  <title>Como añadir un componente de Molinux usando Synaptic.</title>
+    <sect>
+      <title>Arrancando</title>
+      <para>Para añadir un componente usando Synaptic no tenemos más que ir a dicho programa haciendo click en 
+	<menuchoice>
+                  <guisubmenu>Sistema</guisubmenu>
+		  <guisubmenu>Administración</guisubmenu>
+		  <guimenuitem>Gestor de paquetes Synaptic</guimenuitem>
+	</menuchoice> 
+</para>
+      <para><emphasis>Figura 1: Icono para arrancar Synaptic.</emphasis></para>
+      <informalfigure>
+	<screenshot>
+	  <mediaobject>
+	    <imageobject>
+	      <imagedata fileref="/usr/share/gnome/help/recipes/images/modulos-arrancando.png" format="png"
+       />
+	    </imageobject>
+	   </mediaobject>
+	</screenshot>
+      </informalfigure>
+</sect>    
+<sect>
+      <title>Configurando.</title>
+    
+      <para>Ahora nos pedirá la clave de usuario y aparecerá una pantalla como la siguiente.</para>
+      <para><emphasis>Figura 2: Introduciendo clave.</emphasis></para>
+      <informalfigure>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="/usr/share/gnome/help/recipes/images/modulos-clave.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </informalfigure>
+      <para>Una vez arrancado el Synaptic nos tiene que quedar la interfaz del programa.</para>
+      <para><emphasis>Figura 3: Synaptic abierto y listo.</emphasis></para>
+      <informalfigure>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="/usr/share/gnome/help/recipes/images/modulos-programa.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </informalfigure>
+      <para>Accedemos la configuración del programa en el menú 
+
+	<menuchoice>
+                  <guisubmenu>Configuración</guisubmenu>
+		  <guisubmenu>Repositorios</guisubmenu>
+	</menuchoice> 	
+
+ y nos apareceŕa la pantalla de edición.</para>
+      <para><emphasis>Figura 3: Repositorios de Synaptic.</emphasis>
+      </para>
+	<informalfigure>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="/usr/share/gnome/help/recipes/images/modulos-eligiendo.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </informalfigure>
+	<para>Una vez dentro de los menús de configuración tenemos que seleccionar los repositorios que queramos. Podemos elegir entre el Servidor Principal de Molinux o el de la jccm y además podemos seleccionar las diferentes ramas de los repositorios: main, restricted, uda, universe, multiverse,...</para>
+      <para>Tras seleccionar los módulos que necesitemos, cerramos la ventana y ya tenemos listos nuestros repositorios. Sólo nos queda pinchar en el botón Recargar en la pantalla principal de Synaptic y listo.</para>
+      <para><emphasis>Figura 5: Recargamos los repositorios.</emphasis></para>
+      <informalfigure>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="/usr/share/gnome/help/recipes/images/modulos-recargar.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </informalfigure>
+	<para>Ahora ya podemos buscar un paquete que esté en los repositorios que hemos elegido e instalarlo.</para>
+    </sect>
+</chapter>  
+

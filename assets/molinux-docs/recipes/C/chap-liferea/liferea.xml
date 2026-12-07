@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+        <!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+        %xinclude;
+        <!ENTITY % globalent SYSTEM "../../libs/global.ent">
+        %globalent;
+        ]>
+  <chapter id="liferea" lang="es">
+ <title>Como añadir paginas a <application>Liferea</application></title>
+    <sect>
+      <title>Introducción</title>
+      <para>Liferea es un programa que nos permite tener todas las noticias de nuestras web's preferidas concentradas en un mismo programa permitiendo su fácil lectura y sin tener que ir de una web a otra desde nuestro navegador de Internet.</para>
+    </sect>
+    <sect>
+      <title>¿Como obtener el enlace "RSS"?</title>
+      <para>En esta receta se aprenderá a introducir paginas de noticias "rss" a Liferea.
+Lo primero que tenemos que saber antes de poner el enlace en Liferea, es la web que queremos introducir, para eso ejecutamos el navegador web Firefox desde el siguiente menú</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/liferea-ruta-firefox.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Al ejecutarlo, nos aparecerá el navegador web Firefox. Ahora tenemos que poner en la barra de direcciones la web de noticias que visitamos normalmente y si esta es compatible con el formato "rss" que es el que entiende Liferea veremos que en la parte derecha de la barra de direcciones de Firefox nos aparecerá un icono como este <inlinegraphic fileref="../images/rss.png" format="png"/>
+</para>
+<para>Si hacemos click en el icono, nos aparecerá lo siguiente</para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/liferea-firefox.png" format="png"/>
+				</imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Como se puede observar, en la pantalla en la parte inferior-derecha, aparece "Suscribirse a esta página..."</para>
+		<para>Si dejamos el puntero del ratón encima de "Suscribirse a 'RSS de Barrapunto'..." sin pulsar ningún botón, nos aparecerá lo siguiente</para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/firefox2.png" format="png"/>
+	  			</imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Si pulsamos sobre el icono aparece en la barra de direcciones el enlace "rss" que tenemos que utilizar para introducirlo dentro de Liferea. Anotamos el enlace y cerramos Firefox.</para>
+	 </sect>
+	 <sect>
+		<title>Añadiendo enlaces a Liferea</title>
+		<para>Por defecto, Liferea trae algunos enlaces de noticias, pero ahora introduciremos nosotros mismos los enlaces.</para>
+		<para>Arrancamos Liferea desde el siguiente icono</para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/liferea-ruta-liferea.png" format="png"/> 
+	                        </imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Al ejecutarlo, nos aparecerá <application>Liferea</application></para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/liferea-liferea.png" format="png"/>
+	  			</imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Como se puede observar en la parte izquierda del programa, disponemos de fuentes de ejemplo en castellano y en ingles.</para>
+		<para>Cuando se agregue el enlace, nos aparecerá en esa parte del programa.</para>
+		<para>La parte derecha, nos da la bienvenida y al seleccionar uno de los enlaces, veremos como la parte de la derecha se divide en dos por medio de una linea horizontal. En la parte superior podremos ver el listado de noticias de la web y en la parte inferior el resumen de la noticia que se haya seleccionado en la parte superior.
+		Para agregar el enlace, vamos al menú "Suscripciones" y hacemos click en "Nueva suscripción"</para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/liferea-nueva.png" format="png"/>
+	  			</imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Al hacer click en "Nueva suscripción" nos aparecerá una pantalla como la siguiente</para>
+		<screenshot>
+			<mediaobject>
+				<imageobject>
+				<imagedata fileref="../images/liferea-nueva2.png" format="png"/>
+	  			</imageobject>
+			</mediaobject>
+		</screenshot>
+		<para>Hay que introducir la web que copiamos anteriormente (en este caso, http://barrapunto.com/index.rss). Al hacer click en aceptar, aparecerá la nueva fuente en la parte izquierda de la pantalla y acto seguido, nos aparece el menú de configuración de la fuente.</para>
+		<note><para>A esta pantalla, también se puede acceder haciendo click con el botón derecho del ratón encima de la fuente y pulsando en "Propiedades"</para></note>
+		<para>Ya tendremos nuestra fuente introducida en <application>Liferea</application></para>
+		<para>Para terminar, solo decir, que también pueden crearse carpetas para tener las fuentes ordenadas por categorías y para introducir las paginas dentro de esas carpetas, solo tenemos que arrastrar la pagina dentro de la carpeta se quiera.</para>
+	</sect>
+	<sect>
+		<title>¿Como Acceder a la noticia desde Liferea?</title>
+		<para>Para ir a la web en la que se encuentra la noticia que queremos ver (por si la noticia no aparece extensamente en Liferea) bastara con hacer doble click en la noticia que queramos y directamente se nos abrirá un navegador (en el caso de que no se encuentre abierto) con el enlace de la noticia que se ha seleccionado.</para>
+	</sect>
+</chapter>

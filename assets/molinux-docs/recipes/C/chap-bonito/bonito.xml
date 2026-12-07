@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="themes" lang="es">
+	<title>Ponga bonito su escritorio</title>
+        <para>Una de las cosas que más ha caracterizado a cualquier distribución GNU/Linux a lo largo de estos años
+ha sido la posibilidad de personalización del escritorio. En GNOME, el escritorio oficial de
+Molinux, es bastante fácil cambiar el aspecto. En la siguiente receta se explicará como 
+hacer que su escritorio esté a su gusto.
+	</para>
+	<sect>
+	<title>Cómo cambiar el tema de su escritorio</title>
+	<para>Cuando hablamos de temas del escritorio nos referimos a poder
+cambiar todo el aspecto con una configuración específica que llamamos tema.
+Para poder cambiar el tema del escritorio por otro tenemos que ir al menú 
+	<menuchoice>           
+	<guisubmenu>Sistema</guisubmenu>
+          <guisubmenu>Preferencias</guisubmenu>
+          <guimenuitem>Apariencia</guimenuitem>
+        </menuchoice>
+	</para>
+	<figure>
+		<title>Preferencias de la apariencia del escritorio</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-dialogo-temas.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>Dentro de la primera pestaña, se puede seleccionar el tema que nos guste más y
+automáticamente se aplicará por todo el escritorio para que podamos ver el resultado final.
+	</para>
+	<para>Si queremos cambiar algun aspecto del tema, sólo tenemos que pulsar el boton «Personalizar» y aparecererá un diálogo con cinco pestañas. La pestaña «Controles» se refiere a la forma de los botones, menús, barras de herramientas ... 
+	</para> 
+	<figure>
+		<title>Selección del tema de los controles</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-detalles-tema-controles.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>La pestaña, «Borde de la ventana», se refiere al aspecto de los bordes de la ventana y la barra superior que hay en cada una de ellas con los botones maximizar, minimizar y cerrar.
+	</para>
+	<figure>
+		<title>Selección del tema del gestor de ventanas</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-detalles-tema-borde.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>También esta la pestaña «Iconos». Esta solapa se refiere al tema
+que modificará el aspecto de los iconos de las aplicaciones.</para>
+	<figure>
+		<title>Seleccion del tema de iconos</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-detalles-tema-iconos.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>Todos los cambios se aplicarán en el momento. Y en caso de que no le guste
+siempre podrá volver a señalar los que ya tenía seleccionados anteriormente.</para>
+	</sect>
+	<sect>
+	<title>Cómo cambiar el fondo del escritorio</title>
+	<para>Para cambiar el fondo del escritorio sólo tiene que acudir a 
+	<menuchoice>           
+	<guisubmenu>Sistema</guisubmenu>
+          <guisubmenu>Preferencias</guisubmenu>
+          <guimenuitem>Apariencia</guimenuitem>
+        </menuchoice>
+	</para>
+		<figure>
+		<title>Cambiar fondo de escritorio</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-menu-wallpaper.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	<para>Desde aquí usted puede seleccionar un fondo de pantalla ya existente o incluir uno nuevo. Para incluir uno nuevo, usted sólo tendrá que arrastrar una foto desde una carpeta sobre la ventana y automáticamente se añadirá.</para>
+	</sect>
+	<sect>
+	<title>Cambiar el tipo de letra del escritorio</title>
+	<para>En el caso de que deseemos cambiar la tipografía para que nuestro escritorio tenga un toque más personal, nos tendríamos que dirigir al siguiente menú: 
+	<menuchoice>           
+	<guisubmenu>Sistema</guisubmenu>
+        <guisubmenu>Preferencias</guisubmenu>
+          <guimenuitem>Apariencia</guimenuitem>
+        </menuchoice>
+        y allí pulsar en la pestaña «Tipografías».
+	</para>
+		<figure>
+		<title>Configuración de la tipografía</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/bonito-menu-tipografia.png" format="png"/>
+                </imageobject>
+                </mediaobject>
+                </screenshot>
+        </figure>
+	
+	</sect>
+
+</chapter>

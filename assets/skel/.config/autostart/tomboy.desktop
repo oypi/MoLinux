@@ -1,0 +1,18 @@
+
+[Desktop Entry]
+Encoding=UTF-8
+Name=Tomboy Notes
+Name[es]=Notas Tomboy
+Comment=Take notes, link ideas, and stay organized
+Comment[es]=Tome notas, enlace ideas y manténgase organizado
+GenericName=Note-taker
+GenericName[es]=Anotador
+Exec=tomboy
+Icon=tomboy
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=GNOME;GTK;Utility;
+X-GNOME-Bugzilla-Bugzilla=GNOME
+X-GNOME-Bugzilla-Product=tomboy
+X-GNOME-Bugzilla-Component=General

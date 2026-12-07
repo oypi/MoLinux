@@ -1,0 +1,39 @@
+# Original lost-media ISO and generated binary ISOs / builds
+*.iso
+*.img
+*.squashfs
+build/
+dist/
+out/
+tmp/
+.cache/
+
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# C/C++ / Debian build outputs
+*.o
+*.so
+*.deb
+*.dsc
+*.tar.*
+*.changes
+*.buildinfo
+debian/.debhelper/
+debian/files
+debian/*.substvars
+
+# Ghidra / Reverse engineering scratch projects & temporary build artifacts
+*.rep/
+*.gpr
+*.lock
+!ports/molinux-rust/Cargo.lock
+scratch/
+release_artifacts/

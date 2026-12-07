@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Molinux 7.0 «Cervantes» — Castilla-La Mancha / EducamosCLM</title>
+  <style>
+    :root {
+      --wine: #8f1a33;
+      --wine-dark: #5f0e20;
+      --slate: #1e2c43;
+      --bg: #f6f3f0;
+      --card: #ffffff;
+      --border: #e3dbd5;
+      --ink: #1c1917;
+      --muted: #57534e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Ubuntu", system-ui, -apple-system, sans-serif;
+    }
+    .wrap { max-width: 940px; margin: 0 auto; }
+    .hero {
+      padding: 24px 28px;
+      background: linear-gradient(135deg, #4a0b19 0%, #8f1a33 65%, #b53f2f 100%);
+      color: #ffffff;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 8px 24px rgba(74, 11, 25, 0.22);
+      margin-bottom: 22px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+    .hero h1 { margin: 0 0 6px 0; font-size: 24px; line-height: 1.2; }
+    .hero p { margin: 0; font-size: 14px; color: #fce8e0; line-height: 1.45; }
+    .hero img { height: 74px; max-width: 340px; width: auto; object-fit: contain; flex-shrink: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(28, 25, 23, 0.05);
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .card-head img { height: 34px; width: 34px; object-fit: contain; }
+    .card-head h2 { margin: 0; font-size: 16px; color: var(--wine); }
+    .card p { margin: 0 0 14px 0; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+    .links { display: flex; flex-direction: column; gap: 8px; }
+    .btn-link {
+      display: block;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background: #faf7f5;
+      border: 1px solid #e6ddd7;
+      color: var(--wine-dark);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn-link:hover {
+      background: #fdf0f2;
+      border-color: var(--wine);
+    }
+    .btn-primary {
+      background: var(--wine);
+      border-color: var(--wine-dark);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--wine-dark);
+      color: #ffffff;
+    }
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <span class="hero-badge">EDICIÓN COMUNITARIA EDUCATIVA · UBUNTU 26.04 LTS · GNOME 50 · GPL-3.0</span>
+        <h1>Molinux 7.0 «Cervantes»</h1>
+        <p>Proyecto comunitario independiente para centros educativos de Castilla-La Mancha (sin afiliación oficial con la JCCM): GNOME 50, enlaces a EducamosCLM, PDI OpenBoard, seguridad anti-malware y gestión masiva de flotas.</p>
+      </div>
+      <img src="./molinux_logo_horizontal.png" alt="Logotipo Molinux 7.0">
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div>
+          <div class="card-head">
+            <img src="./web.png" alt="">
+            <h2>Portal EducamosCLM</h2>
+          </div>
+          <p>Acceso unificado oficial de la Junta de Comunidades de Castilla-La Mancha para alumnado, familias y docentes (Seguimiento Educativo, Aulas Virtuales, Secretaría y trámites con DNIe).</p>
+        </div>
+        <div class="links">
+          <a class="btn-link btn-primary" href="https://educacion.castillalamancha.es/educamosclm">Abrir Portal EducamosCLM</a>
+          <a class="btn-link" href="https://educacion.castillalamancha.es/">Portal de Educación (JCCM)</a>
+          <a class="btn-link" href="https://www.castillalamancha.es/">Junta de Comunidades de CLM</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div>
+          <div class="card-head">
+            <img src="./help.png" alt="">
+            <h2>Manuales Offline del Centro</h2>
+          </div>
+          <p>Documentación local sin conexión dividida para alumnado, profesorado (OpenBoard PDI, TCOS NG, DNIe/FNMT/AutoFirma) y dirección/TIC (Molinux Fleet, seguridad y modo protegido).</p>
+        </div>
+        <div class="links">
+          <a class="btn-link btn-primary" href="./docs/guia-estudiante.html">Guía del Alumnado</a>
+          <a class="btn-link btn-primary" href="./docs/manual-profesorado.html">Manual del Profesorado (PDI y DNIe)</a>
+          <a class="btn-link" href="./docs/manual-direccion-tic.html">Manual de Dirección y TIC (Flota y Seguridad)</a>
+          <a class="btn-link" href="./docs/about-molinux.html">Créditos Históricos Molinux</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div>
+          <div class="card-head">
+            <img src="./gnome-settings-default-applications.png" alt="">
+            <h2>Recursos STEM y Creativos</h2>
+          </div>
+          <p>Aplicaciones educativas listas en tu menú <strong>Educación</strong> (Dr. Geo, Leibnitz, i2e, Gonvert, Kard, Sinadura PDF, GIMP, Inkscape, Thonny, Arduino y Fritzing) y plataformas web verificadas.</p>
+        </div>
+        <div class="links">
+          <a class="btn-link" href="file:///usr/share/molinux/crosswordbuilder/xw.html">CrosswordBuilder Matemático (Local)</a>
+          <a class="btn-link" href="https://www.geogebra.org/">GeoGebra Online</a>
+          <a class="btn-link" href="https://scratch.mit.edu/">Scratch (Programación por bloques)</a>
+          <a class="btn-link" href="https://animalandia.educa.madrid.org/">Enciclopedia Animalandia</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Molinux 7.0 «Cervantes» (GPL-3.0 · Proyecto comunitario de oneypi sin afiliación oficial JCCM · Tributo a Molinux 2004–2011)
+    </footer>
+  </div>
+</body>
+</html>

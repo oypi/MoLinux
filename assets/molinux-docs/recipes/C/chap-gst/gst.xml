@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter>
+  <title>Administración de Usuarios</title>
+
+  <sect id="Usuarios_y_grupos">
+    <title>Usuarios y grupos</title>
+    <para>&distro-name; es un sistema operativo multiusuario, por lo tanto puede tener varias cuentas en 
+           una sola máquina con configuraciones personalizadas para cada usuario.</para>
+
+
+    <para>La herramienta de administración de usuarios nos permite añadir, borrar y modificar los usuarios y grupos del sistema.</para>
+    <para>Para iniciar la aplicación iremos al menú <menuchoice><guimenu>Sistema</guimenu><guisubmenu>Administración</guisubmenu><guimenuitem>Usuarios y grupos</guimen
+uitem></menuchoice>; también lo podemos hacer a través de la línea de órdenes con <command>users-admin</command>.</para>
+    <para>Cuando se inicia la herramienta se muestra una ventana con los usuarios del sistema y cuatro botones: <guibutton>Añadir usuario</guibutton>, <guibutton>Propi
+edades</guibutton>, <guibutton>Borrar</guibutton> y <guibutton>Gestionar grupos</guibutton>.</para>
+    <para><guibutton>Usuarios</guibutton></para>
+    <para>Muestra la relación de usuarios activos, pudiendo añadir y borrar usuarios así como ver las propiedades de cada uno de ellos.</para>
+    <figure>
+      <title>Lista de usuarios</title>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/usuarios-grupos1.png"/>
+        </imageobject>
+      </mediaobject>
+    </figure>
+  </sect> 
+    <sect id="Crear_un_usuario">
+      <title>Crear un usuario</title>
+      <para>Para crear un usuario pulsaremos sobre el botón <guibutton>Añadir</guibutton> lo que nos abrirá una nueva ventana en la que nos solicita el nombre del nuev
+o usuario</para>
+      <figure>
+        <title>Editor de cuentas de usuario: usuario</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/usuarios-grupos3.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+      <para>Una vez introducido el nombre de usuario, pulsaremos sobre el botón <guibutton>Aceptar</guibutton>, lo que nos llevará a una nueva ventana en la que nos so
+licita la contraseña del nuevo usuario.</para>
+      <figure>
+        <title>Editor de cuentas de usuario: contraseña</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/usuarios-grupos3-2.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+      <para>Para editar la configuración avanzada de un usuario, lo seleccionaremos y pulsaremos sobre el botón <guibutton>Ajustes avanzados</guibutton>.</para>
+      <figure>
+        <title>Editor de cuentas de usuario: avanzado</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/usuarios-grupos4.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+      <para>En esta misma ventana podemos modificar tambien los privilegios del usuario.</para>
+      <figure>
+        <title>Editor de cuentas de usuario: Privilegios de usuario</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/usuarios-grupos5.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    <para><guibutton>Gestionar grupos</guibutton></para> 
+    <para>Muestra la lista de grupos activos. Podemos añadir y borrar grupos y ver las características de cada uno de ellos.</para>
+    <para>
+      <figure>
+        <title>Gestionar grupos</title>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="../images/usuarios-grupos2.png"/>
+          </imageobject>
+        </mediaobject>
+      </figure>
+    </para>
+    </sect>
+    <sect id="Crear_un_grupo">
+      <title>Crear un grupo</title>
+      <para>Para crear un grupo pulsaremos en el botón <guibutton>Añadir</guibutton>, el cual nos conducirá a una ventana en la que indicaremos el nombre del grupo, la
+ ID del grupo y podremos especificar qué usuarios podrán pertenecer a dicho grupo.
+       <figure>
+          <title>Crear un nuevo grupo</title>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="../images/usuarios-grupos6.png"/>
+            </imageobject>
+          </mediaobject>
+        </figure>
+    </para>
+    </sect>
+
+</chapter>

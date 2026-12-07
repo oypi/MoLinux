@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+	<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+	%xinclude;
+	<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+	%globalent;
+	]>
+  <chapter id="gftp" lang="es">
+    <title>Como acceder a un servidor ftp con <application>gFTP</application> o <application>Nautilus</application>.</title>
+    <sect>
+      <title>Acceso al servido ftp usando <application>gFTP</application>.</title>
+      <para>En esta receta vamos a aprender a acceder a un servidor ftp usando gftp.
+Lo primero que tenemos que hacer es ejecutar <application>gftp</application>, que se encuentra en el menú aplicaciones</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/inicio.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Una vez ejecutado nos aparecerá una pantalla como la siguiente</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/gftp.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Antes de pasar a la conexión, voy a explicar a grandes rasgos las partes del programa.La parte superior, es en la que se introduce el servidor al que se va a conectar, el puerto por el que se va a conectar, el usuario, la contraseña y el tipo de servidor al que se va a conectar.</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/barrasuperior.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Los dos recuadros de mas abajo, es el navegador de archivos. Por el lado izquierdo se navega por el sistema local (nuestro ordenador) y por el lado izquierdo se navega por el árbol de directorios del servidor al que estamos conectados.</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/navegador.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Lo siguiente es la barra de estado de descarga/subida de archivos.</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/estadodescargas.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Y para terminar, tenemos la parte donde se nos muestran todo lo que realizamos en el servidor, inicio de sesión, descargas, acceso a directorios, salida de directorios... es como un log del sistema que se muestra en esa pantalla.</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/mensajessistema.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Es el turno de acceder al servidor. Para eso hay que saber a que servidor se va a conectar. 
+En esta receta usaremos el servidor publico de Rediris, para el que no se necesita usuario y clave para poder acceder.</para>
+      <note>
+	<para>Para poder acceder a servidores ftp privados, se necesita saber el usuario y clave.</para>
+      </note>
+      <para>En la parte superior izquierda, donde pone servidor, tenemos que poner <ulink url="ftp://ftp.rediris.es">ftp.rediris.es</ulink>, puerto se deja en blanco, usuario en blanco y contraseña en blanco.</para>
+      <note>
+	<para>Al dejar el campo puerto en blanco, significa que conectara por el puerto por defecto que es el 22.</para>
+      </note>
+      <para>En la ultima pestaña, dejamos ftp, ya que es el tipo de conexión que vamos a realizar.</para>
+      <note>
+	<para>Puede conectarse a otro tipo de servicio cambiando ftp por lo que queramos en la pestaña.</para>
+      </note>
+      <para>Pinchamos en el icono <inlinegraphic fileref="../images/icono.png" format="png"/> y como no hemos puesto ningún usuario y contraseña, nos aparecerá la siguiente pantalla </para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/usuario.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Si tenemos usuario, lo ponemos y nos pedirá la clave, pero si no lo tenemos, se pincha en conectar y este conectara con el usuario publico (en el caso de que lo tenga) que es el anónimo.</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/pass.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Y si es todo correcto, accederemos al servidor.</para>
+      <note>
+	<para>Si el usuario y la contraseña la ponemos en la barra superior en los campos correspondientes, nos ahorraremos estas pantallas y conectara al servidor directamente.</para>
+      </note>
+      <para>Para desconectar del servidor no tenemos mas que pulsar <inlinegraphic fileref="../images/icono.png" format="png"/></para>
+    </sect>
+    <sect>
+      <title>Descargar/subir archivos al servidor ftp.</title>
+      <para>Para descargar un archivo de un ftp, es tan sencillo como seleccionar lo que queremos descargar y arrastrarlo sobre la carpeta en la que queremos descargar el archivo.
+También podemos hacerlo situándonos dentro de la carpeta en la que queremos descargar el archivo dentro de la ventana local de gftp, seleccionamos el archivo que queremos descargar y pulsamos <inlinegraphic fileref="../images/flechaizquierda.png" format="png"/></para>
+      <para>Para subir archivos al servidor, se realizaría lo inverso arrastrando como en el caso anterior o seleccionando lo que queremos subir, en que carpeta y pulsando <inlinegraphic fileref="../images/flechaderecha.png" format="png"/></para>
+      <para>En ambos casos, veríamos en la barra del estado de descarga/subida el estado de las mismas.</para>
+    </sect>
+    <sect>
+      <title>Conectando a un servidor ftp con Nautilus.</title>
+      <para>También podemos conectar a un servidor ftp usando nautilus de tal forma que se accedería al mismo como si de una carpeta local se tratara.</para>
+      <para>Se hace click en el siguiente icono</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/conectarconserver.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Cuando se haya pulsado en conectar con el servidor, nos aparecerá una ventana en el que tendremos que introducir los mismos datos que pusimos al conectar usando gftp.</para>
+    <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/nautilusftp.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <note>
+	<para>Si se selecciona en el tipo de servidor ftp público no nos pedirá que introduzcamos usuario y contraseña, ya que asume que se accederá con el usuario anónimo. Para conectar a un servidor usando un usuario y contraseña, hay que seleccionar en tipo de servidor FTP (con login)</para>
+       </note>	
+	<itemizedlist>
+	  <listitem>
+	    <para>Servidor: Como en el caso anterior, se introduce la dirección del servidor al que se va a acceder.</para>
+	  </listitem>
+	</itemizedlist>
+	<itemizedlist>
+	  <listitem>
+	    <para>Puerto: El puerto por el que se va a conectar, si se deja en blanco, se asume que es por el 22 que es el que se usa por defecto para el servicio ftp.</para>
+	  </listitem>
+	</itemizedlist>
+      <itemizedlist>
+	<listitem>
+	  <para>Carpeta: Es la carpeta a la que se quiere acceder en el servidor. Si se deja en blanco, se accederá al directorio raíz del servidor.</para>
+	</listitem>
+      </itemizedlist>
+      <itemizedlist>
+	<listitem>
+	  <para>Nombre para usar en la conexión: Nombre que queramos poner a la conexión para luego distinguirla en la pestaña lugares de la barra principal de <application>Gnome</application>.</para>
+	</listitem>
+      </itemizedlist>
+      <para>Conectamos con el servidor de Rediris (ftp.rediris.es) quedando de la siguiente forma</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/conexionrediris.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Al hacer click en conectar, aparentemente no veremos nada en la pantalla nada mas que un icono que se crea en el escritorio en el que pone <emphasis>Conexión ftp Rediris</emphasis> a través del que podremos acceder al servidor.</para>
+      <para>También se puede acceder a través del icono que se crea en la pestaña <emphasis>Lugares</emphasis> de la barra principal</para>
+      <screenshot>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/conectado.png" format="png"/>
+	  </imageobject>
+	</mediaobject>
+      </screenshot>
+      <para>Al acceder al servidor veremos archivos y trabajaremos de la misma forma que en local.
+Para desconectar del servidor ftp solo hay que hacer click con el botón derecho sobre el icono que se crea en el escritorio y pulsar en <emphasis>desmontar el volumen</emphasis>.</para>
+    </sect>
+</chapter>

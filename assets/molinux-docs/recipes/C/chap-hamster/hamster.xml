@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.4//EN"
+                "http://www.oasis-open.org/docbook/xml/4.4/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod" > %xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent" > %globalent;
+]>
+
+<chapter id="Hamster" lang="es">
+  <title>Gestor de tareas Hamster</title>
+  <figure id="logo-hamster">
+    <title>Logo de Hamster.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster1.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Logo de <application>Hamster</application>.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+  </figure>
+<sect id="introduccion_Hamster">
+   <title>¿Qué es Hamster?</title>
+   <para><application>Hamster</application> es un applet para el panel de Gnome que te permite llevar un control y seguimiento de tus actividades, con la posibilidad de mostrar un resumen gráfico diario, semanal o mensual.</para>  
+</sect>
+
+  <sect id="configuracion_inicial_tasque">
+    <title>Configuración inicial</title>
+    <para>Para iniciar la aplicación, nos dirigiremos a <menuchoice><guimenu>Aplicaciones</guimenu><guisubmenu>Accesorios</guisubmenu><guimenuitem>Gestor de tiempo</guimenuitem></menuchoice></para>
+    <figure id="acceso_hamster">
+    <title>Iniciar Hamster.</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Iniciar <application>Hamster</application>.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <para>Nos aparecerá una ventana como esta:</para>
+    <figure id="hamster_nueva">
+    <title>Pantalla inicial de Hamster</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster3.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Pantalla inicial de <application>Hamster</application>.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <para>Para añadir una nueva actividad debemos introducir el nombre de la actividad y pulsar sobre el botón <guibutton>Iniciar el seguimiento</guibutton>.</para>
+  </sect>
+  <sect id="preferencias_hamster">
+    <title>Preferencias de Hamster</title>
+    <para>Para configurar las preferencias de <application>Hamster</application> debemos dirigirnos a Preferencias, dentro del menú Editar</para>
+    <figure id="hamster_preferencias1">
+    <title>Preferencias de Hamster - General</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Preferencias de  <application>Hamster</application> - General.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <figure id="hamster_preferencias2">
+    <title>Preferencias de Hamster - Categorías y Etiquetas</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster5.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Preferencias de  <application>Hamster</application> - Categorías y Etiquetas.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+    <figure id="hamster_preferencias3">
+    <title>Preferencias de Hamster - Áreas de Trabajo</title>
+    <screenshot>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="../images/hamster6.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase>Preferencias de  <application>Hamster</application> - Áreas de Trabajo.</phrase>
+        </textobject>
+      </mediaobject>
+    </screenshot>
+    </figure>
+  </sect>
+ 
+
+</chapter>

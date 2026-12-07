@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    
+    <name>Zoraida-aleatorio</name>
+    <name xml:lang="es">Zoraida-aleatorio</name>
+    <filename>/usr/share/backgrounds/molinux-wallpapers-aleatorio-1.xml.in</filename>
+    <options>zoom</options>
+  </wallpaper>
+</wallpapers>

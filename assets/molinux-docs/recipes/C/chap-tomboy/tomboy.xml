@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN" 
+	"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+<!ENTITY % xinclude SYSTEM "../../libs/xinclude.mod">
+%xinclude;
+<!ENTITY % globalent SYSTEM "../../libs/global.ent">
+%globalent;
+]>
+
+<chapter id="tomboy" lang="es">
+	<title>Tomboy</title>
+	<para>Tomboy es una aplicación para tomar notas de gran utilidad. Se podría decir que es una especie de Wiki de escritorio ya que permite organizar la información de forma similar a como se haría en un wiki. La aplicación está accesible desde <menuchoice><guisubmenu>Aplicaciones</guisubmenu><guisubmenu>Accesorios</guisubmenu><guimenuitem>Tomboy</guimenuitem></menuchoice>. También está accesible desde la barra de aplicaciones con un icono con el aspecto de una "nota amarilla pegable"</para>
+	<figure lang="es"><title>Accediendo a Tomboy</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/tomboy_01.png" format="png"/>
+		</imageobject>
+		</mediaobject>
+		</screenshot>
+	</figure>
+	<para>
+ Ahora puede comenzar a crear sus notas.
+	</para>
+	
+	<figure lang="es"><title>Opciones de Tomboy</title>
+                <screenshot>
+                <mediaobject>
+                <imageobject>
+                <imagedata fileref="../images/tomboy_02.png" format="png"/>
+		</imageobject>
+		</mediaobject>
+		</screenshot>
+	</figure>
+  <sect><title>Copia de seguridad</title>
+  <para>El texto de las notas está en formato XML dentro del directorio $HOME/.tomboy (son los ficheros con extensión .note). Para realizar una copia de seguridad tendrás que copiar el contenido de este directorio.</para>
+  </sect>     
+</chapter>

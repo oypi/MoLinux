@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+        "http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd" [
+        <!ENTITY % xinclude SYSTEM "/usr/share/gnome/help/recipes/libs/xinclude.mod">
+        %xinclude;
+        <!ENTITY % globalent SYSTEM "/usr/share/gnome/help/recipes/libs/global.ent">
+        %globalent;
+        ]>
+  <chapter id="bittorrent" lang="es">
+    <title>Arrancando y configurando el cliente bittorrent</title>
+    <para>El cliente bittorrent instalado en Molinux se llama Transmission y se puede arrancar desde
+      <menuchoice>
+	<guimenuitem> Aplicaciones </guimenuitem>
+	<guimenuitem> Internet </guimenuitem>
+	<guimenuitem> Transmission </guimenuitem>
+      </menuchoice> o simplemente haciendo doble click en un archivo torrent.</para>
+      <figure><title>Aplicación Transmission</title>
+        <screenshot>
+                <mediaobject>
+	                <imageobject>
+	                        <imagedata fileref="../images/chap-bit1.png" format="png"/>
+	                </imageobject>
+                </mediaobject>
+        </screenshot>
+    </figure>
+
+    <para>La aplicación se configura desde el siguiente menu
+            <menuchoice>
+                <guimenuitem> Editar </guimenuitem>
+                <guimenuitem> Preferencias </guimenuitem>
+            </menuchoice>
+    </para>
+    <figure><title>Arrancando preferencias Transmission</title>
+                <screenshot>
+                        <mediaobject>
+                                <imageobject>
+                                        <imagedata fileref="../images/chap-bit2.png" format="png"/>
+                                </imageobject>
+                        </mediaobject>
+                </screenshot>
+    </figure>
+    
+    <para>En esta nueva ventana se podrá configurar tanto el directorio de destino de los archivos descargados así como las velocidades
+            genéricas de subida y bajada.
+    </para>
+    <figure><title>Preferencias Transmission</title>
+      <screenshot>
+        <mediaobject>
+	  <imageobject>
+	    <imagedata fileref="../images/chap-bit3.png" format="png"/>
+	  </imageobject>
+        </mediaobject>
+      </screenshot>
+    </figure>
+  </chapter>

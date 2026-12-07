@@ -1,0 +1,23 @@
+[package]
+name = "molinux-freeze-rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "molinux-freeze"
+path = "src/main.rs"
+
+[[bin]]
+name = "molinux-freeze-ctl"
+path = "src/bin/molinux_freeze_ctl.rs"
+
+[dependencies]
+adw.workspace = true
+clap.workspace = true
+gtk4.workspace = true
+molinux-core.workspace = true
+molinux-ui.workspace = true
+serde.workspace = true
+serde_json.workspace = true

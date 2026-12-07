@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<page>
+		<text>
+			<paragraph>Bienvenidos a Molinux 7.0 «Cervantes», edición comunitaria educativa e independiente (GPL-3.0, oneypi) creada en homenaje al histórico Molinux de Castilla-La Mancha (sin afiliación oficial con la JCCM).</paragraph>
+			<paragraph>Molinux 7.0 ofrece un escritorio GNOME 50 moderno sobre Ubuntu 26.04 LTS, cómodo, seguro y pensado tanto para alumnado como para profesorado y administración TIC.</paragraph>
+			<paragraph>Pulse «Adelante» para conocer sus herramientas o abra directamente «Manuales» y «EducamosCLM» desde los botones inferiores.</paragraph>
+		</text>
+		<data>slide_01_intro.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Para comenzar utilizando el sistema, haga clic en el icono de la cuadrícula de aplicaciones en la barra inferior o pulse la tecla Super.</paragraph>
+			<paragraph>Encontrará sus programas organizados en categorías modernas: Educación y STEM, Robótica y Electrónica, Oficina, Arte Digital e Internet.</paragraph>
+		</text>
+		<data>slide_02_apps.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Firefox viene configurado como navegador web predeterminado usando el repositorio oficial APT de Mozilla, con acceso directo al portal EducamosCLM.</paragraph>
+			<paragraph>El sistema incluye soporte nativo para DNIe/certificados digitales (OpenSC) y control parental escolar opcional mediante nanny-ng.</paragraph>
+		</text>
+		<data>slide_03_firefox.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Los centros educativos disponen de perfiles por usuario en molinux-fleet (Alumno, Profesorado y Dirección/TIC) que ocultan y protegen las utilidades de administración.</paragraph>
+			<paragraph>Además incluye modo congelado para ordenadores de aula (molinux-freeze), gestión remota Ansible y monitorización segura TCOS-NG.</paragraph>
+		</text>
+		<data>slide_04_control.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Si necesita ayuda o instrucciones de uso en el aula, pulse el botón «Manuales» o haga clic en el icono salvavidas «Guía del Estudiante» del escritorio.</paragraph>
+			<paragraph>Toda la documentación (Guía del Estudiante, Manual de Profesorado y Manual de Dirección/TIC) funciona 100 % sin conexión en Firefox.</paragraph>
+		</text>
+		<data>slide_05_manuales.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Esta versión incorpora 5 nuevos fondos fotográficos libres de Castilla-La Mancha (Consuegra, Campo de Criptana, Toledo, Casas Colgadas de Cuenca y Lagunas de Ruidera) junto con la colección clásica.</paragraph>
+			<paragraph>Haga clic derecho sobre el escritorio y elija «Cambiar fondo...» para personalizar la imagen de su equipo.</paragraph>
+		</text>
+		<data>slide_06_fondos.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Molinux 7.0 «Cervantes» integra la tienda GNOME Software preconfigurada con Flathub y los repositorios completos de Ubuntu 26.04 LTS.</paragraph>
+			<paragraph>Podrá instalar o actualizar nuevas aplicaciones educativas en segundos sin recurrir a la terminal.</paragraph>
+		</text>
+		<data>slide_07_software.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Incluye LibreOffice completo en español, la pizarra digital interactiva OpenBoard para proyectores de aula, PDF Arranger y Sinadura para firma electrónica de documentos.</paragraph>
+		</text>
+		<data>slide_08_ofimatica.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Para Tecnología, Programación y FP incorpora Thonny (Python), Geany, Arduino IDE, KiCad, Fritzing, SimulIDE, Logisim, GeoGebra, Dr. Geo, TuxMath y GCompris.</paragraph>
+		</text>
+		<data>slide_09_stem.png</data>
+	</page>
+	<page>
+		<text>
+			<paragraph>Proyecto comunitario de software libre bajo licencia GPL-3.0 que renueva y porta a tecnologías modernas (Rust, GTK 4, Libadwaita, Python 3) los clásicos de Molinux 1.0–6.2.</paragraph>
+			<paragraph>Gracias por elegir y probar Molinux 7.0 «Cervantes».</paragraph>
+		</text>
+		<data>slide_10_comunidad.png</data>
+	</page>
+</configuration>

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Guía del Estudiante (Molinux)
+GenericName=Manual Offline de Robótica, Digitalización y Aula
+Comment=Guía local sin conexión para alumnado y docentes de Castilla-La Mancha
+Exec=firefox --new-tab file:///usr/share/molinux-artwork/home/docs/guia-estudiante.html
+Icon=/usr/share/pixmaps/molinux-help.png
+Terminal=false
+Type=Application
+Categories=Education;Molinux;Documentation;
+StartupNotify=true

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#ECE7E2"/>
+      <stop offset="100%" stop-color="#9A8F8A"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E62E3D"/>
+      <stop offset="55%" stop-color="#BA1626"/>
+      <stop offset="100%" stop-color="#700B16"/>
+    </linearGradient>
+  </defs>
+  <!-- Pure black background for clean PNG->ASCII separation -->
+  <rect width="1024" height="1024" fill="#000000"/>
+
+  <!-- Subtle gentle curved ground hill -->
+  <path d="M 110 920 Q 512 835 914 920 L 914 955 L 110 955 Z" fill="#5A141E"/>
+
+  <!-- Whitewashed cylindrical tapered tower -->
+  <polygon points="392,430 632,430 668,895 356,895" fill="url(#towerGrad)"/>
+
+  <!-- Dark masonry shadow under eaves -->
+  <rect x="386" y="426" width="252" height="18" rx="4" fill="#3A2A2D"/>
+
+  <!-- Conical crimson cap (chapitel) -->
+  <polygon points="366,432 658,432 512,218" fill="url(#capGrad)"/>
+  <!-- Finial / weathervane spike -->
+  <rect x="506" y="172" width="12" height="54" rx="4" fill="#E62E3D"/>
+
+  <!-- Upper windows (ventanucos) -->
+  <rect x="444" y="485" width="32" height="44" rx="4" fill="#181214"/>
+  <rect x="548" y="485" width="32" height="44" rx="4" fill="#181214"/>
+
+  <!-- Arched traditional doorway -->
+  <path d="M 472 895 L 472 768 A 40 40 0 0 1 552 768 L 552 895 Z" fill="#181214"/>
+
+  <!-- Rotor shaft collar & 4 diagonal sails -->
+  <g transform="translate(512.0,415.0) rotate(45)">
+  <rect x="-9.0" y="-380.0" width="18.0" height="380.0" rx="4" fill="#E0242B"/>
+  <rect x="-54.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="43.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-106.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-171.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-237.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-302.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-368.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  </g>
+  <g transform="translate(512.0,415.0) rotate(135)">
+  <rect x="-9.0" y="-380.0" width="18.0" height="380.0" rx="4" fill="#E0242B"/>
+  <rect x="-54.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="43.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-106.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-171.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-237.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-302.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-368.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  </g>
+  <g transform="translate(512.0,415.0) rotate(225)">
+  <rect x="-9.0" y="-380.0" width="18.0" height="380.0" rx="4" fill="#E0242B"/>
+  <rect x="-54.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="43.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-106.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-171.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-237.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-302.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-368.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  </g>
+  <g transform="translate(512.0,415.0) rotate(315)">
+  <rect x="-9.0" y="-380.0" width="18.0" height="380.0" rx="4" fill="#E0242B"/>
+  <rect x="-54.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="43.0" y="-368.0" width="11.0" height="273.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-106.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-171.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-237.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-302.5" width="108.0" height="11.0" fill="#F5F2EE"/>
+  <rect x="-54.0" y="-368.0" width="108.0" height="11.0" fill="#F5F2EE"/>
+  </g>
+  <circle cx="512.0" cy="415.0" r="36" fill="#000000"/>
+  <circle cx="512.0" cy="415.0" r="26" fill="#E62E3D"/>
+  <circle cx="512.0" cy="415.0" r="10" fill="#FFFFFF"/>
+</svg>

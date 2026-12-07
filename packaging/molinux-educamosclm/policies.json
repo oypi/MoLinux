@@ -1,0 +1,55 @@
+{
+  "policies": {
+    "Homepage": {
+      "URL": "file:///usr/share/molinux-artwork/home/index.html",
+      "StartPage": "homepage"
+    },
+    "ManagedBookmarks": [
+      {
+        "toplevel_name": "Castilla-La Mancha · Educación"
+      },
+      {
+        "name": "Portal EducamosCLM (JCCM)",
+        "url": "https://educacion.castillalamancha.es/educamosclm"
+      },
+      {
+        "name": "Portal de Educación CLM",
+        "url": "https://educacion.castillalamancha.es/"
+      },
+      {
+        "name": "Junta de Comunidades de Castilla-La Mancha",
+        "url": "https://www.castillalamancha.es/"
+      },
+      {
+        "name": "GeoGebra",
+        "url": "https://www.geogebra.org/"
+      },
+      {
+        "name": "Scratch (Programación)",
+        "url": "https://scratch.mit.edu/"
+      },
+      {
+        "name": "Enciclopedia Animalandia",
+        "url": "https://animalandia.educa.madrid.org/"
+      },
+      {
+        "name": "Guía del Estudiante (Offline)",
+        "url": "file:///usr/share/molinux-docs/html/guia-estudiante.html"
+      },
+      {
+        "name": "Manual y Recetas Molinux (Offline)",
+        "url": "file:///usr/share/molinux-docs/html/recipes.html"
+      },
+      {
+        "name": "Acerca de Molinux y Créditos",
+        "url": "file:///usr/share/molinux-docs/html/about-molinux.html"
+      }
+    ],
+    "SecurityDevices": {
+      "DNIe / OpenSC PKCS#11 (EducamosCLM)": "/usr/lib/x86_64-linux-gnu/opensc-pkcs11.so"
+    },
+    "OverrideFirstRunPage": "file:///usr/share/molinux-artwork/home/index.html",
+    "OverridePostUpdatePage": "",
+    "DisableTelemetry": true
+  }
+}
